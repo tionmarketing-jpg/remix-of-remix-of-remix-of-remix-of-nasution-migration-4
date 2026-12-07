@@ -96,3 +96,4 @@
 - [x] Beranda: jelaskan tiga paket review (Basic, Super, Excellent) dan bonusnya
 - [x] Beranda: gambar preview HP langsung di kartu paket review (cuplikan buku menu terpisah dihapus dari Beranda)
 - [x] Beranda: bentuk HP buku menu dan menu PDF disamakan dengan HP link bio
+- [x] Beranda: kartu cuplikan buku menu dikembalikan seperti sebelumnya
