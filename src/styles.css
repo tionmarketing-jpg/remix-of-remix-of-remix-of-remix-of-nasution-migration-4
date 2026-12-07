@@ -1109,21 +1109,21 @@
    Solid text stays the baseline for reduced motion, forced colors and browsers without text clipping. */
 .creator-menu-shine {
   color: var(--menu-paper);
-  background-image: linear-gradient(
-    100deg,
-    var(--menu-paper) 0%,
-    var(--menu-paper) 30%,
-    color-mix(in oklab, var(--menu-red) 45%, var(--menu-paper)) 40%,
-    var(--menu-red) 50%,
-    color-mix(in oklab, var(--menu-red) 45%, var(--menu-paper)) 60%,
-    var(--menu-paper) 70%,
-    var(--menu-paper) 100%
-  );
-  background-size: 250% 100%;
 }
 @supports (background-clip: text) {
   @media (prefers-reduced-motion: no-preference) {
     .creator-menu-shine {
+      background-image: linear-gradient(
+        100deg,
+        var(--menu-paper) 0%,
+        var(--menu-paper) 30%,
+        color-mix(in oklab, var(--menu-red) 45%, var(--menu-paper)) 40%,
+        var(--menu-red) 50%,
+        color-mix(in oklab, var(--menu-red) 45%, var(--menu-paper)) 60%,
+        var(--menu-paper) 70%,
+        var(--menu-paper) 100%
+      );
+      background-size: 250% 100%;
       background-clip: text;
       color: transparent;
       animation: creator-menu-shine 4.5s linear infinite;
@@ -1132,6 +1132,39 @@
 }
 @media (forced-colors: active) {
   .creator-menu-shine {
+    background-image: none;
+    background-clip: border-box;
+    color: CanvasText;
+    animation: none;
+  }
+}
+/* Link-bio sample text: a bronze sheen sweeps across dark text on the latte surface. --shine-base sets the resting colour. */
+.creator-bio-shine {
+  color: var(--shine-base, var(--foreground));
+}
+.creator-bio-shine-primary {
+  --shine-base: var(--primary);
+}
+@supports (background-clip: text) {
+  @media (prefers-reduced-motion: no-preference) {
+    .creator-bio-shine {
+      background-image: linear-gradient(
+        100deg,
+        var(--shine-base, var(--foreground)) 0%,
+        var(--shine-base, var(--foreground)) 32%,
+        var(--bronze) 50%,
+        var(--shine-base, var(--foreground)) 68%,
+        var(--shine-base, var(--foreground)) 100%
+      );
+      background-size: 250% 100%;
+      background-clip: text;
+      color: transparent;
+      animation: creator-menu-shine 5s linear infinite;
+    }
+  }
+}
+@media (forced-colors: active) {
+  .creator-bio-shine {
     background-image: none;
     background-clip: border-box;
     color: CanvasText;

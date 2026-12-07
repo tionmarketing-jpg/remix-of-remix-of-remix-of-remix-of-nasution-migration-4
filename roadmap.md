@@ -90,3 +90,6 @@
 - [x] Buku menu: sumpit hanya di foto menu sushi; minuman, ramen, dan lainnya tanpa sumpit
 - [x] Buku menu: foto ramen dibuat bagus (bagian ramen ikut tampil menarik)
 - [x] Buku menu: menu yang isinya banyak (sushi, roll, gyoza, paket) difoto tersaji di piring sushi
+- [x] Buku menu: tambah bab menu promo dan bab menu bundling, tiap menu berfoto
+- [x] Contoh link bio: tulisannya diberi animasi warna
+- [x] Cuplikan buku menu digital di halaman Campaign (seperti cuplikan link bio) dan di Beranda

@@ -119,7 +119,7 @@ const SAMPLE_REEL = REVIEW_REELS.find((reel) => reel.category === "Kuliner & Kaf
 
 const ROW_BUTTON =
   "flex min-h-14 w-full items-center gap-3 rounded-2xl px-4 py-2.5 text-left text-sm font-semibold transition-transform duration-200 active:scale-[0.98] motion-reduce:transition-none";
-const SECTION_TITLE = "font-sans text-xs font-bold uppercase text-primary";
+const SECTION_TITLE = "creator-bio-shine creator-bio-shine-primary font-sans text-xs font-bold uppercase text-primary";
 
 function LinkBioSamplePage() {
   const [note, setNote] = useState("");
@@ -242,7 +242,7 @@ function LinkBioSamplePage() {
                 <img src={logoKopiKarsa} alt="" width={320} height={320} className="h-full w-full object-cover" />
               </div>
               <h1 className="mt-3 inline-flex items-center gap-1.5 font-logo text-3xl font-bold leading-tight">
-                {LINK_BIO_SAMPLE.name}
+                <span className="creator-bio-shine">{LINK_BIO_SAMPLE.name}</span>
                 <BadgeCheck className="h-6 w-6 text-bronze" aria-hidden="true" />
               </h1>
               <p className="text-sm font-semibold text-primary">{LINK_BIO_SAMPLE.handle}</p>
@@ -289,7 +289,7 @@ function LinkBioSamplePage() {
                 <TicketPercent className="h-4 w-4" aria-hidden="true" /> Promo minggu ini
               </p>
               <h2 id="promo-title" className="mt-1.5 max-w-[62%] font-sans text-lg font-bold leading-snug">
-                {PROMO.title}
+                <span className="creator-wordmark">{PROMO.title}</span>
               </h2>
               <p className="text-xs opacity-80">{PROMO.until}</p>
               <button
@@ -377,7 +377,9 @@ function LinkBioSamplePage() {
                       )}
                     </div>
                     <div className="p-3">
-                      <p className="text-sm font-semibold leading-5">{item.name}</p>
+                      <p className="text-sm font-semibold leading-5">
+                        <span className="creator-bio-shine">{item.name}</span>
+                      </p>
                       <p className="text-xs text-muted-foreground">{item.note}</p>
                       <div className="mt-2 flex items-center justify-between gap-2">
                         <p className="font-display text-2xl leading-none text-primary">{item.price}</p>

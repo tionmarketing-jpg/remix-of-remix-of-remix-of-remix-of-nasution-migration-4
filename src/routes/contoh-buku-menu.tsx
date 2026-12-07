@@ -3,6 +3,11 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import photoBerdua from "@/assets/local/bukumenu/float-berdua.webp";
+import photoBundlingKeluarga from "@/assets/local/bukumenu/float-bundling-keluarga.webp";
+import photoBundlingNongkrong from "@/assets/local/bukumenu/float-bundling-nongkrong.webp";
+import photoPromoB1G1 from "@/assets/local/bukumenu/float-promo-b1g1.webp";
+import photoPromoRamenGyoza from "@/assets/local/bukumenu/float-promo-ramen-gyoza.webp";
+import photoPromoSalmon from "@/assets/local/bukumenu/float-promo-salmon.webp";
 import photoBoat from "@/assets/local/bukumenu/float-boat.webp";
 import photoCalifornia from "@/assets/local/bukumenu/float-california.webp";
 import photoEbi from "@/assets/local/bukumenu/float-ebi.webp";
@@ -21,11 +26,12 @@ import photoRoll from "@/assets/local/bukumenu/float-roll.webp";
 import photoTuna from "@/assets/local/bukumenu/float-tuna.webp";
 import photoYuzu from "@/assets/local/bukumenu/float-yuzu.webp";
 import logoSushiNami from "@/assets/local/bukumenu/logo.webp";
+import { MENU_BOOK_SAMPLE } from "@/components/menu-book-mock";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 /** Made-up sample restaurant, so the menu book example differs from the link-bio sample. */
-const SAMPLE_NAME = "Sushi Nami";
+const SAMPLE_NAME = MENU_BOOK_SAMPLE.name;
 const TITLE = `Contoh buku menu digital ${SAMPLE_NAME} — Nasution Boy`;
 const DESCRIPTION =
   "Contoh buku menu digital bonus campaign Review bareng Tion: menu berfoto bergaya poster yang bisa dibalik per halaman langsung dari HP.";
@@ -48,10 +54,21 @@ export const Route = createFileRoute("/contoh-buku-menu")({
  * Made-up sample business: every name and price below is illustration only.
  * Every dish carries its own photo, shot on black so it blends into the page. Chopsticks appear only on sushi photos.
  */
-type Dish = { name: string; portion: string; note: string; price: string; photo: string; hot?: true; /** Served on a wide plate: the square photo is cropped to a landscape frame. */ plated?: true };
+type Dish = { name: string; portion: string; note: string; price: string; photo: string; hot?: true; /** Served on a wide plate: the square photo is cropped to a landscape frame. */ plated?: true; /** Normal price, shown struck through beside the promo or bundle price. */ was?: string };
 type MenuPage = { id: string; tab: string; title: string; subtitle: string; dishes: Dish[] };
 
 const MENU_PAGES: MenuPage[] = [
+  {
+    id: "promo",
+    tab: "Promo",
+    title: "Menu promo",
+    subtitle: "Harga spesial, berlaku minggu ini",
+    dishes: [
+      { name: "Salmon lovers", portion: "4 nigiri + 6 sashimi", note: "Serba salmon dalam satu piring: nigiri tebal dan sashimi segar, hemat 21 ribu.", price: "69k", was: "90k", photo: photoPromoSalmon, hot: true, plated: true },
+      { name: "Beli 1 gratis 1 California roll", portion: "2 × 8 potong", note: "Pesan satu California roll, piring kedua gratis. Berlaku Senin sampai Kamis.", price: "38k", was: "76k", photo: photoPromoB1G1, plated: true },
+      { name: "Ramen + gyoza", portion: "1 mangkuk + 5 pcs", note: "Chicken ramen hangat ditemani gyoza ayam garing dengan harga lebih ringan.", price: "59k", was: "76k", photo: photoPromoRamenGyoza, plated: true },
+    ],
+  },
   {
     id: "sushi",
     tab: "Sushi",
@@ -92,14 +109,16 @@ const MENU_PAGES: MenuPage[] = [
     ],
   },
   {
-    id: "paket",
-    tab: "Paket",
-    title: "Paket hemat",
-    subtitle: "Lebih seru dimakan bareng",
+    id: "bundling",
+    tab: "Bundling",
+    title: "Menu bundling",
+    subtitle: "Sekali pesan, lebih hemat dimakan bareng",
     dishes: [
-      { name: "Sushi boat Nami", portion: "3–4 orang", note: "Campuran nigiri, maki, dan sashimi pilihan dalam satu sajian besar.", price: "185k", photo: photoBoat, hot: true, plated: true },
-      { name: "Paket berdua", portion: "2 orang", note: "Dua roll pilihan ditambah dua ocha hangat, pas untuk makan berdua.", price: "99k", photo: photoBerdua, plated: true },
-      { name: "Paket makan siang", portion: "1 orang", note: "Chicken ramen dan ocha, tersedia setiap hari sampai pukul 15.00.", price: "52k", photo: photoMakanSiang },
+      { name: "Sushi boat Nami", portion: "3–4 orang", note: "Campuran nigiri, maki, dan sashimi pilihan dalam satu sajian besar.", price: "185k", was: "220k", photo: photoBoat, hot: true, plated: true },
+      { name: "Bundling berdua", portion: "2 orang", note: "Dua roll pilihan ditambah dua ocha hangat, pas untuk makan berdua.", price: "99k", was: "118k", photo: photoBerdua, plated: true },
+      { name: "Bundling nongkrong", portion: "2–3 orang", note: "Ebi tempura roll, gyoza ayam, dan dua minuman dingin untuk ngobrol santai.", price: "109k", was: "128k", photo: photoBundlingNongkrong, plated: true },
+      { name: "Bundling keluarga", portion: "4 orang", note: "Dua ramen, satu piring sushi campur, gyoza, dan empat ocha untuk sekeluarga.", price: "229k", was: "270k", photo: photoBundlingKeluarga, plated: true },
+      { name: "Bundling makan siang", portion: "1 orang", note: "Chicken ramen dan ocha, tersedia setiap hari sampai pukul 15.00.", price: "52k", was: "60k", photo: photoMakanSiang },
     ],
   },
 ];
@@ -222,7 +241,15 @@ function MenuBookPage() {
                         </h3>
                         <p className="text-[0.7rem] font-semibold uppercase tracking-[0.2em] opacity-75">{dish.portion}</p>
                         <p className="mt-1.5 text-xs leading-5 opacity-80">{dish.note}</p>
-                        <p className="mt-1.5 font-logo text-2xl font-extrabold leading-none text-menu-red">{dish.price}</p>
+                        <p className={cn("mt-1.5 flex items-baseline gap-2", flip && "justify-end")}>
+                          {dish.was && (
+                            <s className="text-xs opacity-75">
+                              <span className="sr-only">Harga normal </span>
+                              {dish.was}
+                            </s>
+                          )}
+                          <span className="font-logo text-2xl font-extrabold leading-none text-menu-red">{dish.price}</span>
+                        </p>
                       </div>
                     </li>
                   );

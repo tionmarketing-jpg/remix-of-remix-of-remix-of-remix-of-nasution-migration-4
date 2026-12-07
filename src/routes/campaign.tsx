@@ -20,6 +20,7 @@ import type { CSSProperties } from "react";
 
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { LinkBioMock } from "@/components/link-bio-mock";
+import { MenuBookBanner } from "@/components/menu-book-mock";
 import { SiteShell } from "@/components/site-shell";
 import { Button } from "@/components/ui/button";
 import { LINK_BIO_FREE_YEARS, LINK_BIO_REVISIONS_PER_MONTH, LINK_BIO_TERMS } from "@/lib/link-bio-terms";
@@ -190,6 +191,8 @@ function CampaignPage() {
           </div>
         </div>
       </section>
+
+      <MenuBookBanner className="pt-10 lg:pt-14" />
 
       <section className="mx-auto w-full max-w-6xl px-6 pt-10 lg:px-8 lg:pt-14" aria-labelledby="choice-title">
         <p className="text-xs font-semibold uppercase text-primary">Pilih bonusmu</p>

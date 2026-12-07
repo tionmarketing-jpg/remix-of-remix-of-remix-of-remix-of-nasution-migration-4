@@ -54,3 +54,5 @@ use the editor.
 - The bonus link-bio terms shown on `/campaign` live in `src/lib/link-bio-terms.ts`; the free period is a constant there, never typed into copy.
 - Home hero video ships a 480p copy for phones via <source media> plus the full copy for wider screens; keep both when replacing the clip (mobile data load time).
 - /contoh-buku-menu is a standalone sample (like /contoh-link-bio) with its own skip link and scroll reset; pages stack vertically under a sticky tab bar; poster palette uses the menu-* tokens and .creator-menu-grid, photos in src/assets/local/bukumenu/.
+- The menu-book preview (`src/components/menu-book-mock.tsx`: `MenuBookMock` picture + `MenuBookBanner` card) mirrors the link-bio preview and sits on `/` (`peek`) and `/campaign`; the sample name comes from `MENU_BOOK_SAMPLE` so preview and sample page cannot drift.
+- Sweeping text sheens (`.creator-menu-shine`, `.creator-bio-shine`) set their gradient only inside the `@supports` + no-reduced-motion block; outside it the text is a solid colour, so nothing depends on text clipping.
