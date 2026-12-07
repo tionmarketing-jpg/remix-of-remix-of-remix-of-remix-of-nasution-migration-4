@@ -192,7 +192,7 @@ function MenuBookPage() {
                   {String(i + 1).padStart(2, "0")} / {String(MENU_PAGES.length).padStart(2, "0")}
                 </p>
                 <h2 id={`bab-${page.id}`} className="mt-1 font-logo text-4xl font-extrabold uppercase leading-[0.95]">
-                  {page.title}
+                  <span className="creator-menu-shine">{page.title}</span>
                 </h2>
                 <p className="mt-2 text-sm opacity-80">{page.subtitle}</p>
               </div>
@@ -215,7 +215,11 @@ function MenuBookPage() {
                         {dish.hot && (
                           <span className="inline-block rounded-sm bg-menu-red px-1.5 py-0.5 text-[0.6rem] font-bold uppercase tracking-wider">Terlaris</span>
                         )}
-                        <h3 className="mt-1 font-logo text-xl font-extrabold uppercase leading-tight">{dish.name}</h3>
+                        <h3 className="mt-1 font-logo text-xl font-extrabold uppercase leading-tight">
+                          <span className="creator-menu-shine" style={{ animationDelay: `${j * -0.6}s` }}>
+                            {dish.name}
+                          </span>
+                        </h3>
                         <p className="text-[0.7rem] font-semibold uppercase tracking-[0.2em] opacity-75">{dish.portion}</p>
                         <p className="mt-1.5 text-xs leading-5 opacity-80">{dish.note}</p>
                         <p className="mt-1.5 font-logo text-2xl font-extrabold leading-none text-menu-red">{dish.price}</p>
