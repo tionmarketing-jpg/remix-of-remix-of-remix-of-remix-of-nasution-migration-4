@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Eye } from "lucide-react";
+import { ArrowRight, Eye, FileText } from "lucide-react";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 
 import logoSushiNami from "@/assets/local/bukumenu/logo.webp";
@@ -11,32 +11,41 @@ import { cn } from "@/lib/utils";
 
 const PDF_ROWS = [
   ["Salmon nigiri", "45k"],
-  ["Tuna nigiri", "48k"],
-  ["Dragon roll", "58k"],
+  ["Tuna nigiri", "42k"],
+  ["Dragon roll", "55k"],
   ["California roll", "38k"],
   ["Chicken ramen", "48k"],
   ["Gyoza ayam", "28k"],
-  ["Matcha latte", "26k"],
-  ["Ocha dingin", "12k"],
+  ["Iced matcha latte", "28k"],
+  ["Ocha", "12k"],
 ] as const;
 
-/** Picture of a one-page PDF menu for the sample restaurant; decorative, like the phone examples. */
+/** Picture of a one-page PDF menu open on a phone, in the same phone frame as the other examples; decorative. */
 function MenuPdfMock() {
   return (
-    <div className="relative mx-auto aspect-[210/297] w-full max-w-[17rem] rounded-md bg-menu-paper p-5 text-menu-ink shadow-2xl" aria-hidden="true">
-      <span className="absolute right-3 top-3 rounded bg-menu-red px-2 py-0.5 text-[0.6875rem] font-bold text-menu-paper">PDF</span>
-      <img src={logoSushiNami} alt="" width={320} height={320} loading="lazy" decoding="async" className="mx-auto h-14 w-14 rounded-full object-cover" />
-      <p className="mt-2 text-center font-logo text-2xl font-extrabold leading-none">{MENU_BOOK_SAMPLE.name}</p>
-      <p className="mt-1 border-b-2 border-menu-red pb-2 text-center text-[0.6875rem] font-bold uppercase">Daftar menu</p>
-      <ul className="mt-3 grid gap-2 text-sm font-semibold">
-        {PDF_ROWS.map(([name, price]) => (
-          <li key={name} className="flex items-baseline gap-1.5">
-            <span>{name}</span>
-            <span className="flex-1 border-b border-dotted border-menu-ink/50" />
-            <span className="text-menu-red">{price}</span>
-          </li>
-        ))}
-      </ul>
+    <div className="mx-auto w-full max-w-[17rem] rounded-[2.25rem] border border-ink-foreground/25 bg-ink p-2 shadow-2xl" aria-hidden="true">
+      <div className="flex min-h-[39.5rem] flex-col overflow-hidden rounded-[1.75rem] bg-muted">
+        <div className="flex items-center gap-2 bg-ink px-4 py-3 text-ink-foreground">
+          <FileText className="h-4 w-4 shrink-0 text-bronze-soft" />
+          <span className="min-w-0 flex-1 truncate text-xs font-semibold">menu-sushi-nami.pdf</span>
+          <span className="rounded bg-menu-red px-1.5 py-0.5 text-[0.625rem] font-bold text-menu-paper">PDF</span>
+        </div>
+        <div className="m-3 flex flex-1 flex-col rounded-sm bg-menu-paper p-4 text-menu-ink shadow-md">
+          <img src={logoSushiNami} alt="" width={320} height={320} loading="lazy" decoding="async" className="mx-auto h-14 w-14 rounded-full object-cover" />
+          <p className="mt-2 text-center font-logo text-2xl font-extrabold leading-none">{MENU_BOOK_SAMPLE.name}</p>
+          <p className="mt-1 border-b-2 border-menu-red pb-2 text-center text-[0.6875rem] font-bold uppercase">Daftar menu</p>
+          <ul className="mt-4 grid gap-3.5 text-sm font-semibold">
+            {PDF_ROWS.map(([name, price]) => (
+              <li key={name} className="flex items-baseline gap-1.5">
+                <span>{name}</span>
+                <span className="flex-1 border-b border-dotted border-menu-ink/50" />
+                <span className="text-menu-red">{price}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-auto border-t border-menu-ink/20 pt-2 text-center text-[0.625rem] font-semibold">Halaman 1 dari 1</p>
+        </div>
+      </div>
     </div>
   );
 }
@@ -47,16 +56,13 @@ const BONUS_PREVIEWS: Record<ReviewBonusId, { mock: ReactNode; to?: "/contoh-lin
   menuBook: { mock: <MenuBookMock decorative />, to: "/contoh-buku-menu" },
 };
 
-/** One bonus drawn small: the example is scaled down and cropped at the bottom so every preview has the same height. */
+/** One bonus drawn small: every example shares one phone frame and height, scaled down whole. */
 function BonusPreview({ id, dark }: { id: ReviewBonusId; dark: boolean }) {
   const { mock, to } = BONUS_PREVIEWS[id];
   const body = (
     <>
-      <span className="relative block h-60 overflow-hidden">
-        <span className="block w-[17rem]" style={{ zoom: 0.5 }}>
-          {mock}
-        </span>
-        <span className={cn("absolute inset-x-0 bottom-0 h-12 bg-linear-to-t to-transparent", dark ? "from-ink" : "from-card")} aria-hidden="true" />
+      <span className="block w-[17rem]" style={{ zoom: 0.5 }}>
+        {mock}
       </span>
       <span className="mt-2 block text-center text-sm font-bold leading-tight">{REVIEW_BONUSES[id].label}</span>
       {to && (
@@ -127,7 +133,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                       {j > 0 && (
                         <li
                           className={cn(
-                            "z-10 -mx-1.5 mt-24 grid h-9 min-w-9 shrink-0 place-items-center rounded-full px-1.5 text-[0.6875rem] font-bold uppercase shadow-md",
+                            "z-10 -mx-1.5 mt-36 grid h-9 min-w-9 shrink-0 place-items-center rounded-full px-1.5 text-[0.6875rem] font-bold uppercase shadow-md",
                             top ? "bg-bronze-soft text-ink" : "bg-primary text-primary-foreground",
                           )}
                         >

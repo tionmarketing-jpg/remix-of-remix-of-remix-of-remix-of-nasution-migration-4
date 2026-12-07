@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpen, Check, Eye } from "lucide-react";
 
+import photoGyoza from "@/assets/local/bukumenu/float-gyoza.webp";
 import photoNigiri from "@/assets/local/bukumenu/float-nigiri.webp";
 import photoPromoSalmon from "@/assets/local/bukumenu/float-promo-salmon.webp";
 import photoRamen from "@/assets/local/bukumenu/float-ramen.webp";
@@ -15,17 +16,18 @@ const MOCK_TABS = ["Promo", "Sushi", "Ramen", "Minuman"];
 const MOCK_DISHES = [
   { name: "Salmon lovers", note: "4 nigiri + 6 sashimi", price: "69k", was: "90k", photo: photoPromoSalmon },
   { name: "Salmon nigiri", note: "4 potong", price: "45k", was: undefined, photo: photoNigiri },
-  { name: "Chicken ramen", note: "Kuah gurih 12 jam", price: "48k", was: undefined, photo: photoRamen },
+  { name: "Chicken ramen", note: "1 mangkuk", price: "48k", was: undefined, photo: photoRamen },
+  { name: "Gyoza ayam", note: "5 pcs", price: "28k", was: undefined, photo: photoGyoza },
 ];
 
 /**
- * Example of the bonus digital menu book, drawn as a phone screen. Like the link-bio example it is a picture of a page,
+ * Example of the bonus digital menu book, drawn as a phone screen with the same frame and height as the link-bio example. Like the link-bio example it is a picture of a page,
  * not a working one, so nothing in it is focusable; `decorative` hides it from screen readers where nearby text explains it.
  */
 export function MenuBookMock({ decorative = false }: { decorative?: boolean }) {
   return (
     <div
-      className="mx-auto w-full max-w-[17rem] rounded-[2.25rem] border border-menu-paper/25 bg-menu-ink p-2 shadow-2xl"
+      className="mx-auto w-full max-w-[17rem] rounded-[2.25rem] border border-ink-foreground/25 bg-ink p-2 shadow-2xl"
       {...(decorative
         ? { "aria-hidden": true }
         : {
@@ -33,7 +35,7 @@ export function MenuBookMock({ decorative = false }: { decorative?: boolean }) {
             "aria-label": `Contoh buku menu digital untuk ${MENU_BOOK_SAMPLE.name}: logo usaha, pilihan bab menu, dan daftar menu berfoto lengkap dengan keterangan serta harga.`,
           })}
     >
-      <div className="creator-menu-grid overflow-hidden rounded-[1.75rem] pb-4 text-menu-paper">
+      <div className="creator-menu-grid flex min-h-[39.5rem] flex-col overflow-hidden rounded-[1.75rem] pb-4 text-menu-paper">
         <div className="flex items-center gap-2.5 px-3.5 pt-4">
           <img
             src={logoSushiNami}
@@ -86,6 +88,7 @@ export function MenuBookMock({ decorative = false }: { decorative?: boolean }) {
             </li>
           ))}
         </ul>
+        <p className="mx-3.5 mt-auto rounded-full border border-menu-paper/40 py-2 text-center font-logo text-xs font-bold">Lihat semua menu</p>
       </div>
     </div>
   );
