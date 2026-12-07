@@ -1175,3 +1175,96 @@
   from { background-position: 125% 0; }
   to { background-position: -125% 0; }
 }
+
+/* Review package boxes: each package has its own colour set, and a light keeps travelling around the box edge.
+   The box paints its own background and text colours, so it reads the same in every theme. */
+@property --pack-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.creator-pack {
+  --pack-bg: oklch(96% 0.03 80);
+  --pack-fg: oklch(22% 0.02 60);
+  --pack-accent: oklch(45% 0.09 60);
+  --pack-accent-fg: oklch(98% 0.01 80);
+  --pack-light: oklch(80% 0.16 80);
+  position: relative;
+  isolation: isolate;
+  border-radius: 1.5rem;
+}
+.creator-pack[data-tone="super"] {
+  --pack-bg: oklch(27% 0.09 262);
+  --pack-fg: oklch(96% 0.01 250);
+  --pack-accent: oklch(84% 0.09 240);
+  --pack-accent-fg: oklch(20% 0.06 262);
+  --pack-light: oklch(78% 0.15 235);
+}
+.creator-pack[data-tone="excellent"] {
+  --pack-bg: oklch(18% 0.005 70);
+  --pack-fg: oklch(95% 0.01 80);
+  --pack-accent: oklch(84% 0.11 85);
+  --pack-accent-fg: oklch(18% 0.02 70);
+  --pack-light: oklch(88% 0.15 90);
+}
+.creator-pack-body {
+  border-radius: inherit;
+  border: 1px solid color-mix(in oklab, var(--pack-accent) 35%, var(--pack-bg));
+  background: var(--pack-bg);
+  color: var(--pack-fg);
+}
+.creator-pack-accent { color: var(--pack-accent); }
+.creator-pack-rule { border-color: color-mix(in oklab, var(--pack-fg) 18%, transparent); }
+.creator-pack-chip,
+.creator-pack-button {
+  background: var(--pack-accent);
+  color: var(--pack-accent-fg);
+}
+.creator-pack-button:hover {
+  background: color-mix(in oklab, var(--pack-accent) 88%, var(--pack-fg));
+  color: var(--pack-accent-fg);
+}
+.creator-pack::before,
+.creator-pack::after {
+  content: "";
+  position: absolute;
+  border-radius: inherit;
+  pointer-events: none;
+  background: conic-gradient(
+    from var(--pack-angle),
+    transparent 0turn 0.62turn,
+    var(--pack-light) 0.82turn,
+    color-mix(in oklab, var(--pack-light) 45%, white) 0.9turn,
+    var(--pack-light) 0.96turn,
+    transparent 1turn
+  );
+}
+/* Soft glow behind the box. */
+.creator-pack::before {
+  inset: -1px;
+  z-index: -1;
+  filter: blur(9px);
+  opacity: 0.75;
+}
+/* Sharp light on the edge itself: only a 2px ring of the gradient is kept. */
+.creator-pack::after {
+  inset: 0;
+  z-index: 1;
+  padding: 2px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .creator-pack::before,
+  .creator-pack::after {
+    animation: creator-pack-light 5s linear var(--pack-delay, 0s) infinite;
+  }
+}
+@media (forced-colors: active) {
+  .creator-pack::before,
+  .creator-pack::after { display: none; }
+}
+@keyframes creator-pack-light {
+  to { --pack-angle: 360deg; }
+}

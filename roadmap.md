@@ -101,3 +101,4 @@
 - [x] Beranda: penjelasan paket dulu, lalu kartu link bio dan buku menu jadi satu slider bergantian
 - [x] Beranda: slider bergambar HP diletakkan di atas, penjelasan paket di bawahnya
 - [x] Beranda: paket review jadi slider kotak rapi seperti kotak harga Hostinger
+- [x] Beranda: warna berbeda per paket review dan lampu yang berjalan mengelilingi kartu
