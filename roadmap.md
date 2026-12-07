@@ -98,3 +98,6 @@
 - [x] Beranda: bentuk HP buku menu dan menu PDF disamakan dengan HP link bio
 - [x] Beranda: kartu cuplikan buku menu dikembalikan seperti sebelumnya
 - [x] Beranda: gambar HP dihapus dari kartu paket; hanya cuplikan setengah HP yang dipertahankan
+- [x] Beranda: penjelasan paket dulu, lalu kartu link bio dan buku menu jadi satu slider bergantian
+- [x] Beranda: slider bergambar HP diletakkan di atas, penjelasan paket di bawahnya
+- [x] Beranda: paket review jadi slider kotak rapi seperti kotak harga Hostinger
