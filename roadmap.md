@@ -86,3 +86,6 @@
 - [x] Ketentuan link bio: perpanjangan setelah 1 tahun tanpa nominal harga, arahkan tanya admin
 - [x] Jaga web tetap cepat (video banner ringan di HP, gambar kategori dimuat saat perlu)
 - [x] Buku menu digital: contoh brand sushi (Sushi Nami), halaman tersusun ke bawah
+- [x] Buku menu: setiap menu punya foto sendiri (sinematik, tanpa latar) dengan deskripsi dan harga
+- [x] Buku menu: sumpit hanya di foto menu sushi; minuman, ramen, dan lainnya tanpa sumpit
+- [x] Buku menu: foto ramen dibuat bagus (bagian ramen ikut tampil menarik)

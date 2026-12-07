@@ -2,12 +2,25 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import photoBerdua from "@/assets/local/bukumenu/float-berdua.webp";
 import photoBoat from "@/assets/local/bukumenu/float-boat.webp";
-import logoSushiNami from "@/assets/local/bukumenu/logo.webp";
+import photoCalifornia from "@/assets/local/bukumenu/float-california.webp";
+import photoEbi from "@/assets/local/bukumenu/float-ebi.webp";
+import photoGyoza from "@/assets/local/bukumenu/float-gyoza.webp";
+import photoKatsudon from "@/assets/local/bukumenu/float-katsudon.webp";
+import photoLychee from "@/assets/local/bukumenu/float-lychee.webp";
+import photoMakanSiang from "@/assets/local/bukumenu/float-makan-siang.webp";
 import photoMatcha from "@/assets/local/bukumenu/float-matcha.webp";
+import photoMentai from "@/assets/local/bukumenu/float-mentai.webp";
+import photoMineral from "@/assets/local/bukumenu/float-mineral.webp";
+import photoMisoRamen from "@/assets/local/bukumenu/float-miso-ramen.webp";
 import photoNigiri from "@/assets/local/bukumenu/float-nigiri.webp";
+import photoOcha from "@/assets/local/bukumenu/float-ocha.webp";
 import photoRamen from "@/assets/local/bukumenu/float-ramen.webp";
 import photoRoll from "@/assets/local/bukumenu/float-roll.webp";
+import photoTuna from "@/assets/local/bukumenu/float-tuna.webp";
+import photoYuzu from "@/assets/local/bukumenu/float-yuzu.webp";
+import logoSushiNami from "@/assets/local/bukumenu/logo.webp";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -31,12 +44,12 @@ export const Route = createFileRoute("/contoh-buku-menu")({
   component: MenuBookPage,
 });
 
-/** Made-up sample business: every name and price below is illustration only. */
-type Dish = { name: string; note: string; price: string; photo?: string; hot?: true };
-type MenuPage = { id: string; tab: string; title: string; subtitle: string; dishes: Dish[]; extras?: { name: string; price: string }[] };
-
-/** Every dish shown as one price row; the first photo floats beside the list. */
-const rowsOf = (page: MenuPage) => [...page.dishes.map((d) => ({ name: d.name, note: d.note, price: d.price, hot: d.hot })), ...(page.extras ?? []).map((e) => ({ ...e, note: undefined, hot: undefined }))];
+/**
+ * Made-up sample business: every name and price below is illustration only.
+ * Every dish carries its own photo, shot on black so it blends into the page. Chopsticks appear only on sushi photos.
+ */
+type Dish = { name: string; portion: string; note: string; price: string; photo: string; hot?: true };
+type MenuPage = { id: string; tab: string; title: string; subtitle: string; dishes: Dish[] };
 
 const MENU_PAGES: MenuPage[] = [
   {
@@ -45,14 +58,12 @@ const MENU_PAGES: MenuPage[] = [
     title: "Sushi favorit",
     subtitle: "Ikan segar, dibuat saat dipesan",
     dishes: [
-      { name: "Salmon nigiri", note: "4 potong", price: "45k", photo: photoNigiri, hot: true },
-      { name: "Dragon roll", note: "Alpukat, tobiko, 8 potong", price: "55k", photo: photoRoll },
-    ],
-    extras: [
-      { name: "Tuna nigiri", price: "42k" },
-      { name: "California roll", price: "38k" },
-      { name: "Salmon mentai roll", price: "49k" },
-      { name: "Ebi tempura roll", price: "45k" },
+      { name: "Salmon nigiri", portion: "4 potong", note: "Irisan salmon tebal dan lembut di atas nasi sushi hangat, ditabur wijen.", price: "45k", photo: photoNigiri, hot: true },
+      { name: "Tuna nigiri", portion: "4 potong", note: "Tuna merah segar yang bersih di lidah, dengan sedikit wasabi di dalamnya.", price: "42k", photo: photoTuna },
+      { name: "Dragon roll", portion: "8 potong", note: "Isi udang dan timun, diselimuti alpukat, tobiko, dan saus manis gurih.", price: "55k", photo: photoRoll },
+      { name: "California roll", portion: "8 potong", note: "Crab stick, alpukat, dan timun dengan balutan tobiko yang meletup di mulut.", price: "38k", photo: photoCalifornia },
+      { name: "Salmon mentai roll", portion: "8 potong", note: "Salmon dengan saus mentai creamy yang dibakar sampai harum.", price: "49k", photo: photoMentai, hot: true },
+      { name: "Ebi tempura roll", portion: "8 potong", note: "Udang tempura renyah di dalam roll, disiram saus teriyaki dan wijen.", price: "45k", photo: photoEbi },
     ],
   },
   {
@@ -60,11 +71,11 @@ const MENU_PAGES: MenuPage[] = [
     tab: "Ramen",
     title: "Ramen hangat",
     subtitle: "Kuah gurih dimasak 12 jam",
-    dishes: [{ name: "Chicken ramen", note: "Telur ajitama, nori, daun bawang", price: "48k", photo: photoRamen, hot: true }],
-    extras: [
-      { name: "Spicy miso ramen", price: "50k" },
-      { name: "Chicken katsu don", price: "42k" },
-      { name: "Gyoza ayam (5 pcs)", price: "28k" },
+    dishes: [
+      { name: "Chicken ramen", portion: "1 mangkuk", note: "Kuah kaldu ayam bening yang gurih, chashu ayam, telur ajitama, nori, dan daun bawang.", price: "48k", photo: photoRamen, hot: true },
+      { name: "Spicy miso ramen", portion: "1 mangkuk", note: "Kuah miso pedas yang kental dengan ayam cincang, jagung manis, tauge, dan telur.", price: "50k", photo: photoMisoRamen },
+      { name: "Chicken katsu don", portion: "1 mangkuk", note: "Nasi hangat dengan katsu ayam renyah, telur lembut, dan bawang bombai manis.", price: "42k", photo: photoKatsudon },
+      { name: "Gyoza ayam", portion: "5 pcs", note: "Dipanggang sampai bawahnya garing, isinya juicy, disajikan dengan saus shoyu.", price: "28k", photo: photoGyoza },
     ],
   },
   {
@@ -72,28 +83,26 @@ const MENU_PAGES: MenuPage[] = [
     tab: "Minuman",
     title: "Minuman segar",
     subtitle: "Teman makan sushi",
-    dishes: [{ name: "Iced matcha latte", note: "Matcha asli, susu segar", price: "28k", photo: photoMatcha }],
-    extras: [
-      { name: "Ocha (free refill)", price: "12k" },
-      { name: "Yuzu soda", price: "25k" },
-      { name: "Lychee tea", price: "22k" },
-      { name: "Air mineral", price: "8k" },
+    dishes: [
+      { name: "Iced matcha latte", portion: "Dingin", note: "Matcha asli yang dikocok segar, bertemu susu dingin yang lembut.", price: "28k", photo: photoMatcha, hot: true },
+      { name: "Ocha", portion: "Free refill", note: "Teh hijau Jepang hangat tanpa gula, bebas isi ulang selama makan.", price: "12k", photo: photoOcha },
+      { name: "Yuzu soda", portion: "Dingin", note: "Soda dingin dengan jeruk yuzu yang asam segar dan wangi.", price: "25k", photo: photoYuzu },
+      { name: "Lychee tea", portion: "Dingin", note: "Teh dingin manis ringan dengan buah leci utuh di dalamnya.", price: "22k", photo: photoLychee },
+      { name: "Air mineral", portion: "Botol", note: "Air mineral dingin dalam botol kaca.", price: "8k", photo: photoMineral },
     ],
   },
   {
     id: "paket",
     tab: "Paket",
-    title: "Sushi boat",
-    subtitle: "Buat rame-rame, 3–4 orang",
-    dishes: [{ name: "Sushi boat Nami", note: "Nigiri, maki, dan sashimi campur", price: "185k", photo: photoBoat, hot: true }],
-    extras: [
-      { name: "Paket berdua: 2 roll + 2 ocha", price: "99k" },
-      { name: "Paket makan siang: ramen + ocha", price: "52k" },
+    title: "Paket hemat",
+    subtitle: "Lebih seru dimakan bareng",
+    dishes: [
+      { name: "Sushi boat Nami", portion: "3–4 orang", note: "Campuran nigiri, maki, dan sashimi pilihan dalam satu sajian besar.", price: "185k", photo: photoBoat, hot: true },
+      { name: "Paket berdua", portion: "2 orang", note: "Dua roll pilihan ditambah dua ocha hangat, pas untuk makan berdua.", price: "99k", photo: photoBerdua },
+      { name: "Paket makan siang", portion: "1 orang", note: "Chicken ramen dan ocha, tersedia setiap hari sampai pukul 15.00.", price: "52k", photo: photoMakanSiang },
     ],
   },
 ];
-
-
 
 function MenuBookPage() {
   const bookRef = useRef<HTMLDivElement>(null);
@@ -176,53 +185,48 @@ function MenuBookPage() {
         </nav>
 
         <div ref={bookRef} className="mt-6 flex flex-col gap-14">
-          {MENU_PAGES.map((page, i) => {
-            const photo = page.dishes.find((d) => d.photo)?.photo;
-            const flip = i % 2 === 1;
-            return (
-              <section key={page.id} data-page={i} aria-labelledby={`bab-${page.id}`} className="relative scroll-mt-20">
-                <div className={cn("relative flex items-end gap-2 px-4", flip && "flex-row-reverse")}>
-                  <div className={cn("min-w-0 flex-1 pb-6", flip && "text-right")}>
-                    <p className="text-[0.7rem] font-semibold uppercase tracking-[0.3em] text-menu-red">
-                      {String(i + 1).padStart(2, "0")} / {String(MENU_PAGES.length).padStart(2, "0")}
-                    </p>
-                    <h2 id={`bab-${page.id}`} className="mt-2 font-logo text-4xl font-extrabold uppercase leading-[0.95]">
-                      {page.title}
-                    </h2>
-                    <p className="mt-2 text-sm opacity-80">{page.subtitle}</p>
-                  </div>
-                  {photo && (
-                    <img
-                      src={photo}
-                      alt={page.dishes[0]?.name ?? page.title}
-                      width={720}
-                      height={720}
-                      loading={i === 0 ? "eager" : "lazy"}
-                      decoding="async"
-                      style={{ animationDelay: `${i * -1.5}s` }}
-                      className={cn("creator-menu-float w-[55%] shrink-0 mix-blend-lighten", flip ? "-ml-6" : "-mr-6")}
-                    />
-                  )}
-                </div>
-                <ul className={cn("relative mx-4 space-y-4 border-menu-red bg-menu-paper/5 p-5 backdrop-blur-sm", flip ? "border-r-4" : "border-l-4")}>
-                  {rowsOf(page).map((row) => (
-                    <li key={row.name}>
-                      <div className="flex items-baseline gap-2">
-                        <span className="min-w-0 font-logo text-base font-bold">{row.name}</span>
-                        {row.hot && (
-                          <span className="shrink-0 rounded-sm bg-menu-red px-1.5 py-0.5 text-[0.6rem] font-bold uppercase tracking-wider">Terlaris</span>
+          {MENU_PAGES.map((page, i) => (
+            <section key={page.id} data-page={i} aria-labelledby={`bab-${page.id}`} className="relative scroll-mt-20">
+              <div className="border-l-4 border-menu-red px-4">
+                <p className="text-[0.7rem] font-semibold uppercase tracking-[0.3em] text-menu-red">
+                  {String(i + 1).padStart(2, "0")} / {String(MENU_PAGES.length).padStart(2, "0")}
+                </p>
+                <h2 id={`bab-${page.id}`} className="mt-1 font-logo text-4xl font-extrabold uppercase leading-[0.95]">
+                  {page.title}
+                </h2>
+                <p className="mt-2 text-sm opacity-80">{page.subtitle}</p>
+              </div>
+              <ul className="mt-2 divide-y divide-menu-paper/10">
+                {page.dishes.map((dish, j) => {
+                  const flip = j % 2 === 1;
+                  return (
+                    <li key={dish.name} className={cn("flex items-center gap-1 py-2", flip ? "flex-row-reverse pl-4" : "pr-4")}>
+                      <img
+                        src={dish.photo}
+                        alt={`Foto ${dish.name}`}
+                        width={720}
+                        height={720}
+                        loading={i === 0 && j === 0 ? "eager" : "lazy"}
+                        decoding="async"
+                        style={{ animationDelay: `${(i + j) * -1.5}s` }}
+                        className="creator-menu-float w-[46%] shrink-0 mix-blend-lighten"
+                      />
+                      <div className={cn("min-w-0 flex-1", flip && "text-right")}>
+                        {dish.hot && (
+                          <span className="inline-block rounded-sm bg-menu-red px-1.5 py-0.5 text-[0.6rem] font-bold uppercase tracking-wider">Terlaris</span>
                         )}
-                        <span className="flex-1 border-b-2 border-dotted border-menu-paper/30" aria-hidden="true" />
-                        <span className="font-logo text-lg font-extrabold text-menu-red">{row.price}</span>
+                        <h3 className="mt-1 font-logo text-xl font-extrabold uppercase leading-tight">{dish.name}</h3>
+                        <p className="text-[0.7rem] font-semibold uppercase tracking-[0.2em] opacity-75">{dish.portion}</p>
+                        <p className="mt-1.5 text-xs leading-5 opacity-80">{dish.note}</p>
+                        <p className="mt-1.5 font-logo text-2xl font-extrabold leading-none text-menu-red">{dish.price}</p>
                       </div>
-                      {row.note && <p className="text-xs opacity-75">{row.note}</p>}
                     </li>
-                  ))}
-                </ul>
-                <p className="mx-4 mt-3 text-[0.7rem] opacity-75">Harga belum termasuk pajak · contoh ilustrasi</p>
-              </section>
-            );
-          })}
+                  );
+                })}
+              </ul>
+              <p className="mx-4 mt-3 text-[0.7rem] opacity-75">Harga belum termasuk pajak · contoh ilustrasi</p>
+            </section>
+          ))}
         </div>
 
         <div className="mx-4 mt-8 rounded-[1.75rem] bg-menu-red p-5 shadow-2xl">
