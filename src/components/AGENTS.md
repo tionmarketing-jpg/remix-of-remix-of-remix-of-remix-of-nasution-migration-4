@@ -1,0 +1,2 @@
+- The menu-book preview (`src/components/menu-book-mock.tsx`: `MenuBookMock` picture + `MenuBookBanner` card) mirrors the link-bio preview and sits on `/` (`peek`) and `/campaign`; the sample name comes from `MENU_BOOK_SAMPLE` so preview and sample page cannot drift.
+- Sweeping text sheens (`.creator-menu-shine`, `.creator-bio-shine`) set their gradient only inside the `@supports` + no-reduced-motion block; outside it the text is a solid colour, so nothing depends on text clipping.
