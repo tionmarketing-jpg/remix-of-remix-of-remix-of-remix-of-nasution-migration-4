@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import photoBerdua from "@/assets/local/bukumenu/float-berdua.webp";
@@ -231,7 +231,7 @@ function MenuBookPage() {
 
         <div className="mx-4 mt-8 rounded-[1.75rem] bg-menu-red p-5 shadow-2xl">
           <p className="inline-flex items-center gap-1.5 font-logo text-sm font-bold">
-            <Sparkles className="h-4 w-4" aria-hidden="true" /> Bonus campaign
+            Bonus campaign
           </p>
           <p className="mt-1 font-logo text-2xl font-extrabold leading-tight">Mau buku menu digital seperti ini?</p>
           <p className="mt-1 text-sm">Warna, foto, dan menunya mengikuti usahamu.</p>
