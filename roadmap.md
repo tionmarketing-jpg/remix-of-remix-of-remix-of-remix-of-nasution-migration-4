@@ -89,3 +89,4 @@
 - [x] Buku menu: setiap menu punya foto sendiri (sinematik, tanpa latar) dengan deskripsi dan harga
 - [x] Buku menu: sumpit hanya di foto menu sushi; minuman, ramen, dan lainnya tanpa sumpit
 - [x] Buku menu: foto ramen dibuat bagus (bagian ramen ikut tampil menarik)
+- [x] Buku menu: menu yang isinya banyak (sushi, roll, gyoza, paket) difoto tersaji di piring sushi

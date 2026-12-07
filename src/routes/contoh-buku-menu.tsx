@@ -48,7 +48,7 @@ export const Route = createFileRoute("/contoh-buku-menu")({
  * Made-up sample business: every name and price below is illustration only.
  * Every dish carries its own photo, shot on black so it blends into the page. Chopsticks appear only on sushi photos.
  */
-type Dish = { name: string; portion: string; note: string; price: string; photo: string; hot?: true };
+type Dish = { name: string; portion: string; note: string; price: string; photo: string; hot?: true; /** Served on a wide plate: the square photo is cropped to a landscape frame. */ plated?: true };
 type MenuPage = { id: string; tab: string; title: string; subtitle: string; dishes: Dish[] };
 
 const MENU_PAGES: MenuPage[] = [
@@ -58,12 +58,12 @@ const MENU_PAGES: MenuPage[] = [
     title: "Sushi favorit",
     subtitle: "Ikan segar, dibuat saat dipesan",
     dishes: [
-      { name: "Salmon nigiri", portion: "4 potong", note: "Irisan salmon tebal dan lembut di atas nasi sushi hangat, ditabur wijen.", price: "45k", photo: photoNigiri, hot: true },
-      { name: "Tuna nigiri", portion: "4 potong", note: "Tuna merah segar yang bersih di lidah, dengan sedikit wasabi di dalamnya.", price: "42k", photo: photoTuna },
-      { name: "Dragon roll", portion: "8 potong", note: "Isi udang dan timun, diselimuti alpukat, tobiko, dan saus manis gurih.", price: "55k", photo: photoRoll },
-      { name: "California roll", portion: "8 potong", note: "Crab stick, alpukat, dan timun dengan balutan tobiko yang meletup di mulut.", price: "38k", photo: photoCalifornia },
-      { name: "Salmon mentai roll", portion: "8 potong", note: "Salmon dengan saus mentai creamy yang dibakar sampai harum.", price: "49k", photo: photoMentai, hot: true },
-      { name: "Ebi tempura roll", portion: "8 potong", note: "Udang tempura renyah di dalam roll, disiram saus teriyaki dan wijen.", price: "45k", photo: photoEbi },
+      { name: "Salmon nigiri", portion: "4 potong", note: "Irisan salmon tebal dan lembut di atas nasi sushi hangat, ditabur wijen.", price: "45k", photo: photoNigiri, hot: true, plated: true },
+      { name: "Tuna nigiri", portion: "4 potong", note: "Tuna merah segar yang bersih di lidah, dengan sedikit wasabi di dalamnya.", price: "42k", photo: photoTuna, plated: true },
+      { name: "Dragon roll", portion: "8 potong", note: "Isi udang dan timun, diselimuti alpukat, tobiko, dan saus manis gurih.", price: "55k", photo: photoRoll, plated: true },
+      { name: "California roll", portion: "8 potong", note: "Crab stick, alpukat, dan timun dengan balutan tobiko yang meletup di mulut.", price: "38k", photo: photoCalifornia, plated: true },
+      { name: "Salmon mentai roll", portion: "8 potong", note: "Salmon dengan saus mentai creamy yang dibakar sampai harum.", price: "49k", photo: photoMentai, hot: true, plated: true },
+      { name: "Ebi tempura roll", portion: "8 potong", note: "Udang tempura renyah di dalam roll, disiram saus teriyaki dan wijen.", price: "45k", photo: photoEbi, plated: true },
     ],
   },
   {
@@ -75,7 +75,7 @@ const MENU_PAGES: MenuPage[] = [
       { name: "Chicken ramen", portion: "1 mangkuk", note: "Kuah kaldu ayam bening yang gurih, chashu ayam, telur ajitama, nori, dan daun bawang.", price: "48k", photo: photoRamen, hot: true },
       { name: "Spicy miso ramen", portion: "1 mangkuk", note: "Kuah miso pedas yang kental dengan ayam cincang, jagung manis, tauge, dan telur.", price: "50k", photo: photoMisoRamen },
       { name: "Chicken katsu don", portion: "1 mangkuk", note: "Nasi hangat dengan katsu ayam renyah, telur lembut, dan bawang bombai manis.", price: "42k", photo: photoKatsudon },
-      { name: "Gyoza ayam", portion: "5 pcs", note: "Dipanggang sampai bawahnya garing, isinya juicy, disajikan dengan saus shoyu.", price: "28k", photo: photoGyoza },
+      { name: "Gyoza ayam", portion: "5 pcs", note: "Dipanggang sampai bawahnya garing, isinya juicy, disajikan dengan saus shoyu.", price: "28k", photo: photoGyoza, plated: true },
     ],
   },
   {
@@ -97,8 +97,8 @@ const MENU_PAGES: MenuPage[] = [
     title: "Paket hemat",
     subtitle: "Lebih seru dimakan bareng",
     dishes: [
-      { name: "Sushi boat Nami", portion: "3–4 orang", note: "Campuran nigiri, maki, dan sashimi pilihan dalam satu sajian besar.", price: "185k", photo: photoBoat, hot: true },
-      { name: "Paket berdua", portion: "2 orang", note: "Dua roll pilihan ditambah dua ocha hangat, pas untuk makan berdua.", price: "99k", photo: photoBerdua },
+      { name: "Sushi boat Nami", portion: "3–4 orang", note: "Campuran nigiri, maki, dan sashimi pilihan dalam satu sajian besar.", price: "185k", photo: photoBoat, hot: true, plated: true },
+      { name: "Paket berdua", portion: "2 orang", note: "Dua roll pilihan ditambah dua ocha hangat, pas untuk makan berdua.", price: "99k", photo: photoBerdua, plated: true },
       { name: "Paket makan siang", portion: "1 orang", note: "Chicken ramen dan ocha, tersedia setiap hari sampai pukul 15.00.", price: "52k", photo: photoMakanSiang },
     ],
   },
@@ -209,7 +209,7 @@ function MenuBookPage() {
                         loading={i === 0 && j === 0 ? "eager" : "lazy"}
                         decoding="async"
                         style={{ animationDelay: `${(i + j) * -1.5}s` }}
-                        className="creator-menu-float w-[46%] shrink-0 mix-blend-lighten"
+                        className={cn("creator-menu-float shrink-0 mix-blend-lighten", dish.plated ? "aspect-[4/3] w-[52%] object-cover" : "w-[46%]")}
                       />
                       <div className={cn("min-w-0 flex-1", flip && "text-right")}>
                         {dish.hot && (
