@@ -554,6 +554,13 @@ function LinkBioSamplePage() {
             Daftar campaign <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
+
+        <p className="mt-6 text-center text-xs text-foreground">
+          Link bio ini dibuat oleh{" "}
+          <Link to="/" className="font-semibold underline underline-offset-4">
+            Nasution Boy
+          </Link>
+        </p>
       </main>
 
       <p

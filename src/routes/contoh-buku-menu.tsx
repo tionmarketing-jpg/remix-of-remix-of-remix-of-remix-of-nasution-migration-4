@@ -241,6 +241,13 @@ function MenuBookPage() {
             </Link>
           </Button>
         </div>
+
+        <p className="mt-6 px-4 text-center text-xs text-menu-paper">
+          Buku menu digital ini dibuat oleh{" "}
+          <Link to="/" className="font-semibold underline underline-offset-4">
+            Nasution Boy
+          </Link>
+        </p>
       </main>
     </div>
   );
