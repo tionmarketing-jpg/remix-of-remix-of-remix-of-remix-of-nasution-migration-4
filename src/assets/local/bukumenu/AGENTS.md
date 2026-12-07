@@ -1,0 +1,1 @@
+- Photos for `/contoh-buku-menu`: every dish has its own 720px WebP shot on pure black, blended with `mix-blend-lighten` so it reads as a cutout on the black page; chopsticks appear only on sushi photos (owner's request).
