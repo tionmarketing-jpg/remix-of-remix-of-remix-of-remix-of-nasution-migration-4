@@ -1,0 +1,72 @@
+[
+ {
+  "capability": "code",
+  "source": "github batyu8171/remix-of-remix-of-remix-of-remix-of-remix-of-nasution-boy-migration-5",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "bundled media (956 local images, videos, PDF in src/assets/local)",
+  "source": "repository",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "unused CDN asset pointers (430 *.asset.json of another project)",
+  "source": "repository",
+  "outcome": "drop",
+  "status": "n/a",
+  "next_action": "none; no code imports them and they point at the old project's storage"
+ },
+ {
+  "capability": "database/schema/records",
+  "source": "none detected",
+  "outcome": "n/a",
+  "status": "n/a",
+  "next_action": "none"
+ },
+ {
+  "capability": "auth identities/authorization",
+  "source": "none detected",
+  "outcome": "n/a",
+  "status": "n/a",
+  "next_action": "none"
+ },
+ {
+  "capability": "external providers/secrets",
+  "source": "none detected (Google Fonts link, Instagram/TikTok/Threads outbound links only)",
+  "outcome": "preserve",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "public endpoints/webhooks/schedules",
+  "source": "none detected (no server functions or api routes)",
+  "outcome": "n/a",
+  "status": "n/a",
+  "next_action": "none"
+ },
+ {
+  "capability": "security headers middleware + inspect deterrent",
+  "source": "src/start.ts, src/server.ts, src/lib/security-headers.ts",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "vercel build config",
+  "source": "vercel.json, vite.config.ts",
+  "outcome": "preserve",
+  "status": "migrated",
+  "next_action": "not exercised here; applies only when built on Vercel"
+ },
+ {
+  "capability": "verification",
+  "source": "-",
+  "outcome": "build OK, 39 tests pass, 9 routes load on desktop and phone with no broken media",
+  "status": "verified",
+  "next_action": "none"
+ }
+]

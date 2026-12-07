@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CampaignRouteImport } from './routes/campaign'
+import { Route as ContohBukuMenuRouteImport } from './routes/contoh-buku-menu'
+import { Route as ContohLinkBioRouteImport } from './routes/contoh-link-bio'
+import { Route as GaleriRouteImport } from './routes/galeri'
+import { Route as Invoice3secondRouteImport } from './routes/invoice-3second'
+import { Route as KerjaSamaRouteImport } from './routes/kerja-sama'
+import { Route as ReviewRouteImport } from './routes/review'
+import { Route as StorylineCallumRouteImport } from './routes/storyline-callum'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CampaignRoute = CampaignRouteImport.update({
+  id: '/campaign',
+  path: '/campaign',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContohBukuMenuRoute = ContohBukuMenuRouteImport.update({
+  id: '/contoh-buku-menu',
+  path: '/contoh-buku-menu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContohLinkBioRoute = ContohLinkBioRouteImport.update({
+  id: '/contoh-link-bio',
+  path: '/contoh-link-bio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GaleriRoute = GaleriRouteImport.update({
+  id: '/galeri',
+  path: '/galeri',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Invoice3secondRoute = Invoice3secondRouteImport.update({
+  id: '/invoice-3second',
+  path: '/invoice-3second',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KerjaSamaRoute = KerjaSamaRouteImport.update({
+  id: '/kerja-sama',
+  path: '/kerja-sama',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReviewRoute = ReviewRouteImport.update({
+  id: '/review',
+  path: '/review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StorylineCallumRoute = StorylineCallumRouteImport.update({
+  id: '/storyline-callum',
+  path: '/storyline-callum',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/campaign': typeof CampaignRoute
+  '/contoh-buku-menu': typeof ContohBukuMenuRoute
+  '/contoh-link-bio': typeof ContohLinkBioRoute
+  '/galeri': typeof GaleriRoute
+  '/invoice-3second': typeof Invoice3secondRoute
+  '/kerja-sama': typeof KerjaSamaRoute
+  '/review': typeof ReviewRoute
+  '/storyline-callum': typeof StorylineCallumRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/campaign': typeof CampaignRoute
+  '/contoh-buku-menu': typeof ContohBukuMenuRoute
+  '/contoh-link-bio': typeof ContohLinkBioRoute
+  '/galeri': typeof GaleriRoute
+  '/invoice-3second': typeof Invoice3secondRoute
+  '/kerja-sama': typeof KerjaSamaRoute
+  '/review': typeof ReviewRoute
+  '/storyline-callum': typeof StorylineCallumRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/campaign': typeof CampaignRoute
+  '/contoh-buku-menu': typeof ContohBukuMenuRoute
+  '/contoh-link-bio': typeof ContohLinkBioRoute
+  '/galeri': typeof GaleriRoute
+  '/invoice-3second': typeof Invoice3secondRoute
+  '/kerja-sama': typeof KerjaSamaRoute
+  '/review': typeof ReviewRoute
+  '/storyline-callum': typeof StorylineCallumRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/campaign'
+    | '/contoh-buku-menu'
+    | '/contoh-link-bio'
+    | '/galeri'
+    | '/invoice-3second'
+    | '/kerja-sama'
+    | '/review'
+    | '/storyline-callum'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/campaign'
+    | '/contoh-buku-menu'
+    | '/contoh-link-bio'
+    | '/galeri'
+    | '/invoice-3second'
+    | '/kerja-sama'
+    | '/review'
+    | '/storyline-callum'
+  id:
+    | '__root__'
+    | '/'
+    | '/campaign'
+    | '/contoh-buku-menu'
+    | '/contoh-link-bio'
+    | '/galeri'
+    | '/invoice-3second'
+    | '/kerja-sama'
+    | '/review'
+    | '/storyline-callum'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CampaignRoute: typeof CampaignRoute
+  ContohBukuMenuRoute: typeof ContohBukuMenuRoute
+  ContohLinkBioRoute: typeof ContohLinkBioRoute
+  GaleriRoute: typeof GaleriRoute
+  Invoice3secondRoute: typeof Invoice3secondRoute
+  KerjaSamaRoute: typeof KerjaSamaRoute
+  ReviewRoute: typeof ReviewRoute
+  StorylineCallumRoute: typeof StorylineCallumRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/campaign': {
+      id: '/campaign'
+      path: '/campaign'
+      fullPath: '/campaign'
+      preLoaderRoute: typeof CampaignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contoh-buku-menu': {
+      id: '/contoh-buku-menu'
+      path: '/contoh-buku-menu'
+      fullPath: '/contoh-buku-menu'
+      preLoaderRoute: typeof ContohBukuMenuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contoh-link-bio': {
+      id: '/contoh-link-bio'
+      path: '/contoh-link-bio'
+      fullPath: '/contoh-link-bio'
+      preLoaderRoute: typeof ContohLinkBioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/galeri': {
+      id: '/galeri'
+      path: '/galeri'
+      fullPath: '/galeri'
+      preLoaderRoute: typeof GaleriRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/invoice-3second': {
+      id: '/invoice-3second'
+      path: '/invoice-3second'
+      fullPath: '/invoice-3second'
+      preLoaderRoute: typeof Invoice3secondRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kerja-sama': {
+      id: '/kerja-sama'
+      path: '/kerja-sama'
+      fullPath: '/kerja-sama'
+      preLoaderRoute: typeof KerjaSamaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/review': {
+      id: '/review'
+      path: '/review'
+      fullPath: '/review'
+      preLoaderRoute: typeof ReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/storyline-callum': {
+      id: '/storyline-callum'
+      path: '/storyline-callum'
+      fullPath: '/storyline-callum'
+      preLoaderRoute: typeof StorylineCallumRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CampaignRoute: CampaignRoute,
+  ContohBukuMenuRoute: ContohBukuMenuRoute,
+  ContohLinkBioRoute: ContohLinkBioRoute,
+  GaleriRoute: GaleriRoute,
+  Invoice3secondRoute: Invoice3secondRoute,
+  KerjaSamaRoute: KerjaSamaRoute,
+  ReviewRoute: ReviewRoute,
+  StorylineCallumRoute: StorylineCallumRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

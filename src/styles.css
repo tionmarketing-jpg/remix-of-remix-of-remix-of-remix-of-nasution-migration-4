@@ -30,6 +30,9 @@
  */
 
 @theme inline {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-logo: "Baloo 2", "Manrope", ui-sans-serif, system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -51,12 +54,26 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-bronze: var(--bronze);
+  --color-bronze-soft: var(--bronze-soft);
+  --color-latte: var(--latte);
+  --color-latte-soft: var(--latte-soft);
+  --color-menu-blue: var(--menu-blue);
+  --color-menu-blue-deep: var(--menu-blue-deep);
+  --color-menu-red: var(--menu-red);
+  --color-menu-paper: var(--menu-paper);
+  --color-menu-ink: var(--menu-ink);
+  --color-bronze-foreground: var(--bronze-foreground);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-ring-offset-background: var(--background);
+  --color-focus-outline: var(--focus-outline);
+  --color-focus-halo: var(--focus-halo);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -73,26 +90,44 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --radius: 0.25rem;
+  --background: oklch(96.2% 0.008 80);
+  --foreground: oklch(22% 0 0);
+  --card: oklch(98.5% 0.004 80);
+  --card-foreground: oklch(22% 0 0);
+  --popover: oklch(98.5% 0.004 80);
+  --popover-foreground: oklch(22% 0 0);
+  --primary: oklch(22% 0 0);
+  --primary-foreground: oklch(96.2% 0.008 80);
+  --secondary: oklch(92.5% 0.012 80);
+  --secondary-foreground: oklch(22% 0 0);
+  --muted: oklch(92.5% 0.012 80);
+  --muted-foreground: oklch(48% 0.012 70);
+  --accent: oklch(60% 0.065 70);
+  --accent-foreground: oklch(98.5% 0.004 80);
+  --bronze: oklch(52% 0.065 70);
+  /* Lighter bronze for small text on the dark ink surface, where --bronze is too dim. */
+  --bronze-soft: oklch(78% 0.075 68);
+  /* Light coffee browns for the sample link-bio page: page backdrop and its card. */
+  --latte: oklch(84% 0.05 68);
+  --latte-soft: oklch(91.5% 0.035 72);
+  /* Playful poster palette for the sample digital menu book only. */
+  --menu-blue: oklch(42% 0.19 263);
+  --menu-blue-deep: oklch(29% 0.15 264);
+  --menu-red: oklch(54% 0.21 25);
+  --menu-paper: oklch(97% 0.015 85);
+  --menu-ink: oklch(0% 0 0);
+  --bronze-foreground: oklch(98.5% 0.004 80);
+  --ink: oklch(20% 0.004 70);
+  --ink-foreground: oklch(94% 0.01 80);
+  --focus-outline: var(--ink);
+  --focus-halo: var(--ink-foreground);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --border: oklch(86% 0.014 80);
+  --input: oklch(86% 0.014 80);
+  --ring: oklch(60% 0.065 70);
+  --shadow-soft: 0 20px 40px -24px oklch(20% 0.004 70 / 0.35);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -124,6 +159,12 @@
   --muted-foreground: oklch(0.704 0.04 256.788);
   --accent: oklch(0.279 0.041 260.031);
   --accent-foreground: oklch(0.984 0.003 247.858);
+  --bronze: oklch(52% 0.065 70);
+  /* Lighter bronze for small text on the dark ink surface, where --bronze is too dim. */
+  --bronze-soft: oklch(78% 0.075 68);
+  --bronze-foreground: oklch(98.5% 0.004 80);
+  --ink: oklch(20% 0.004 70);
+  --ink-foreground: oklch(94% 0.01 80);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(1 0 0 / 10%);
@@ -145,6 +186,10 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   * {
     border-color: var(--color-border);
   }
@@ -152,5 +197,910 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
   }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    font-weight: 500;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-logo {
+  font-family: "Baloo 2", "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+.creator-site {
+  /* Elegant black and brown: warm cream surfaces, near-black bands, brown accents. */
+  --background: oklch(95.5% 0.014 75);
+  --foreground: oklch(19% 0.01 60);
+  --card: oklch(97.5% 0.01 75);
+  --card-foreground: oklch(19% 0.01 60);
+  --popover: oklch(97.5% 0.01 75);
+  --popover-foreground: oklch(19% 0.01 60);
+  --primary: oklch(40% 0.055 55);
+  --primary-foreground: oklch(96.5% 0.012 75);
+  --secondary: oklch(90% 0.024 72);
+  --secondary-foreground: oklch(19% 0.01 60);
+  --muted: oklch(90% 0.024 72);
+  --muted-foreground: oklch(46% 0.025 60);
+  --accent: oklch(58% 0.07 62);
+  --accent-foreground: oklch(97.5% 0.01 75);
+  --border: oklch(83% 0.028 72);
+  --input: var(--border);
+  --ring: var(--primary);
+  --ink: oklch(16% 0.008 55);
+  --ink-foreground: oklch(95% 0.014 75);
+  --bronze: oklch(74% 0.075 68);
+  --bronze-soft: oklch(78% 0.075 68);
+  --bronze-foreground: oklch(17% 0.01 55);
+  --creator-overlay:
+    linear-gradient(90deg, oklch(13% 0.008 55 / 0.83), oklch(13% 0.008 55 / 0.35)),
+    linear-gradient(0deg, oklch(13% 0.008 55 / 0.7), transparent 45%);
+  --creator-photo-overlay: linear-gradient(0deg, oklch(12% 0.006 55 / 0.9), transparent 45%);
+  letter-spacing: 0;
+  overflow-x: clip;
+}
+
+.dark .creator-site {
+  --background: oklch(16% 0.008 55);
+  --foreground: oklch(95% 0.014 75);
+  --primary: oklch(76% 0.07 68);
+  --primary-foreground: oklch(16% 0.008 55);
+  --secondary: oklch(24% 0.014 55);
+  --muted: oklch(24% 0.014 55);
+  --muted-foreground: oklch(74% 0.022 70);
+  --border: oklch(34% 0.018 55);
+}
+
+.creator-site h1,
+.creator-site h2,
+.creator-site h3 {
+  letter-spacing: 0;
+}
+
+.creator-hero-overlay {
+  background: none;
+}
+
+.creator-reel-overlay {
+  background: var(--creator-photo-overlay);
+}
+
+.creator-artwork-frame {
+  border: 3px solid var(--background);
+  outline: 1px solid var(--border);
+}
+
+.creator-shape-1 {
+  border-radius: 50% 50% 12% 12%;
+}
+
+.creator-shape-2 {
+  border-radius: 14% 45%;
+}
+
+.creator-shape-3 {
+  border-radius: 45% 45% 45% 12%;
+}
+
+.creator-shape-4 {
+  clip-path: polygon(18% 0, 82% 0, 100% 18%, 100% 82%, 82% 100%, 18% 100%, 0 82%, 0 18%);
+  border-radius: 12%;
+}
+
+.creator-collab-tile {
+  background-color: color-mix(in oklab, var(--ink-foreground) 4%, transparent);
+  border: 1px solid color-mix(in oklab, var(--ink-foreground) 12%, transparent);
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    transform 220ms ease;
+}
+
+.creator-collab-tile:hover {
+  border-color: color-mix(in oklab, var(--bronze) 55%, transparent);
+  background-color: color-mix(in oklab, var(--ink-foreground) 7%, transparent);
+  transform: translateY(-2px);
+}
+
+.creator-benefit-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    transform 220ms ease;
+}
+
+.creator-benefit-card:hover {
+  border-color: color-mix(in oklab, var(--primary) 45%, transparent);
+  background-color: color-mix(in oklab, var(--muted) 55%, transparent);
+  transform: translateY(-2px);
+}
+
+.creator-benefit-pill {
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  color: var(--muted-foreground);
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.creator-benefit-pill[aria-selected="true"] {
+  border-color: var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.creator-benefit-panel {
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--primary) 9%, transparent),
+    var(--card)
+  );
+  border: 1px solid color-mix(in oklab, var(--primary) 24%, transparent);
+  animation: collabReveal 220ms ease-out;
+}
+
+.creator-region-pill {
+  border: 1px solid var(--border);
+  background-color: color-mix(in oklab, var(--muted) 55%, transparent);
+  color: var(--muted-foreground);
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.creator-region-pill[aria-pressed="true"] {
+  border-color: var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.creator-chip-row {
+  scrollbar-width: none;
+}
+
+.creator-chip-row::-webkit-scrollbar {
+  display: none;
+}
+
+.creator-chip-select {
+  cursor: pointer;
+}
+
+.creator-collab-panel {
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--bronze) 12%, transparent),
+    color-mix(in oklab, var(--ink-foreground) 4%, transparent)
+  );
+  border: 1px solid color-mix(in oklab, var(--bronze) 32%, transparent);
+  animation: collabReveal 220ms ease-out;
+}
+
+@keyframes collabReveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.creator-collab-form {
+  color-scheme: dark;
+}
+
+.creator-field-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: color-mix(in oklab, var(--ink-foreground) 75%, transparent);
+}
+
+.creator-field {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in oklab, var(--ink-foreground) 18%, transparent);
+  background-color: color-mix(in oklab, var(--ink-foreground) 5%, transparent);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--ink-foreground);
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+.creator-field::placeholder {
+  color: color-mix(in oklab, var(--ink-foreground) 42%, transparent);
+}
+
+.creator-field:focus {
+  outline: none;
+  border-color: var(--bronze);
+  background-color: color-mix(in oklab, var(--ink-foreground) 8%, transparent);
+}
+
+.creator-field[aria-invalid="true"] {
+  border-color: color-mix(in oklab, var(--bronze) 75%, transparent);
+}
+
+.creator-segment {
+  border: 1px solid color-mix(in oklab, var(--ink-foreground) 18%, transparent);
+  background-color: color-mix(in oklab, var(--ink-foreground) 4%, transparent);
+  color: color-mix(in oklab, var(--ink-foreground) 78%, transparent);
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.creator-segment[aria-pressed="true"] {
+  border-color: var(--bronze);
+  background-color: var(--bronze);
+  color: var(--bronze-foreground);
+}
+
+.creator-collab-output {
+  border: 1px solid color-mix(in oklab, var(--ink-foreground) 14%, transparent);
+  background-color: color-mix(in oklab, var(--ink-foreground) 5%, transparent);
+  color: color-mix(in oklab, var(--ink-foreground) 88%, transparent);
+}
+
+@media (width <= 767px) {
+  .creator-hero-image {
+    /* The frame keeps the video's own 16:9 shape, so nothing is cropped. */
+    object-position: center;
+    height: calc(100vw * 9 / 16);
+    top: 88px;
+  }
+
+  .creator-hero-overlay {
+    background: none;
+    height: 75px;
+    top: 265px;
+  }
+
+  .creator-hero-content {
+    padding-top: calc(100vw * 9 / 16 + 28px);
+    padding-bottom: 32px;
+  }
+
+  .creator-hero-content h1 {
+    font-size: clamp(2.25rem, 11.8vw, 3rem);
+  }
+
+  .creator-hero-content > p {
+    margin-top: 16px;
+  }
+
+  .creator-hero-content > div {
+    margin-top: 24px;
+  }
+}
+
+@media (width >= 768px) {
+  /* Banner takes the video's 16:9 shape (capped), so the video shows uncropped. */
+  .creator-hero {
+    display: flex;
+    flex-direction: column;
+    min-height: min(calc(100vw * 9 / 16), 760px);
+  }
+
+  .creator-hero-image {
+    object-position: center;
+  }
+
+  .creator-hero > header {
+    width: 100%;
+  }
+
+  .creator-hero-content {
+    width: 100%;
+    margin-block: auto;
+  }
+
+  .creator-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      color-mix(in oklab, var(--ink) 96%, transparent) 0%,
+      color-mix(in oklab, var(--ink) 86%, transparent) 42%,
+      color-mix(in oklab, var(--ink) 35%, transparent) 64%,
+      transparent 82%
+    );
+  }
+
+  .creator-hero-content {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .creator-hero-content > p,
+  .creator-hero-content > div {
+    max-width: 46%;
+  }
+
+  .creator-hero-content h1 {
+    max-width: 48%;
+    font-size: 72px;
+  }
+}
+
+/* Tablet gets its own banner proportions: wider text column, name on one line, buttons side by side. */
+@media (768px <= width < 1024px) {
+  .creator-hero-content > p,
+  .creator-hero-content > div {
+    max-width: 64%;
+  }
+
+  .creator-hero-content h1 {
+    max-width: none;
+  }
+
+  .creator-hero-content > div {
+    flex-wrap: nowrap;
+  }
+
+  .creator-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      color-mix(in oklab, var(--ink) 96%, transparent) 0%,
+      color-mix(in oklab, var(--ink) 88%, transparent) 48%,
+      color-mix(in oklab, var(--ink) 45%, transparent) 72%,
+      transparent 92%
+    );
+  }
+}
+
+/* Phone swipe slider; becomes a grid from tablet up (column counts via utility classes) */
+.creator-slider {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1.5rem;
+  margin-inline: -1.5rem;
+  padding-inline: 1.5rem;
+  padding-bottom: 0.75rem;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.creator-slider::-webkit-scrollbar { display: none; }
+.creator-slide { flex-shrink: 0; scroll-snap-align: start; }
+/* Review slider is a one-row grid so every card shares the same title, place and description rows. */
+.creator-review-slider {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(4, auto);
+  grid-auto-columns: calc((100% - 1rem) / 2.2);
+  gap: 0 1rem;
+}
+@media (min-width: 40rem) {
+  .creator-review-slider { grid-auto-columns: calc((100% - 2rem) / 3.15); }
+}
+@media (min-width: 64rem) {
+  .creator-review-slider { grid-auto-columns: calc((100% - 3rem) / 4.15); }
+}
+@media (min-width: 48rem) {
+  .creator-slider:not(.creator-review-slider) { display: grid; overflow: visible; margin-inline: 0; padding-inline: 0; padding-bottom: 0; }
+}
+
+/* "Yang saya review" living artwork: slow pan/zoom, float and light sweep */
+.creator-artwork-frame { position: relative; }
+@media (prefers-reduced-motion: no-preference) {
+  .creator-kenburns { animation: kenburns 14s ease-in-out infinite alternate; animation-delay: inherit; }
+  .creator-float { animation: floaty 6s ease-in-out infinite; animation-delay: inherit; }
+  .creator-shine { background: linear-gradient(115deg, transparent 35%, color-mix(in oklab, var(--background) 55%, transparent) 50%, transparent 65%); background-size: 250% 100%; animation: shine 5s ease-in-out infinite; animation-delay: inherit; mix-blend-mode: soft-light; }
+  .group:hover .creator-kenburns { animation-duration: 5s; }
+}
+@keyframes kenburns { from { transform: scale(1.02) translate(0,0); } to { transform: scale(1.14) translate(-3%,-2%); } }
+@keyframes floaty { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-8px) rotate(-1deg); } }
+@keyframes shine { 0% { background-position: 150% 0; } 60%,100% { background-position: -100% 0; } }
+
+.creator-section-heading {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .creator-heading-revealed {
+    animation: creator-heading-enter 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .creator-heading-revealed > span {
+    display: inline-block;
+    animation: creator-heading-enter 850ms 100ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes creator-heading-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Lightweight motion system: content stays visible before JavaScript and in reduced motion. */
+.creator-nav-link {
+  padding-block: 0.25rem;
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat;
+  transition: background-size 220ms ease;
+}
+
+.creator-nav-link:hover,
+.creator-nav-link:focus-visible {
+  background-size: 100% 1px;
+}
+
+.creator-hero-light {
+  background: radial-gradient(
+    circle at 78% 28%,
+    color-mix(in oklab, var(--bronze) 18%, transparent),
+    transparent 34%
+  );
+  opacity: 0.65;
+}
+
+.creator-reel-card {
+  position: relative;
+  border-radius: var(--radius-sm);
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.creator-reel-card:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 6px;
+}
+
+.creator-reel-media {
+  border: 1px solid color-mix(in oklab, var(--primary) 12%, transparent);
+  box-shadow: 0 12px 28px -24px color-mix(in oklab, var(--ink) 55%, transparent);
+  transition:
+    border-color 260ms ease,
+    box-shadow 260ms ease;
+}
+
+.creator-reel-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 32%,
+    color-mix(in oklab, var(--ink-foreground) 20%, transparent) 50%,
+    transparent 68%
+  );
+  transform: translateX(-140%) skewX(-10deg);
+}
+
+.creator-reel-arrow {
+  transition: transform 220ms ease;
+}
+
+.creator-city {
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.creator-city-dot {
+  transition: transform 180ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .creator-reel-card:hover {
+    transform: translateY(-6px);
+  }
+
+  .creator-reel-card:hover .creator-reel-media {
+    border-color: color-mix(in oklab, var(--primary) 42%, transparent);
+    box-shadow: 0 20px 36px -22px color-mix(in oklab, var(--ink) 58%, transparent);
+  }
+
+  .creator-reel-card:hover .creator-reel-media::after {
+    transform: translateX(140%) skewX(-10deg);
+    transition: transform 700ms ease;
+  }
+
+  .creator-reel-card:hover .creator-reel-arrow {
+    transform: translate(2px, -2px);
+  }
+
+  .creator-city:hover {
+    background-color: color-mix(in oklab, var(--primary) 5%, transparent);
+    transform: translateX(3px);
+  }
+
+  .creator-city:hover .creator-city-dot {
+    transform: scale(1.65);
+  }
+}
+
+/* "Tentang saya": icon tiles.
+   Hover is limited to real pointers, so a tap never leaves a tile stuck mid-motion. */
+.creator-expertise-icon {
+  position: relative;
+  transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.creator-expertise-icon::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 1.25rem;
+  background: radial-gradient(
+    circle at 50% 50%,
+    color-mix(in oklab, var(--bronze) 45%, transparent),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 340ms ease;
+  pointer-events: none;
+}
+
+.creator-expertise-glyph {
+  transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .creator-expertise-item:hover .creator-expertise-icon {
+    transform: translate3d(0, -3px, 0) rotate(-6deg) scale(1.08);
+  }
+
+  .creator-expertise-item:hover .creator-expertise-icon::before {
+    opacity: 1;
+  }
+
+  /* The tile tilts; the symbol inside counter-rotates so it stays readable. */
+  .creator-expertise-item:hover .creator-expertise-glyph {
+    transform: rotate(6deg) scale(1.08);
+  }
+}
+
+/* Touch and click: a short press instead of a hover state that would stick. */
+.creator-expertise-item:active .creator-expertise-icon {
+  transform: translate3d(0, 1px, 0) scale(0.95);
+  transition-duration: 110ms;
+}
+
+.creator-expertise-item:active .creator-expertise-glyph {
+  transform: scale(0.94);
+  transition-duration: 110ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .creator-expertise-icon,
+  .creator-expertise-glyph {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .creator-hero-enter {
+    animation: creator-hero-enter 750ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .creator-hero-content > * {
+    animation: creator-hero-enter 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .creator-hero-content > :nth-child(1) { animation-delay: 100ms; }
+  .creator-hero-content > :nth-child(2) { animation-delay: 180ms; }
+  .creator-hero-content > :nth-child(3) { animation-delay: 270ms; }
+  .creator-hero-content > :nth-child(4) { animation-delay: 350ms; }
+  .creator-hero-content > :nth-child(5) { animation-delay: 430ms; }
+
+  .creator-hero-drift {
+    animation: creator-hero-drift 16s ease-in-out infinite alternate;
+  }
+
+  .creator-hero-light {
+    animation: creator-ambient 8s ease-in-out infinite alternate;
+  }
+
+  .creator-scroll-icon {
+    animation: creator-scroll-cue 1.8s ease-in-out infinite;
+  }
+
+  .creator-reveal-revealed {
+    animation: creator-reveal-enter 680ms var(--creator-delay, 0ms) cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .creator-filter-group {
+    animation: creator-filter-enter 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes creator-hero-enter {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes creator-hero-drift {
+  from { transform: scale(1.015) translate3d(0, 0, 0); }
+  to { transform: scale(1.055) translate3d(-0.8%, -0.5%, 0); }
+}
+
+@keyframes creator-ambient {
+  from { opacity: 0.4; transform: translate3d(-1%, 0, 0) scale(0.98); }
+  to { opacity: 0.8; transform: translate3d(1%, -1%, 0) scale(1.03); }
+}
+
+@keyframes creator-scroll-cue {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+@keyframes creator-reveal-enter {
+  from { opacity: 0; transform: translateY(20px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes creator-filter-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Solid text is the baseline for reduced motion, forced colors and browsers
+   without text clipping. Otherwise the bronze sheen keeps drifting across. */
+.creator-wordmark {
+  display: inline-block;
+  color: var(--ink-foreground);
+  background-image: linear-gradient(
+    100deg,
+    var(--ink-foreground) 0%,
+    var(--ink-foreground) 16%,
+    color-mix(in oklab, var(--bronze) 40%, var(--ink-foreground)) 22%,
+    var(--bronze) 26%,
+    color-mix(in oklab, var(--bronze) 55%, var(--ink-foreground)) 31%,
+    var(--ink-foreground) 38%,
+    var(--ink-foreground) 62%,
+    color-mix(in oklab, var(--bronze) 22%, var(--ink-foreground)) 68%,
+    var(--ink-foreground) 74%,
+    var(--ink-foreground) 100%
+  );
+  background-size: 200% 100%;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .creator-wordmark {
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .creator-wordmark {
+    animation: creator-wordmark-sheen 7s linear infinite;
+  }
+}
+
+@media (forced-colors: active) {
+  .creator-wordmark {
+    background-image: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    color: CanvasText;
+    animation: none;
+  }
+}
+
+@keyframes creator-wordmark-sheen {
+  from { background-position: 0 0; }
+  to { background-position: 200% 0; }
+}
+
+/* "Yang saya review": one auto-sliding row of categories */
+.creator-marquee {
+  overflow-x: auto;
+  margin-inline: -1.5rem;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  cursor: grab;
+  user-select: none;
+  mask-image: linear-gradient(90deg, transparent, black 6%, black 94%, transparent);
+}
+.creator-marquee:active { cursor: grabbing; }
+.creator-marquee::-webkit-scrollbar { display: none; }
+.creator-marquee-track {
+  display: flex;
+  width: max-content;
+}
+.creator-marquee-item {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.75rem;
+  width: 17rem;
+  padding-inline: 1.5rem 0.5rem;
+}
+
+/* App-like shell: a floating tab bar on phones and tablets. */
+.creator-app { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
+.creator-tab-bar { padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); }
+
+.creator-tab-strip {
+  border: 1px solid color-mix(in oklab, var(--border) 72%, transparent);
+  background: color-mix(in oklab, var(--background) 92%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(1.35);
+  backdrop-filter: blur(16px) saturate(1.35);
+  box-shadow:
+    0 18px 40px -18px color-mix(in oklab, var(--ink) 45%, transparent),
+    0 3px 10px -6px color-mix(in oklab, var(--ink) 30%, transparent);
+}
+
+.creator-tab {
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.creator-tab-icon {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.creator-tab-idle { color: var(--muted-foreground); }
+
+.creator-tab-active {
+  color: var(--primary-foreground);
+  background: linear-gradient(155deg, var(--primary), color-mix(in oklab, var(--primary) 62%, var(--bronze)));
+  box-shadow: 0 10px 20px -12px color-mix(in oklab, var(--primary) 75%, transparent);
+}
+
+.creator-tab-active .creator-tab-icon { transform: scale(1.08); }
+
+/* Touch comfort: a short press, and no hover state that could stick after a tap. */
+.creator-tab:active { transform: scale(0.94); }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .creator-tab-idle:hover {
+    color: var(--foreground);
+    background-color: color-mix(in oklab, var(--primary) 8%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .creator-tab,
+  .creator-tab-icon {
+    transition: none;
+  }
+
+  .creator-tab:active {
+    transform: none;
+  }
+}
+.creator-shortcut { transition: border-color 160ms ease, transform 160ms ease; }
+.creator-shortcut:hover { border-color: var(--primary); }
+.creator-shortcut:active { transform: scale(0.99); }
+@media (min-width: 48rem) {
+  .creator-app { padding-bottom: 0; }
+}
+
+/* Two contrasting edges stay visible on both light surfaces and dark media.
+   Only keyboard focus is highlighted; pointer interactions keep their styling. */
+:is(a[href], button, [role="button"], [role="menuitem"], [role="tab"]):focus-visible {
+  outline: 3px solid var(--focus-outline);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--focus-halo);
+  transition: none;
+}
+
+@media (forced-colors: active) {
+  :is(a[href], button, [role="button"], [role="menuitem"], [role="tab"]):focus-visible {
+    outline-color: CanvasText;
+    box-shadow: none;
+  }
+}
+
+/* Skip link: invisible until keyboard focus reaches it, then a pill above every surface.
+   clip-path keeps it available to screen readers instead of display:none. */
+.creator-skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 60;
+  padding: 0.6rem 1.15rem;
+  border-radius: var(--radius-3xl);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 14px 30px -18px color-mix(in oklab, var(--ink) 60%, transparent);
+  clip-path: inset(50%);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 150ms ease,
+    transform 150ms ease;
+}
+
+.creator-skip-link:focus {
+  clip-path: none;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .creator-skip-link {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .creator-skip-link {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* Slider cards share one row, so titles stay on one line and no card leaves a gap under its title. */
+.creator-review-slider .creator-reel-card h3 > span {
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+
+/* Sample link-bio page: scattered coffee-bean illustration, drawn as a mask so its colour follows the bronze token. */
+.creator-bean-pattern {
+  position: relative;
+  isolation: isolate;
+}
+
+.creator-bean-pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--bronze);
+  opacity: var(--bean-opacity, 0.16);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150' fill-rule='evenodd'%3E%3Cpath transform='translate%2830 34%29 rotate%28-28%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%28108 26%29 rotate%2840%29 scale%28.7%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%2884 88%29 rotate%2812%29 scale%281.15%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%2824 116%29 rotate%2864%29 scale%28.8%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%28132 128%29 rotate%28-50%29 scale%28.6%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3C/svg%3E") 0 0 / 150px 150px repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150' fill-rule='evenodd'%3E%3Cpath transform='translate%2830 34%29 rotate%28-28%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%28108 26%29 rotate%2840%29 scale%28.7%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%2884 88%29 rotate%2812%29 scale%281.15%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%2824 116%29 rotate%2864%29 scale%28.8%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3Cpath transform='translate%28132 128%29 rotate%28-50%29 scale%28.6%29' d='M0-16A11 16 0 1 1 0 16A11 16 0 1 1 0-16ZM1.5-14C-6-6 6 4-1.5 14C3 5-7-5 1.5-14Z'/%3E%3C/svg%3E") 0 0 / 150px 150px repeat;
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .creator-bean-pattern::before {
+    display: none;
+  }
+}
+
+/* Sample digital menu book: cinematic black stage with a soft red glow, so floating food photos (shot on black) blend in. */
+.creator-menu-grid {
+  background-color: var(--menu-ink);
+  background-image:
+    radial-gradient(60% 40% at 85% 10%, color-mix(in oklab, var(--menu-red) 28%, transparent), transparent 70%),
+    radial-gradient(50% 35% at 0% 60%, color-mix(in oklab, var(--menu-red) 16%, transparent), transparent 70%);
+}
+.creator-menu-float {
+  animation: creator-menu-float 6s ease-in-out infinite;
+}
+@keyframes creator-menu-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-14px) rotate(2deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .creator-menu-float { animation: none; }
 }

@@ -27,3 +27,13 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## Deploy to Vercel
+
+All page data, Reel covers, illustrations, favicon, and the Storyline PDF are committed locally in this repository. No Lovable CDN connection is needed to display the site.
+
+1. Push this repository to GitHub and import it into Vercel.
+2. Keep the included `vercel.json` build command: `bun run build`.
+3. Deploy. When Vercel sets its `VERCEL` environment variable, the build automatically uses Nitro's `vercel` preset and generates Vercel's serverless output.
+
+The category recommendation feature uses Lovable AI Gateway. Configure its required gateway credentials in Vercel if you use that feature outside Lovable; the rest of the site does not require them.
