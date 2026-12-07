@@ -13,6 +13,7 @@ import { AboutSection } from "@/components/about-section";
 import { CampaignBanner, CampaignHeroTeaser } from "@/components/campaign-banner";
 import { MenuBookBanner } from "@/components/menu-book-mock";
 import { ReelCard } from "@/components/review-browser";
+import { ReviewPackages } from "@/components/review-packages";
 import { ReviewCategoryMarquee } from "@/components/review-category-marquee";
 import { SiteHeader, SiteShell } from "@/components/site-shell";
 import { InstagramIcon, ThreadsIcon, TikTokIcon } from "@/components/social-icons";
@@ -177,7 +178,8 @@ function Index() {
       </section>
 
       <CampaignBanner className="pt-10 lg:pt-14" />
-      <MenuBookBanner peek className="pt-4 lg:pt-6" />
+      <ReviewPackages className="pt-10 lg:pt-14" />
+      <MenuBookBanner peek className="pt-10 lg:pt-14" />
 
       <section className="mx-auto max-w-6xl px-6 py-10 lg:px-8 lg:py-14" aria-labelledby="review-title">
         <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">

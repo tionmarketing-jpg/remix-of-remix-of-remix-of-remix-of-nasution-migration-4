@@ -93,3 +93,4 @@
 - [x] Buku menu: tambah bab menu promo dan bab menu bundling, tiap menu berfoto
 - [x] Contoh link bio: tulisannya diberi animasi warna
 - [x] Cuplikan buku menu digital di halaman Campaign (seperti cuplikan link bio) dan di Beranda
+- [x] Beranda: jelaskan tiga paket review (Basic, Super, Excellent) dan bonusnya
