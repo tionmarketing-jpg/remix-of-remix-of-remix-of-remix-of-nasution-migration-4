@@ -1,6 +1,6 @@
 import asyncio, json
 from playwright.async_api import async_playwright
-P=["/","/review","/galeri","/kerja-sama","/campaign","/contoh-link-bio","/contoh-buku-menu","/invoice-3second","/storyline-callum"]
+P=["/","/review","/galeri","/kerja-sama","/campaign","/contoh-link-bio","/contoh-buku-menu","/contoh-menu-pdf","/invoice-3second","/storyline-callum"]
 import urllib.request
 axe=urllib.request.urlopen("https://cdn.jsdelivr.net/npm/axe-core@4.10.2/axe.min.js").read().decode()
 async def main():

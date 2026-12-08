@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as CampaignRouteImport } from './routes/campaign'
 import { Route as ContohBukuMenuRouteImport } from './routes/contoh-buku-menu'
 import { Route as ContohLinkBioRouteImport } from './routes/contoh-link-bio'
+import { Route as ContohMenuPdfRouteImport } from './routes/contoh-menu-pdf'
 import { Route as GaleriRouteImport } from './routes/galeri'
 import { Route as Invoice3secondRouteImport } from './routes/invoice-3second'
 import { Route as KerjaSamaRouteImport } from './routes/kerja-sama'
@@ -37,6 +38,11 @@ const ContohBukuMenuRoute = ContohBukuMenuRouteImport.update({
 const ContohLinkBioRoute = ContohLinkBioRouteImport.update({
   id: '/contoh-link-bio',
   path: '/contoh-link-bio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContohMenuPdfRoute = ContohMenuPdfRouteImport.update({
+  id: '/contoh-menu-pdf',
+  path: '/contoh-menu-pdf',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GaleriRoute = GaleriRouteImport.update({
@@ -70,6 +76,7 @@ export interface FileRoutesByFullPath {
   '/campaign': typeof CampaignRoute
   '/contoh-buku-menu': typeof ContohBukuMenuRoute
   '/contoh-link-bio': typeof ContohLinkBioRoute
+  '/contoh-menu-pdf': typeof ContohMenuPdfRoute
   '/galeri': typeof GaleriRoute
   '/invoice-3second': typeof Invoice3secondRoute
   '/kerja-sama': typeof KerjaSamaRoute
@@ -81,6 +88,7 @@ export interface FileRoutesByTo {
   '/campaign': typeof CampaignRoute
   '/contoh-buku-menu': typeof ContohBukuMenuRoute
   '/contoh-link-bio': typeof ContohLinkBioRoute
+  '/contoh-menu-pdf': typeof ContohMenuPdfRoute
   '/galeri': typeof GaleriRoute
   '/invoice-3second': typeof Invoice3secondRoute
   '/kerja-sama': typeof KerjaSamaRoute
@@ -93,6 +101,7 @@ export interface FileRoutesById {
   '/campaign': typeof CampaignRoute
   '/contoh-buku-menu': typeof ContohBukuMenuRoute
   '/contoh-link-bio': typeof ContohLinkBioRoute
+  '/contoh-menu-pdf': typeof ContohMenuPdfRoute
   '/galeri': typeof GaleriRoute
   '/invoice-3second': typeof Invoice3secondRoute
   '/kerja-sama': typeof KerjaSamaRoute
@@ -106,6 +115,7 @@ export interface FileRouteTypes {
     | '/campaign'
     | '/contoh-buku-menu'
     | '/contoh-link-bio'
+    | '/contoh-menu-pdf'
     | '/galeri'
     | '/invoice-3second'
     | '/kerja-sama'
@@ -117,6 +127,7 @@ export interface FileRouteTypes {
     | '/campaign'
     | '/contoh-buku-menu'
     | '/contoh-link-bio'
+    | '/contoh-menu-pdf'
     | '/galeri'
     | '/invoice-3second'
     | '/kerja-sama'
@@ -128,6 +139,7 @@ export interface FileRouteTypes {
     | '/campaign'
     | '/contoh-buku-menu'
     | '/contoh-link-bio'
+    | '/contoh-menu-pdf'
     | '/galeri'
     | '/invoice-3second'
     | '/kerja-sama'
@@ -140,6 +152,7 @@ export interface RootRouteChildren {
   CampaignRoute: typeof CampaignRoute
   ContohBukuMenuRoute: typeof ContohBukuMenuRoute
   ContohLinkBioRoute: typeof ContohLinkBioRoute
+  ContohMenuPdfRoute: typeof ContohMenuPdfRoute
   GaleriRoute: typeof GaleriRoute
   Invoice3secondRoute: typeof Invoice3secondRoute
   KerjaSamaRoute: typeof KerjaSamaRoute
@@ -175,6 +188,13 @@ declare module '@tanstack/react-router' {
       path: '/contoh-link-bio'
       fullPath: '/contoh-link-bio'
       preLoaderRoute: typeof ContohLinkBioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contoh-menu-pdf': {
+      id: '/contoh-menu-pdf'
+      path: '/contoh-menu-pdf'
+      fullPath: '/contoh-menu-pdf'
+      preLoaderRoute: typeof ContohMenuPdfRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/galeri': {
@@ -220,6 +240,7 @@ const rootRouteChildren: RootRouteChildren = {
   CampaignRoute: CampaignRoute,
   ContohBukuMenuRoute: ContohBukuMenuRoute,
   ContohLinkBioRoute: ContohLinkBioRoute,
+  ContohMenuPdfRoute: ContohMenuPdfRoute,
   GaleriRoute: GaleriRoute,
   Invoice3secondRoute: Invoice3secondRoute,
   KerjaSamaRoute: KerjaSamaRoute,

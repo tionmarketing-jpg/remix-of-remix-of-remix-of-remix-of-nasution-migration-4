@@ -1,8 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check, Download } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 
-import menuPdfSample from "@/assets/local/contoh-buku-menu-sunda.pdf";
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
@@ -217,22 +216,12 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                               Bonus: {line}
                               {pack.pick === "all" && line === REVIEW_BONUSES.menuPdf.label && (
                                 <span className="mt-1 grid gap-1.5">
-                                  <a
-                                    href={menuPdfSample}
-                                    target="_blank"
-                                    rel="noopener"
+                                  <Link
+                                    to="/contoh-menu-pdf"
                                     className="creator-pack-accent text-xs font-semibold underline underline-offset-4"
                                   >
                                     Lihat contoh Menu PDF
-                                  </a>
-                                  <a
-                                    href={menuPdfSample}
-                                    download="Buku-Menu-Sunda-Dapur-Ambu.pdf"
-                                    className="creator-pack-accent inline-flex items-center gap-1.5 text-xs font-semibold underline underline-offset-4"
-                                  >
-                                    <Download className="h-3.5 w-3.5" aria-hidden="true" />
-                                    Unduh PDF · 4 halaman
-                                  </a>
+                                  </Link>
                                 </span>
                               )}
                               {pack.pick === "one" && (

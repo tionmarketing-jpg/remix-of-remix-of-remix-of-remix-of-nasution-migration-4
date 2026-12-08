@@ -2,10 +2,12 @@ import { useEffect, useRef, useState } from "react";
 
 import { CampaignBanner } from "@/components/campaign-banner";
 import { MenuBookBanner } from "@/components/menu-book-mock";
+import { MenuPdfBanner } from "@/components/menu-pdf-mock";
+import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
 import { cn } from "@/lib/utils";
 
-const SLIDES = ["Link Bio", "Menu Digital"] as const;
+const SLIDES = ["Link Bio", "Menu Digital", "Menu PDF"] as const;
 const INTERVAL = 5500; // ms each card stays before the next one slides in
 const RESUME_DELAY = 8000; // ms of quiet after the visitor touches the slider
 
@@ -71,10 +73,12 @@ export function BonusPreviewSlider({ className = "" }: { className?: string }) {
       >
         <CampaignBanner className="w-full shrink-0 snap-center" />
         <MenuBookBanner peek className="w-full shrink-0 snap-center" />
+        <MenuPdfBanner className="w-full shrink-0 snap-center" />
       </div>
-      <div className="mt-4 flex justify-center gap-2">
+      <div className="mt-4 flex flex-wrap justify-center gap-2 px-4">
         {SLIDES.map((label, i) => (
-          <button
+          <Button
+            variant="ghost"
             key={label}
             type="button"
             aria-current={active === i ? "true" : undefined}
@@ -90,7 +94,7 @@ export function BonusPreviewSlider({ className = "" }: { className?: string }) {
             <span className={cn("h-1.5 w-1.5 rounded-full", active === i ? "bg-bronze-soft" : "bg-primary")} aria-hidden="true" />
             <span className="sr-only">Tampilkan contoh </span>
             {label}
-          </button>
+          </Button>
         ))}
       </div>
     </div>
