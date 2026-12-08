@@ -105,4 +105,4 @@
 - [x] Beranda: slider paket review berjalan otomatis dan dinamis di HP
 - [x] Perpindahan antar kartu/menu harus halus, tidak terbata-bata (slider paket, slider cuplikan, tab buku menu)
 - [x] Foto jangan terlalu besar: semua WebP berukuran wajar agar cepat muncul
-- [ ] Contoh buku menu PDF masakan Sunda (meniru gaya gambar IMG_5316), dipakai sebagai contoh bonus Review Basic
+- [x] Contoh buku menu PDF masakan Sunda (meniru gaya gambar IMG_5316), dipakai sebagai contoh bonus Review Basic

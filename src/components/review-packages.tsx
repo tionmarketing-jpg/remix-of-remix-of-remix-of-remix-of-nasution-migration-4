@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 
+import menuPdfSample from "@/assets/local/contoh-buku-menu-sunda.pdf";
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
@@ -214,6 +215,16 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                             />
                             <span>
                               Bonus: {line}
+                              {pack.pick === "all" && line === REVIEW_BONUSES.menuPdf.label && (
+                                <a
+                                  href={menuPdfSample}
+                                  target="_blank"
+                                  rel="noopener"
+                                  className="creator-pack-accent block text-xs font-semibold underline underline-offset-4"
+                                >
+                                  Lihat contoh buku menu PDF
+                                </a>
+                              )}
                               {pack.pick === "one" && (
                                 <span className="block text-xs font-medium opacity-80">
                                   Pilih salah satu
