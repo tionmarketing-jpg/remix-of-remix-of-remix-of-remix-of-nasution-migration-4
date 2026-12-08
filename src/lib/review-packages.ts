@@ -1,3 +1,6 @@
+import { LINK_BIO_FREE_YEARS } from "@/lib/link-bio-terms";
+import { MENU_DIGITAL_FREE_YEARS } from "@/lib/menu-digital-terms";
+
 /** Bonuses a reviewed business can receive; the owner defines which package grants which.
  *  Each bonus carries its own name so the three never read alike: Menu PDF, Link Bio, Menu Digital.
  *  `example` is the page the bonus name opens from inside a package card. */
@@ -21,6 +24,16 @@ export const REVIEW_BONUSES = {
 
 export type ReviewBonusId = keyof typeof REVIEW_BONUSES;
 
+/** A bonus that stays free for a set time, together with the page that writes its rules. */
+export type ReviewBonusFree = { years: number; terms: "/aturan-link-bio" | "/aturan-menu-digital" };
+
+/** Which bonus comes with a free period, and where its rules can be read. */
+export const bonusFreeTerms = (id: ReviewBonusId): ReviewBonusFree | null => {
+  if (id === "menuBook") return { years: MENU_DIGITAL_FREE_YEARS, terms: "/aturan-menu-digital" };
+  if (id === "linkBio") return { years: LINK_BIO_FREE_YEARS, terms: "/aturan-link-bio" };
+  return null;
+};
+
 export const REVIEW_ADDITIONAL = {
   id: "mediaCollab",
   label: "Collab 1 media",
@@ -36,7 +49,7 @@ export const formatReviewPrice = (price: number) => `Rp${new Intl.NumberFormat("
 export const REVIEW_PACKAGES = [
   {
     id: "cinematic",
-    name: "Cinematic",
+    name: "Sorot",
     tagline: "Biarkan visual yang bercerita.",
     summary: "Tampilkan suasana dan produk usahamu lewat video cinematic tanpa narasi suara.",
     price: 500_000,
@@ -47,7 +60,7 @@ export const REVIEW_PACKAGES = [
   },
   {
     id: "basic",
-    name: "Review Basic",
+    name: "Cerita",
     tagline: "Mulai dari yang praktis.",
     summary: "Usahamu direview, menunya pulang dalam bentuk Menu PDF yang rapi.",
     price: 1_000_000,
@@ -58,7 +71,7 @@ export const REVIEW_PACKAGES = [
   },
   {
     id: "super",
-    name: "Review Super",
+    name: "Etalase",
     tagline: "Pilih satu yang paling kamu butuhkan.",
     summary: "Usahamu direview, lalu kamu bebas memilih Link Bio atau Menu Digital.",
     price: 1_500_000,
@@ -69,7 +82,7 @@ export const REVIEW_PACKAGES = [
   },
   {
     id: "excellent",
-    name: "Review Excellent",
+    name: "Puncak",
     tagline: "Dapat dua-duanya sekaligus.",
     summary: "Usahamu direview dan langsung punya Link Bio serta Menu Digital.",
     price: 2_000_000,

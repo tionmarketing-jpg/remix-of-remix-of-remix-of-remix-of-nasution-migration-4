@@ -112,3 +112,7 @@
 - [x] Kartu paket: hapus tautan "Lihat contoh", tulisan bonusnya sendiri yang bisa diklik
 
 - [x] Tampilkan harga empat pilihan review, video tanpa/dengan voice over, bonus collab Excellent, dan tambahan collab media; verifikasi kartu di HP/desktop.
+
+- [x] Package cards show "Gratis 1 tahun" for Link Bio and Menu Digital, each linking to its own rules page
+
+- [x] Susun ulang nama keempat paket review jadi set yang lebih bagus

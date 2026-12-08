@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
-import { REVIEW_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, formatReviewPrice, type ReviewBonusId } from "@/lib/review-packages";
+import { REVIEW_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, bonusFreeTerms, formatReviewPrice, type ReviewBonusId } from "@/lib/review-packages";
 import { cn } from "@/lib/utils";
 
 /** What every package includes, before its bonus. */
@@ -27,6 +27,37 @@ function BonusLink({ id }: { id: ReviewBonusId }) {
       {bonus.label}
     </Link>
   );
+}
+
+/** The free-period badge of a bonus. Cards that offer a choice print it once, not once per bonus. */
+function BonusFreeBadge({ id }: { id: ReviewBonusId }) {
+  const free = bonusFreeTerms(id);
+  if (!free) return null;
+  return (
+    <span className="creator-pack-free rounded-full px-2 py-0.5 uppercase tracking-wide">
+      Gratis {free.years} tahun
+    </span>
+  );
+}
+
+/** The link to a bonus's own rules page; `label` names the bonus so a choice stays unambiguous. */
+function BonusFreeLink({ id, label = false }: { id: ReviewBonusId; label?: boolean }) {
+  const free = bonusFreeTerms(id);
+  if (!free) return null;
+  return (
+    <Link
+      to={free.terms}
+      className="creator-pack-accent underline decoration-1 underline-offset-4 transition-opacity hover:opacity-75"
+    >
+      {label ? `Lihat aturan ${REVIEW_BONUSES[id].label}` : "Lihat aturannya"}
+    </Link>
+  );
+}
+
+/** One free-period badge for a card that offers a choice between several bonuses. */
+function BonusFreeBadgeOnce({ ids }: { ids: readonly ReviewBonusId[] }) {
+  const first = ids.find((id) => bonusFreeTerms(id));
+  return first ? <BonusFreeBadge id={first} /> : null;
 }
 
 /**
@@ -144,7 +175,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-muted-foreground sm:text-base">
             Mulai dari {formatReviewPrice(REVIEW_PACKAGES[0].price)} untuk video cinematic tanpa voice over.
-            Ingin review dengan narasi suara dan bonus untuk usahamu? Pilih Basic, Super, atau Excellent.
+            Ingin review dengan narasi suara dan bonus untuk usahamu? Pilih Cerita, Etalase, atau Puncak.
           </p>
         </div>
 
@@ -241,6 +272,12 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                               <span className="block text-xs font-medium opacity-80">
                                 Pilih salah satu
                               </span>
+                              <span className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold">
+                                <BonusFreeBadgeOnce ids={pack.bonuses} />
+                                {pack.bonuses.map((id) => (
+                                  <BonusFreeLink key={id} id={id} label />
+                                ))}
+                              </span>
                             </span>
                           </li>
                         ) : (
@@ -253,6 +290,10 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                               />
                               <span>
                                 Bonus: <BonusLink id={id} />
+                                <span className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold">
+                                  <BonusFreeBadge id={id} />
+                                  <BonusFreeLink id={id} />
+                                </span>
                               </span>
                             </li>
                           ))
@@ -297,7 +338,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
             <Plus className="mt-1 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
             <div>
               <h3 className="text-sm font-bold">Tambahan · {REVIEW_ADDITIONAL.label}</h3>
-              <p className="mt-1 max-w-lg text-xs leading-6 text-muted-foreground">Bisa ditambahkan ke paket pilihanmu. Excellent sudah termasuk collab 1 media.</p>
+              <p className="mt-1 max-w-lg text-xs leading-6 text-muted-foreground">Bisa ditambahkan ke paket pilihanmu. Puncak sudah termasuk collab 1 media.</p>
             </div>
           </div>
           <p className="text-xl font-bold tabular-nums">+ {formatReviewPrice(REVIEW_ADDITIONAL.price)}<span className="mt-1 block text-xs font-normal text-muted-foreground">per tambahan 1 media</span></p>

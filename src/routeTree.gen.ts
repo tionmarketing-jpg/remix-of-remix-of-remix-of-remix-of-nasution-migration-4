@@ -10,6 +10,8 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AturanLinkBioRouteImport } from './routes/aturan-link-bio'
+import { Route as AturanMenuDigitalRouteImport } from './routes/aturan-menu-digital'
 import { Route as CampaignRouteImport } from './routes/campaign'
 import { Route as ContohBukuMenuRouteImport } from './routes/contoh-buku-menu'
 import { Route as ContohLinkBioRouteImport } from './routes/contoh-link-bio'
@@ -23,6 +25,16 @@ import { Route as StorylineCallumRouteImport } from './routes/storyline-callum'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AturanLinkBioRoute = AturanLinkBioRouteImport.update({
+  id: '/aturan-link-bio',
+  path: '/aturan-link-bio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AturanMenuDigitalRoute = AturanMenuDigitalRouteImport.update({
+  id: '/aturan-menu-digital',
+  path: '/aturan-menu-digital',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CampaignRoute = CampaignRouteImport.update({
@@ -73,6 +85,8 @@ const StorylineCallumRoute = StorylineCallumRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/aturan-link-bio': typeof AturanLinkBioRoute
+  '/aturan-menu-digital': typeof AturanMenuDigitalRoute
   '/campaign': typeof CampaignRoute
   '/contoh-buku-menu': typeof ContohBukuMenuRoute
   '/contoh-link-bio': typeof ContohLinkBioRoute
@@ -85,6 +99,8 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/aturan-link-bio': typeof AturanLinkBioRoute
+  '/aturan-menu-digital': typeof AturanMenuDigitalRoute
   '/campaign': typeof CampaignRoute
   '/contoh-buku-menu': typeof ContohBukuMenuRoute
   '/contoh-link-bio': typeof ContohLinkBioRoute
@@ -98,6 +114,8 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/aturan-link-bio': typeof AturanLinkBioRoute
+  '/aturan-menu-digital': typeof AturanMenuDigitalRoute
   '/campaign': typeof CampaignRoute
   '/contoh-buku-menu': typeof ContohBukuMenuRoute
   '/contoh-link-bio': typeof ContohLinkBioRoute
@@ -112,6 +130,8 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/aturan-link-bio'
+    | '/aturan-menu-digital'
     | '/campaign'
     | '/contoh-buku-menu'
     | '/contoh-link-bio'
@@ -124,6 +144,8 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/aturan-link-bio'
+    | '/aturan-menu-digital'
     | '/campaign'
     | '/contoh-buku-menu'
     | '/contoh-link-bio'
@@ -136,6 +158,8 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/aturan-link-bio'
+    | '/aturan-menu-digital'
     | '/campaign'
     | '/contoh-buku-menu'
     | '/contoh-link-bio'
@@ -149,6 +173,8 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AturanLinkBioRoute: typeof AturanLinkBioRoute
+  AturanMenuDigitalRoute: typeof AturanMenuDigitalRoute
   CampaignRoute: typeof CampaignRoute
   ContohBukuMenuRoute: typeof ContohBukuMenuRoute
   ContohLinkBioRoute: typeof ContohLinkBioRoute
@@ -167,6 +193,20 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aturan-link-bio': {
+      id: '/aturan-link-bio'
+      path: '/aturan-link-bio'
+      fullPath: '/aturan-link-bio'
+      preLoaderRoute: typeof AturanLinkBioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aturan-menu-digital': {
+      id: '/aturan-menu-digital'
+      path: '/aturan-menu-digital'
+      fullPath: '/aturan-menu-digital'
+      preLoaderRoute: typeof AturanMenuDigitalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/campaign': {
@@ -237,6 +277,8 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AturanLinkBioRoute: AturanLinkBioRoute,
+  AturanMenuDigitalRoute: AturanMenuDigitalRoute,
   CampaignRoute: CampaignRoute,
   ContohBukuMenuRoute: ContohBukuMenuRoute,
   ContohLinkBioRoute: ContohLinkBioRoute,

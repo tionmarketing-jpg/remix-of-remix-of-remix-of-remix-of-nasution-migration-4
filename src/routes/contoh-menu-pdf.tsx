@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { MENU_PDF_SAMPLE } from "@/data/menu-pdf-preview";
 
 const TITLE = "Contoh Menu PDF Dapur Ambu — Nasution Boy";
-const DESCRIPTION = "Contoh empat halaman menu masakan Sunda Dapur Ambu, bonus Menu PDF dari paket Review Basic Nasution Boy.";
+const DESCRIPTION = "Contoh empat halaman menu masakan Sunda Dapur Ambu, bonus Menu PDF dari paket Cerita Nasution Boy.";
 
 export const Route = createFileRoute("/contoh-menu-pdf")({
   head: () => ({
@@ -39,7 +39,7 @@ function MenuPdfPage() {
       <main id="konten-utama" tabIndex={-1} className="mx-auto w-full max-w-3xl flex-1 px-4 py-8 sm:px-6">
         <div className="mb-6 text-center">
           <h1 className="font-display text-4xl">{MENU_PDF_SAMPLE.name}</h1>
-          <p className="mt-2 text-sm opacity-75">Menu PDF · Contoh bonus Review Basic</p>
+          <p className="mt-2 text-sm opacity-75">Menu PDF · Contoh bonus paket Cerita</p>
         </div>
         <div className="grid gap-6">
           {MENU_PDF_SAMPLE.pages.map((page, i) => (
@@ -52,7 +52,7 @@ function MenuPdfPage() {
         <div className="mt-10 border-t border-ink-foreground/15 pt-8 text-center">
           <h2 className="font-display text-2xl">Menu yang mengikuti karakter usahamu.</h2>
           <p className="mt-2 text-sm opacity-80">Nama usaha, menu, dan harga di atas hanya contoh.</p>
-          <Button asChild variant="secondary" size="lg" className="mt-5"><Link to="/kerja-sama" hash="formulir">Pilih Review Basic <ArrowRight /></Link></Button>
+          <Button asChild variant="secondary" size="lg" className="mt-5"><Link to="/kerja-sama" hash="formulir">Pilih paket Cerita <ArrowRight /></Link></Button>
           <p className="mt-6 text-xs opacity-80">Menu PDF ini dibuat oleh <Link to="/" className="font-semibold underline underline-offset-4">Nasution Boy</Link></p>
         </div>
       </main>

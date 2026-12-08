@@ -1217,6 +1217,12 @@
 }
 .creator-pack-accent { color: var(--pack-accent); }
 .creator-pack-rule { border-color: color-mix(in oklab, var(--pack-fg) 18%, transparent); }
+/* Free-period badge inside a package card: the card's own accent on a wash of its own background. */
+.creator-pack-free {
+  background: color-mix(in oklab, var(--pack-accent) 16%, var(--pack-bg));
+  color: var(--pack-accent);
+  border: 1px solid color-mix(in oklab, var(--pack-accent) 45%, transparent);
+}
 .creator-pack-chip,
 .creator-pack-button {
   background: var(--pack-accent);

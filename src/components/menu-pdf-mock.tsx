@@ -28,7 +28,7 @@ export function MenuPdfBanner({ className = "" }: { className?: string }) {
         <div className="creator-reveal relative grid overflow-hidden rounded-3xl bg-ink text-ink-foreground md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
           <div className="min-w-0 p-6 sm:p-8 lg:p-10">
             <p className="inline-flex items-center gap-2 rounded-full bg-bronze-soft/15 px-3 py-1 text-xs font-bold uppercase text-bronze-soft">
-              <FileText className="h-3.5 w-3.5" aria-hidden="true" /> Bonus Review Basic
+              <FileText className="h-3.5 w-3.5" aria-hidden="true" /> Bonus paket Cerita
             </p>
             <h2 id="menu-pdf-banner-title" className="creator-section-heading mt-4 text-3xl leading-tight sm:text-4xl">
               Menu PDF,
@@ -36,7 +36,7 @@ export function MenuPdfBanner({ className = "" }: { className?: string }) {
               <span className="italic text-bronze-soft">rasa Sunda dalam setiap halaman.</span>
             </h2>
             <p className="mt-3 max-w-md text-sm leading-6 opacity-80">
-              Menu usaha yang ditata seperti buku, dengan foto hidangan dan sentuhan warna hangat. Ini contoh {MENU_PDF_SAMPLE.name} untuk bonus Review Basic.
+              Menu usaha yang ditata seperti buku, dengan foto hidangan dan sentuhan warna hangat. Ini contoh {MENU_PDF_SAMPLE.name} untuk bonus paket Cerita.
             </p>
             <ul className="mt-5 grid gap-2.5 text-sm leading-6">
               {POINTS.map((point) => (
