@@ -122,3 +122,7 @@
 - [x] Perjelas sudut melengkung favicon dan perbesar proporsi logo NB mengikuti contoh Nempo.
 
 - [x] Wajah animasi banner stabil: tidak berubah gaya dari frame pertama sampai terakhir, lalu pasang versi barunya
+
+- [ ] Ubah wajah banner menjadi kartun lucu berambut keriting yang konsisten, lalu periksa di HP dan komputer.
+
+- [ ] Pertahankan kemiripan bentuk wajah dengan foto pemilik dalam versi kartun lucu.
