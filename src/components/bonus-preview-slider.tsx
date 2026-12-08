@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { CampaignBanner } from "@/components/campaign-banner";
 import { MenuBookBanner } from "@/components/menu-book-mock";
+import { glideScrollTo } from "@/lib/glide-scroll";
 import { cn } from "@/lib/utils";
 
 const SLIDES = ["Link bio", "Buku menu"] as const;
@@ -22,7 +23,8 @@ export function BonusPreviewSlider({ className = "" }: { className?: string }) {
     const track = trackRef.current;
     if (!track) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    track.scrollTo({ left: index * track.clientWidth, behavior: reduce ? "instant" : "smooth" });
+    if (reduce) track.scrollTo({ left: index * track.clientWidth, behavior: "instant" });
+    else glideScrollTo(track, index * track.clientWidth, 700);
   };
 
   useEffect(() => {
@@ -50,7 +52,7 @@ export function BonusPreviewSlider({ className = "" }: { className?: string }) {
     if (observer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       timer = window.setInterval(() => {
         if (stoppedRef.current || !visible || Date.now() < resumeAt) return;
-        track.scrollTo({ left: ((current() + 1) % SLIDES.length) * track.clientWidth, behavior: "smooth" });
+        glideScrollTo(track, ((current() + 1) % SLIDES.length) * track.clientWidth, 1000);
       }, INTERVAL);
     }
     return () => {

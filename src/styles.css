@@ -1178,11 +1178,6 @@
 
 /* Review package boxes: each package has its own colour set, and a light keeps travelling around the box edge.
    The box paints its own background and text colours, so it reads the same in every theme. */
-@property --pack-angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
 .creator-pack {
   --pack-bg: oklch(96% 0.03 80);
   --pack-fg: oklch(22% 0.02 60);
@@ -1224,14 +1219,29 @@
   background: color-mix(in oklab, var(--pack-accent) 88%, var(--pack-fg));
   color: var(--pack-accent-fg);
 }
-.creator-pack::before,
-.creator-pack::after {
+/* Travelling light: a ring 2px wider than the box, with a large conic gradient turning behind it. Only a transform
+   is animated, so the light is drawn once and spun by the compositor instead of being repainted every frame
+   (repainting made the sliding row stutter on phones). */
+.creator-pack {
+  box-shadow: 0 0 26px -10px var(--pack-light);
+}
+.creator-pack-ring {
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: calc(1.5rem + 2px);
+  pointer-events: none;
+}
+.creator-pack-ring::before {
   content: "";
   position: absolute;
-  border-radius: inherit;
-  pointer-events: none;
+  left: 50%;
+  top: 50%;
+  width: 260%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotate(40deg);
   background: conic-gradient(
-    from var(--pack-angle),
     transparent 0turn 0.62turn,
     var(--pack-light) 0.82turn,
     color-mix(in oklab, var(--pack-light) 45%, white) 0.9turn,
@@ -1239,32 +1249,17 @@
     transparent 1turn
   );
 }
-/* Soft glow behind the box. */
-.creator-pack::before {
-  inset: -1px;
-  z-index: -1;
-  filter: blur(9px);
-  opacity: 0.75;
-}
-/* Sharp light on the edge itself: only a 2px ring of the gradient is kept. */
-.creator-pack::after {
-  inset: 0;
-  z-index: 1;
-  padding: 2px;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-}
 @media (prefers-reduced-motion: no-preference) {
-  .creator-pack::before,
-  .creator-pack::after {
+  .creator-pack-ring::before {
+    will-change: transform;
     animation: creator-pack-light 5s linear var(--pack-delay, 0s) infinite;
   }
 }
 @media (forced-colors: active) {
-  .creator-pack::before,
-  .creator-pack::after { display: none; }
+  .creator-pack-ring { display: none; }
 }
 @keyframes creator-pack-light {
-  to { --pack-angle: 360deg; }
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
 }

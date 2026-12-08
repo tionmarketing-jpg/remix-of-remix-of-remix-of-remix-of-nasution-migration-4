@@ -4,22 +4,26 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
+import { glideScrollTo } from "@/lib/glide-scroll";
 import { REVIEW_BONUSES, REVIEW_PACKAGES } from "@/lib/review-packages";
 import { cn } from "@/lib/utils";
 
 /** What every package includes, before its bonus. */
 const INCLUDED = [CAMPAIGN.steps[0], CAMPAIGN.steps[1]];
 const INTERVAL = 4500; // ms each package stays in front on phones
-const RESUME_DELAY = 8000; // ms of quiet after the visitor touches the row
+const RESUME_DELAY = 6000; // ms of quiet after the visitor touches the row
+const COUNT = REVIEW_PACKAGES.length;
+/** The row holds three sets of the cards (copy, real, copy) so it can loop without a visible jump back. */
+const SETS = [-1, 0, 1] as const;
 
 /**
  * Home section with the three review packages as pricing-style boxes: a swipeable row on phones, three columns from
- * tablet up. On phones the row takes turns by itself: it is a native scroller moved by script, so a swipe always wins,
- * choosing a package with the dots stops the turns for good, and nothing moves on its own under reduced motion.
+ * tablet up. On phones the row takes turns by itself and never runs out: copies of the cards sit on both sides and
+ * the row hops back to the real set once it rests on a copy, which looks identical. It is a native scroller moved by
+ * script, so a swipe always wins; touching it only pauses the turns, and nothing moves on its own under reduced motion.
  */
 export function ReviewPackages({ className = "" }: { className?: string }) {
   const trackRef = useRef<HTMLOListElement>(null);
-  const stoppedRef = useRef(false);
   const [active, setActive] = useState(0);
 
   /** Scroll position that puts card `index` in the middle of the row. */
@@ -52,8 +56,24 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
       });
       return best;
     };
-    const onScroll = () => setActive(current());
+    const scrolls = () => track.scrollWidth > track.clientWidth + 1;
+    /** Resting on a copy: hop to the same card in the real set, keeping the exact offset. */
+    const normalize = () => {
+      if (!scrolls()) return;
+      const i = current();
+      if (i >= COUNT && i < COUNT * 2) return;
+      const left = track.scrollLeft + leftFor(track, COUNT + (i % COUNT)) - leftFor(track, i);
+      track.scrollTo({ left, behavior: "instant" });
+    };
+    let settle = 0;
+    const onScroll = () => {
+      setActive(current() % COUNT);
+      window.clearTimeout(settle);
+      settle = window.setTimeout(normalize, 140);
+    };
     track.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", normalize);
+    if (scrolls()) track.scrollTo({ left: leftFor(track, COUNT), behavior: "instant" });
 
     let timer = 0;
     let visible = false;
@@ -75,22 +95,16 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
     if (observer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       timer = window.setInterval(() => {
         // Only a row that actually scrolls (phones) takes turns; the three-column grid stays put.
-        if (
-          stoppedRef.current ||
-          !visible ||
-          Date.now() < resumeAt ||
-          track.scrollWidth <= track.clientWidth + 1
-        )
-          return;
-        track.scrollTo({
-          left: leftFor(track, (current() + 1) % track.children.length),
-          behavior: "smooth",
-        });
+        if (!visible || Date.now() < resumeAt || !scrolls()) return;
+        normalize();
+        glideScrollTo(track, leftFor(track, Math.min(current() + 1, track.children.length - 1)));
       }, INTERVAL);
     }
     return () => {
       window.clearInterval(timer);
+      window.clearTimeout(settle);
       observer?.disconnect();
+      window.removeEventListener("resize", normalize);
       track.removeEventListener("scroll", onScroll);
       for (const name of events) track.removeEventListener(name, park);
     };
@@ -99,9 +113,9 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
   const show = (index: number) => {
     const track = trackRef.current;
     if (!track) return;
-    stoppedRef.current = true;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    track.scrollTo({ left: leftFor(track, index), behavior: reduce ? "instant" : "smooth" });
+    if (reduce) track.scrollTo({ left: leftFor(track, COUNT + index), behavior: "instant" });
+    else glideScrollTo(track, leftFor(track, COUNT + index), 600);
   };
 
   return (
@@ -127,7 +141,8 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
           tabIndex={0}
           aria-label="Paket review"
         >
-          {REVIEW_PACKAGES.map((pack, i) => {
+          {SETS.flatMap((set) => REVIEW_PACKAGES.map((pack, i) => {
+            const copy = set !== 0;
             const top = i === REVIEW_PACKAGES.length - 1;
             const bonusLines =
               pack.pick === "one"
@@ -135,8 +150,13 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                 : pack.bonuses.map((id) => REVIEW_BONUSES[id].label);
             return (
               <li
-                key={pack.id}
-                className="creator-reveal flex w-[84%] max-w-sm shrink-0 snap-center md:w-auto md:max-w-none"
+                key={`${set}-${pack.id}`}
+                inert={copy}
+                aria-hidden={copy ? "true" : undefined}
+                className={cn(
+                  "creator-reveal w-[84%] max-w-sm shrink-0 snap-center md:w-auto md:max-w-none",
+                  copy ? "flex md:hidden" : "flex",
+                )}
                 style={
                   {
                     "--creator-delay": `${i * 90}ms`,
@@ -147,10 +167,11 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                 <div
                   data-tone={pack.id}
                   className={cn(
-                    "creator-pack flex w-full transition-transform duration-500 ease-out",
+                    "creator-pack flex w-full transition-transform duration-700 ease-out will-change-transform",
                     active !== i && "max-md:scale-[0.93]",
                   )}
                 >
+                  <span className="creator-pack-ring" aria-hidden="true" />
                   <div className="creator-pack-body relative flex w-full flex-col p-6">
                     {top && (
                       <span className="creator-pack-chip absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full px-3 py-1 text-[0.6875rem] font-bold uppercase shadow-md">
@@ -207,7 +228,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                 </div>
               </li>
             );
-          })}
+          }))}
         </ol>
         <div className="mt-1 flex justify-center md:hidden">
           {REVIEW_PACKAGES.map((pack, i) => (

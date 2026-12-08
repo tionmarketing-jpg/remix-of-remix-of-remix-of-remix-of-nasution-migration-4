@@ -71,8 +71,8 @@ export function MenuBookMock({ decorative = false }: { decorative?: boolean }) {
               <img
                 src={dish.photo}
                 alt=""
-                width={720}
-                height={720}
+                width={480}
+                height={480}
                 loading="lazy"
                 decoding="async"
                 className="aspect-[4/3] w-[52%] shrink-0 object-cover mix-blend-lighten"

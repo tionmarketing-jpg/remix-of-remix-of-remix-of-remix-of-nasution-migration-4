@@ -137,8 +137,8 @@ export function ReviewCategoryMarquee({ categories }: { categories: ReviewCatego
                 <img
                   src={item.image}
                   alt=""
-                  width={512}
-                  height={512}
+                  width={400}
+                  height={400}
                   loading="lazy"
                   decoding="async"
                   draggable={false}

@@ -223,8 +223,8 @@ function MenuBookPage() {
                       <img
                         src={dish.photo}
                         alt={`Foto ${dish.name}`}
-                        width={720}
-                        height={720}
+                        width={480}
+                        height={480}
                         loading={i === 0 && j === 0 ? "eager" : "lazy"}
                         decoding="async"
                         style={{ animationDelay: `${(i + j) * -1.5}s` }}
