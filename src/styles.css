@@ -1188,6 +1188,13 @@
   isolation: isolate;
   border-radius: 1.5rem;
 }
+.creator-pack[data-tone="cinematic"] {
+  --pack-bg: oklch(25% 0.045 165);
+  --pack-fg: oklch(97% 0.008 165);
+  --pack-accent: oklch(85% 0.1 160);
+  --pack-accent-fg: oklch(22% 0.04 165);
+  --pack-light: oklch(82% 0.16 160);
+}
 .creator-pack[data-tone="super"] {
   --pack-bg: oklch(27% 0.09 262);
   --pack-fg: oklch(96% 0.01 250);

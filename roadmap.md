@@ -110,3 +110,5 @@
 - [x] Bedakan nama ketiga bonus: Menu Digital, Menu PDF, dan Link Bio
 - [x] Ganti unduhan Menu PDF dengan halaman cuplikan, tambahkan cuplikan setengah HP ke slider beranda, dan periksa di HP/desktop
 - [x] Kartu paket: hapus tautan "Lihat contoh", tulisan bonusnya sendiri yang bisa diklik
+
+- [x] Tampilkan harga empat pilihan review, video tanpa/dengan voice over, bonus collab Excellent, dan tambahan collab media; verifikasi kartu di HP/desktop.

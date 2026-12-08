@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Film, Mic, Plus } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
-import { REVIEW_BONUSES, REVIEW_PACKAGES, type ReviewBonusId } from "@/lib/review-packages";
+import { REVIEW_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, formatReviewPrice, type ReviewBonusId } from "@/lib/review-packages";
 import { cn } from "@/lib/utils";
 
 /** What every package includes, before its bonus. */
@@ -30,7 +30,7 @@ function BonusLink({ id }: { id: ReviewBonusId }) {
 }
 
 /**
- * Home section with the three review packages as pricing-style boxes: a swipeable row on phones, three columns from
+ * Home section with review packages as pricing-style boxes: a swipeable row on phones, two columns from
  * tablet up. On phones the row takes turns by itself and never runs out: copies of the cards sit on both sides and
  * the row hops back to the real set once it rests on a copy, which looks identical. It is a native scroller moved by
  * script, so a swipe always wins; touching it only pauses the turns, and nothing moves on its own under reduced motion.
@@ -107,7 +107,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
 
     if (observer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       timer = window.setInterval(() => {
-        // Only a row that actually scrolls (phones) takes turns; the three-column grid stays put.
+        // Only a row that actually scrolls (phones) takes turns; the wider grid stays put.
         if (!visible || Date.now() < resumeAt || !scrolls()) return;
         normalize();
         glideScrollTo(track, leftFor(track, Math.min(current() + 1, track.children.length - 1)));
@@ -140,17 +140,17 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
             id="packages-title"
             className="creator-section-heading mt-2 text-2xl leading-tight sm:text-3xl"
           >
-            Satu review, <span className="italic text-primary">bonusnya kamu yang pilih.</span>
+            Ceritakan usahamu, <span className="italic text-primary">pilih paket yang pas.</span>
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-muted-foreground sm:text-base">
-            Setiap usaha yang direview Tion tidak pulang dengan video saja. Ada tiga paket,
-            masing-masing membawa bonus yang berbeda. Tinggal pilih yang paling pas untuk usahamu.
+            Mulai dari {formatReviewPrice(REVIEW_PACKAGES[0].price)} untuk video cinematic tanpa voice over.
+            Ingin review dengan narasi suara dan bonus untuk usahamu? Pilih Basic, Super, atau Excellent.
           </p>
         </div>
 
         <ol
           ref={trackRef}
-          className="-mx-6 mt-6 flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-6 pb-3 pt-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:overflow-visible md:px-0"
+          className="-mx-6 mt-6 flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-6 pb-3 pt-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:px-0 xl:grid-cols-4"
           tabIndex={0}
           aria-label="Paket review"
         >
@@ -188,6 +188,11 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                       </span>
                     )}
                     <h3 className="font-display text-3xl leading-tight">{pack.name}</h3>
+                    <p className="mt-4 flex items-baseline gap-1 whitespace-nowrap font-semibold tabular-nums">
+                      <span className="text-sm">Rp</span>
+                      <span className="text-3xl">{new Intl.NumberFormat("id-ID").format(pack.price)}</span>
+                    </p>
+                    <p className="mt-1 text-xs opacity-80">per paket</p>
                     <p className="creator-pack-accent mt-1 text-sm font-semibold italic">
                       {pack.tagline}
                     </p>
@@ -204,6 +209,10 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                         Yang kamu dapat
                       </p>
                       <ul className="mt-3 grid gap-2.5 text-sm leading-6">
+                        <li className="flex items-start gap-2.5 font-semibold">
+                          {pack.voiceOver ? <Mic className="creator-pack-accent mt-1 h-4 w-4 shrink-0" aria-hidden="true" /> : <Film className="creator-pack-accent mt-1 h-4 w-4 shrink-0" aria-hidden="true" />}
+                          <span>{pack.voiceOver ? "Video review dengan voice over" : "Video cinematic tanpa voice over"}</span>
+                        </li>
                         {INCLUDED.map((line) => (
                           <li key={line} className="flex items-start gap-2.5">
                             <Check
@@ -248,6 +257,12 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                             </li>
                           ))
                         )}
+                        {pack.mediaCollab > 0 && (
+                          <li className="flex items-start gap-2.5 font-bold">
+                            <Check className="creator-pack-accent mt-1 h-4 w-4 shrink-0" strokeWidth={3} aria-hidden="true" />
+                            <span>Bonus: {REVIEW_ADDITIONAL.label}<span className="block text-xs font-medium opacity-80">Sudah termasuk dalam paket</span></span>
+                          </li>
+                        )}
                       </ul>
                     </div>
                   </div>
@@ -258,13 +273,14 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
         </ol>
         <div className="mt-1 flex justify-center md:hidden">
           {REVIEW_PACKAGES.map((pack, i) => (
-            <button
+            <Button
               key={pack.id}
               type="button"
               aria-label={`Tampilkan ${pack.name}`}
               aria-current={active === i ? "true" : undefined}
               onClick={() => show(i)}
-              className="grid h-8 min-w-8 place-items-center px-1"
+              variant="ghost"
+              className="grid h-8 min-w-8 place-items-center px-1 hover:bg-transparent"
             >
               <span
                 className={cn(
@@ -273,8 +289,18 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                 )}
                 aria-hidden="true"
               />
-            </button>
+            </Button>
           ))}
+        </div>
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-y border-border py-5">
+          <div className="flex items-start gap-3">
+            <Plus className="mt-1 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
+            <div>
+              <h3 className="text-sm font-bold">Tambahan · {REVIEW_ADDITIONAL.label}</h3>
+              <p className="mt-1 max-w-lg text-xs leading-6 text-muted-foreground">Bisa ditambahkan ke paket pilihanmu. Excellent sudah termasuk collab 1 media.</p>
+            </div>
+          </div>
+          <p className="text-xl font-bold tabular-nums">+ {formatReviewPrice(REVIEW_ADDITIONAL.price)}<span className="mt-1 block text-xs font-normal text-muted-foreground">per tambahan 1 media</span></p>
         </div>
       </div>
     </section>

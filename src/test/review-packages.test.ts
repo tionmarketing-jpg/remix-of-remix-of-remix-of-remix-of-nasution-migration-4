@@ -1,10 +1,34 @@
 import { describe, expect, it } from "vitest";
 
-import { REVIEW_BONUSES, REVIEW_PACKAGES } from "@/lib/review-packages";
+import { REVIEW_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES } from "@/lib/review-packages";
 
 const byId = (id: string) => REVIEW_PACKAGES.find((p) => p.id === id);
 
 describe("review packages", () => {
+  it("Cinematic costs 500000 without voice over and sits below Basic", () => {
+    expect(REVIEW_PACKAGES[0].id).toBe("cinematic");
+    expect(byId("cinematic")?.price).toBe(500_000);
+    expect(byId("cinematic")?.voiceOver).toBe(false);
+    expect(byId("cinematic")?.bonuses).toEqual([]);
+  });
+  it("Basic costs 1000000 with voice over", () => {
+    expect(byId("basic")?.price).toBe(1_000_000);
+    expect(byId("basic")?.voiceOver).toBe(true);
+  });
+  it("Super costs 1500000", () => {
+    expect(byId("super")?.price).toBe(1_500_000);
+  });
+  it("Excellent costs 2000000", () => {
+    expect(byId("excellent")?.price).toBe(2_000_000);
+  });
+  it("Excellent includes collab with one media", () => {
+    expect(byId("excellent")?.mediaCollab).toBe(1);
+    expect(byId("basic")?.mediaCollab).toBe(0);
+    expect(byId("super")?.mediaCollab).toBe(0);
+  });
+  it("additional collab with one media costs 150000", () => {
+    expect(REVIEW_ADDITIONAL.price).toBe(150_000);
+  });
   it("Basic gives the PDF menu book", () => {
     expect(byId("basic")?.bonuses).toEqual(["menuPdf"]);
   });
