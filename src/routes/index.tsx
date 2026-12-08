@@ -69,16 +69,32 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Jalan, cobain, terus ceritain apa adanya. Review kuliner, wisata, penginapan & UMKM se-Jawa Barat.",
+          "Nasution Boy adalah kreator review kuliner, wisata, penginapan, dan UMKM di Jawa Barat. Jalan, cobain, terus ceritain apa adanya.",
       },
       { property: "og:title", content: "Nasution Boy — Review Kuliner & Wisata Jawa Barat" },
       {
         property: "og:description",
         content:
-          "Jalan, cobain, terus ceritain apa adanya. Review kuliner, wisata, penginapan & UMKM se-Jawa Barat.",
+          "Nasution Boy adalah kreator review kuliner, wisata, penginapan, dan UMKM di Jawa Barat. Jalan, cobain, terus ceritain apa adanya.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
       { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Nasution Boy",
+          alternateName: "Tion",
+          description: "Kreator review kuliner, wisata, penginapan, dan UMKM di Jawa Barat.",
+          sameAs: [IG_PROFILE_URL, TIKTOK_URL, THREADS_URL],
+          knowsAbout: ["Kuliner Jawa Barat", "Tempat wisata Jawa Barat", "Hotel dan penginapan", "Produk UMKM"],
+        }),
+      },
     ],
   }),
   component: Index,

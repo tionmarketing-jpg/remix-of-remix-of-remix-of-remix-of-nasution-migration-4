@@ -11,8 +11,10 @@ export const Route = createFileRoute("/galeri")({
       { property: "og:title", content: "Galeri Foto — Nasution Boy" },
       { property: "og:description", content: "Potret Nasution Boy di berbagai tempat dan momen, dikumpulkan dalam satu galeri foto." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/galeri" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/galeri" }],
   }),
   component: GaleriPage,
 });

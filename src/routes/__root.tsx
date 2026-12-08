@@ -93,6 +93,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "Review kuliner, wisata, penginapan & UMKM se-Jawa Barat oleh Nasution Boy.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Nasution Boy" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -107,6 +108,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap",
       },
       { rel: "icon", href: faviconAsset, type: "image/png" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Nasution Boy",
+          inLanguage: "id-ID",
+        }),
+      },
     ],
   }),
   shellComponent: RootShell,

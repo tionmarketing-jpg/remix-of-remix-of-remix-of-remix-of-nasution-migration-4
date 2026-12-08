@@ -44,8 +44,10 @@ export const Route = createFileRoute("/contoh-buku-menu")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/contoh-buku-menu" },
       { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: "/contoh-buku-menu" }],
   }),
   component: MenuBookPage,
 });

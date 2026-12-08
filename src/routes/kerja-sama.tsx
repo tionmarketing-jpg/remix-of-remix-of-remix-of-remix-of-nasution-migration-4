@@ -11,8 +11,10 @@ export const Route = createFileRoute("/kerja-sama")({
       { property: "og:title", content: "Kerja Sama Brand — Nasution Boy" },
       { property: "og:description", content: "Ajak Nasution Boy bekerja sama: video review TikTok, Reels, Story, dan kunjungan langsung ke lokasi usahamu di Jawa Barat." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/kerja-sama" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/kerja-sama" }],
   }),
   component: KerjaSamaPage,
 });

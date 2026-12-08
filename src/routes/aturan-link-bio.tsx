@@ -17,8 +17,10 @@ export const Route = createFileRoute("/aturan-link-bio")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/aturan-link-bio" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/aturan-link-bio" }],
   }),
   component: AturanLinkBioPage,
 });

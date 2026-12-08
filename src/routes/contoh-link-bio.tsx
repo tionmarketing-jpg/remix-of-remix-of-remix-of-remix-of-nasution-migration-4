@@ -47,8 +47,10 @@ export const Route = createFileRoute("/contoh-link-bio")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/contoh-link-bio" },
       { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: "/contoh-link-bio" }],
   }),
   component: LinkBioSamplePage,
 });

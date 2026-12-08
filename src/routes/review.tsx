@@ -11,8 +11,10 @@ export const Route = createFileRoute("/review")({
       { property: "og:title", content: "Semua Review — Nasution Boy" },
       { property: "og:description", content: "Kumpulan review kuliner, wisata, penginapan, dan produk lokal dari Nasution Boy. Saring menurut kategori dan wilayah." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/review" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/review" }],
   }),
   component: ReviewPage,
 });

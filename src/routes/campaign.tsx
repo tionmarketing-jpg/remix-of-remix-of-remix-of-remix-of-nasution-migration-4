@@ -37,8 +37,10 @@ export const Route = createFileRoute("/campaign")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/campaign" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/campaign" }],
   }),
   component: CampaignPage,
 });

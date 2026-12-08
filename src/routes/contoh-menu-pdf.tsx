@@ -16,8 +16,10 @@ export const Route = createFileRoute("/contoh-menu-pdf")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/contoh-menu-pdf" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "/contoh-menu-pdf" }],
   }),
   component: MenuPdfPage,
 });
