@@ -126,3 +126,5 @@
 - [x] Ubah wajah banner menjadi kartun lucu berambut keriting yang konsisten, lalu periksa di HP dan komputer.
 
 - [x] Pertahankan kemiripan bentuk wajah dengan foto pemilik dalam versi kartun lucu.
+
+- [ ] Perbaiki mata kartun agar natural, tidak melotot atau juling, mengikuti foto pemilik — hasil pertama masih membesar saat menyuap; belum dipasang, menunggu persetujuan percobaan baru.
