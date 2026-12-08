@@ -31,7 +31,7 @@ export function CampaignBanner({ className = "" }: { className?: string }) {
           />
           <div className="min-w-0 p-6 sm:p-8 lg:p-10">
             <p className="inline-flex items-center gap-2 rounded-full bg-bronze-soft px-3 py-1 text-xs font-bold uppercase text-ink">
-              <Gift className="h-3.5 w-3.5" aria-hidden="true" /> Campaign
+              <Gift className="h-3.5 w-3.5" aria-hidden="true" /> Link Bio
             </p>
             <h2 id="campaign-title" className="creator-section-heading mt-4 text-3xl leading-tight sm:text-4xl">
               {CAMPAIGN.name},
