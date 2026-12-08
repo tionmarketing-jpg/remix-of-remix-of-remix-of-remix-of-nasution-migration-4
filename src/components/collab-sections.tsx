@@ -172,8 +172,9 @@ export function CollabSections() {
               <div className="creator-reveal">
                 <p id="collab-form-title" className="font-display text-2xl italic sm:text-3xl">Mulai dari ngobrol dulu.</p>
                 <p className="mt-3 max-w-sm text-sm leading-6 opacity-70">
-                  Isi formulirnya, teksnya otomatis tersalin, lalu DM Instagram @nasutionboy
-                  terbuka. Tinggal tempel dan kirim.
+                  Pilih paket review atau ajukan penawaran kerja sama lainnya. Isi formulirnya,
+                  lalu tempel teks yang tersalin di DM Instagram @nasutionboy. Tambahkan detail
+                  penawaranmu sebelum dikirim.
                 </p>
               </div>
               <div className="creator-reveal min-w-0" style={{ "--creator-delay": "120ms" } as CSSProperties}>

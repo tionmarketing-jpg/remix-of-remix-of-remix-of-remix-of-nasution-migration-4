@@ -353,6 +353,19 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
           </div>
           <p className="text-xl font-bold tabular-nums">+ {formatReviewPrice(REVIEW_TEAM_ADDITIONAL.price)}<span className="mt-1 block text-xs font-normal text-muted-foreground">per orang</span></p>
         </div>
+        <div className="flex flex-wrap items-center justify-between gap-5 py-6">
+          <div className="max-w-xl">
+            <h3 className="font-display text-xl">Punya penawaran lain?</h3>
+            <p className="mt-2 text-sm leading-6 text-muted-foreground">
+              Ajukan kerja sama sesuai kebutuhanmu. Isi formulir, lalu tempel teksnya dan tambahkan detail penawaranmu di DM Instagram @nasutionboy sebelum dikirim.
+            </p>
+          </div>
+          <Button asChild variant="bronze" size="hero">
+            <Link to="/kerja-sama" hash="formulir">
+              Ajukan penawaran <ArrowRight />
+            </Link>
+          </Button>
+        </div>
       </div>
     </section>
   );
