@@ -33,7 +33,7 @@ use the editor.
 - Vercel builds select Nitro's `vercel` preset through Vercel's `VERCEL` environment variable; keep the default Lovable build target unchanged outside Vercel.
 - Photo gallery metadata lives in `src/data/gallery-photos.ts` and holds only photos featuring the creator himself (no place or food shots); keep posts deduplicated by shortcode and album photos as local responsive WebP files for portable hosting.
 - Gallery frames take each photo's own aspect ratio in a column (masonry) layout instead of one fixed frame shape, so photos are neither cropped nor letterboxed.
-- Homepage hero is a local, muted, looping MP4 (`src/assets/local/hero-mie-tumpah.mp4`) with a WebP poster, plus a 480p copy for phones via `<source media>`; keep both copies when replacing the clip, and pause it under reduced motion.
+- Homepage hero is a local, muted, looping MP4 (`src/assets/local/hero-review-animasi.mp4`) with a WebP poster, plus a 480p copy for phones via `<source media>`; keep both copies when replacing the clip, and pause it under reduced motion.
 - Favicon and apple-touch-icon are generated from `src/assets/local/logo-nb.webp` centred on the ink background and served from `public/` (`/favicon.png`, `/apple-touch-icon.png`, `/favicon.ico`); regenerate them when the logo changes, and keep the root route's icon links on those public paths.
 - Export favicon PNGs as 8-bit RGB/RGBA (RGBA for transparent corners), provide 16px/32px PNGs plus an ICO fallback, and version all icon link URLs on replacement so browser caches do not retain the old icon.
 - Years of experience shown on the site are computed from the start year in `src/lib/experience.ts`, never typed into copy, so the figure stays current.

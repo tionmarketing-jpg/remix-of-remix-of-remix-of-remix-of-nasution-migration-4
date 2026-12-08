@@ -2,9 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef } from "react";
 import { ArrowRight, ArrowUpRight, Handshake, Images } from "lucide-react";
 
-import heroVideo from "@/assets/local/hero-mie-tumpah.mp4";
-import heroVideoSmall from "@/assets/local/hero-mie-tumpah-480.mp4";
-import heroPoster from "@/assets/local/hero-mie-tumpah-poster.webp";
+import heroVideo from "@/assets/local/hero-review-animasi.mp4";
+import heroVideoSmall from "@/assets/local/hero-review-animasi-480.mp4";
+import heroPoster from "@/assets/local/hero-review-animasi-poster.webp";
 import kulinerIllustration from "@/assets/local/illustration-kuliner.webp";
 import penginapanIllustration from "@/assets/local/illustration-penginapan.webp";
 import umkmIllustration from "@/assets/local/illustration-umkm.webp";
@@ -133,7 +133,7 @@ function Index() {
           loop
           playsInline
           preload="metadata"
-          aria-label="Video semangkuk mie kuning yang tumpah melayang keluar dari mangkuk"
+          aria-label="Animasi Nasution Boy berambut keriting sedang mencicipi ayam dan nasi di restoran"
           className="creator-hero-image absolute inset-0 -z-20 h-full w-full object-cover"
         >
           {/* Phones get a lighter 480p copy so the page opens faster on mobile data. */}
