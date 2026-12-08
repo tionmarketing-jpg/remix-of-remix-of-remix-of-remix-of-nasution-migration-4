@@ -23,4 +23,11 @@ describe("review packages", () => {
     const labels = Object.values(REVIEW_BONUSES).map((bonus) => bonus.label);
     expect(new Set(labels).size).toBe(labels.length);
   });
+  it("each bonus name opens its own example page", () => {
+    expect(REVIEW_BONUSES.menuPdf.example).toBe("/contoh-menu-pdf");
+    expect(REVIEW_BONUSES.linkBio.example).toBe("/contoh-link-bio");
+    expect(REVIEW_BONUSES.menuBook.example).toBe("/contoh-buku-menu");
+    const pages = Object.values(REVIEW_BONUSES).map((bonus) => bonus.example);
+    expect(new Set(pages).size).toBe(pages.length);
+  });
 });

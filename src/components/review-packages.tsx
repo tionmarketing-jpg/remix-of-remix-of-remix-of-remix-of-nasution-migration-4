@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
-import { REVIEW_BONUSES, REVIEW_PACKAGES } from "@/lib/review-packages";
+import { REVIEW_BONUSES, REVIEW_PACKAGES, type ReviewBonusId } from "@/lib/review-packages";
 import { cn } from "@/lib/utils";
 
 /** What every package includes, before its bonus. */
@@ -15,6 +15,19 @@ const RESUME_DELAY = 6000; // ms of quiet after the visitor touches the row
 const COUNT = REVIEW_PACKAGES.length;
 /** The row holds three sets of the cards (copy, real, copy) so it can loop without a visible jump back. */
 const SETS = [-1, 0, 1] as const;
+
+/** The bonus name itself opens its example page, so a card needs no separate "lihat contoh" link. */
+function BonusLink({ id }: { id: ReviewBonusId }) {
+  const bonus = REVIEW_BONUSES[id];
+  return (
+    <Link
+      to={bonus.example}
+      className="creator-pack-accent underline decoration-1 underline-offset-4 transition-opacity hover:opacity-75"
+    >
+      {bonus.label}
+    </Link>
+  );
+}
 
 /**
  * Home section with the three review packages as pricing-style boxes: a swipeable row on phones, three columns from
@@ -144,10 +157,6 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
           {SETS.flatMap((set) => REVIEW_PACKAGES.map((pack, i) => {
             const copy = set !== 0;
             const top = i === REVIEW_PACKAGES.length - 1;
-            const bonusLines =
-              pack.pick === "one"
-                ? [pack.bonuses.map((id) => REVIEW_BONUSES[id].label).join(" atau ")]
-                : pack.bonuses.map((id) => REVIEW_BONUSES[id].label);
             return (
               <li
                 key={`${set}-${pack.id}`}
@@ -205,33 +214,40 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                             <span>{line}</span>
                           </li>
                         ))}
-                        {bonusLines.map((line) => (
-                          <li key={line} className="flex items-start gap-2.5 font-bold">
+                        {pack.pick === "one" ? (
+                          <li className="flex items-start gap-2.5 font-bold">
                             <Check
                               className="creator-pack-accent mt-1 h-4 w-4 shrink-0"
                               strokeWidth={3}
                               aria-hidden="true"
                             />
                             <span>
-                              Bonus: {line}
-                              {pack.pick === "all" && line === REVIEW_BONUSES.menuPdf.label && (
-                                <span className="mt-1 grid gap-1.5">
-                                  <Link
-                                    to="/contoh-menu-pdf"
-                                    className="creator-pack-accent text-xs font-semibold underline underline-offset-4"
-                                  >
-                                    Lihat contoh Menu PDF
-                                  </Link>
+                              Bonus:{" "}
+                              {pack.bonuses.map((id, n) => (
+                                <span key={id}>
+                                  {n > 0 && " atau "}
+                                  <BonusLink id={id} />
                                 </span>
-                              )}
-                              {pack.pick === "one" && (
-                                <span className="block text-xs font-medium opacity-80">
-                                  Pilih salah satu
-                                </span>
-                              )}
+                              ))}
+                              <span className="block text-xs font-medium opacity-80">
+                                Pilih salah satu
+                              </span>
                             </span>
                           </li>
-                        ))}
+                        ) : (
+                          pack.bonuses.map((id) => (
+                            <li key={id} className="flex items-start gap-2.5 font-bold">
+                              <Check
+                                className="creator-pack-accent mt-1 h-4 w-4 shrink-0"
+                                strokeWidth={3}
+                                aria-hidden="true"
+                              />
+                              <span>
+                                Bonus: <BonusLink id={id} />
+                              </span>
+                            </li>
+                          ))
+                        )}
                       </ul>
                     </div>
                   </div>

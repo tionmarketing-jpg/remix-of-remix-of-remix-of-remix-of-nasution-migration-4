@@ -109,3 +109,4 @@
 - [x] Lanjutkan contoh buku menu PDF: periksa seluruh halaman dan pastikan contoh bisa dibuka serta diunduh dari Review Basic
 - [x] Bedakan nama ketiga bonus: Menu Digital, Menu PDF, dan Link Bio
 - [x] Ganti unduhan Menu PDF dengan halaman cuplikan, tambahkan cuplikan setengah HP ke slider beranda, dan periksa di HP/desktop
+- [x] Kartu paket: hapus tautan "Lihat contoh", tulisan bonusnya sendiri yang bisa diklik

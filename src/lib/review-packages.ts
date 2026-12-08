@@ -1,17 +1,21 @@
 /** Bonuses a reviewed business can receive; the owner defines which package grants which.
- *  Each bonus carries its own name so the three never read alike: Menu PDF, Link Bio, Menu Digital. */
+ *  Each bonus carries its own name so the three never read alike: Menu PDF, Link Bio, Menu Digital.
+ *  `example` is the page the bonus name opens from inside a package card. */
 export const REVIEW_BONUSES = {
   menuPdf: {
     label: "Menu PDF",
     note: "Berkas menu siap kirim lewat chat atau dicetak.",
+    example: "/contoh-menu-pdf",
   },
   linkBio: {
     label: "Link Bio",
     note: "Satu halaman profil di Instagram dan TikTok: menu, promo, jam buka, lokasi, dan tombol pesan.",
+    example: "/contoh-link-bio",
   },
   menuBook: {
     label: "Menu Digital",
     note: "Menu berfoto yang dibuka dari HP, cocok dipasang di QR meja.",
+    example: "/contoh-buku-menu",
   },
 } as const;
 
