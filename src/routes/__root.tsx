@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import { installInspectDeterrent } from "@/lib/inspect-deterrent";
+import { SiteIntro } from "@/components/site-intro";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -140,6 +141,7 @@ function RootShell({ children }: { children: ReactNode }) {
       </head>
       <body>
         {children}
+        <SiteIntro />
         <Scripts />
       </body>
     </html>

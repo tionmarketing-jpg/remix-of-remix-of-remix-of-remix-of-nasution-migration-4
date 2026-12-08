@@ -1275,3 +1275,45 @@
   from { transform: translate(-50%, -50%) rotate(0deg); }
   to { transform: translate(-50%, -50%) rotate(360deg); }
 }
+
+/* Document-opening flourish: CSS dismisses it even without hydration. */
+.creator-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--ink-foreground);
+  pointer-events: none;
+  animation: creator-intro-exit 400ms 900ms ease-in-out forwards;
+}
+.creator-intro-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  animation: creator-intro-enter 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.creator-intro-brand p { margin: 0; letter-spacing: 0; }
+.creator-intro-mark { position: relative; width: 112px; height: 112px; display: grid; place-items: center; }
+.creator-intro-mark img { width: 88px; height: 88px; object-fit: contain; }
+.creator-intro-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid color-mix(in oklab, var(--bronze-soft) 25%, transparent);
+  border-top-color: var(--bronze-soft);
+  animation: creator-intro-turn 1200ms linear infinite;
+}
+.creator-intro-line { width: 128px; height: 2px; overflow: hidden; background: color-mix(in oklab, var(--ink-foreground) 15%, transparent); }
+.creator-intro-line span { display: block; width: 50%; height: 100%; background: var(--bronze-soft); animation: creator-intro-sweep 900ms ease-in-out infinite; }
+@keyframes creator-intro-enter { from { opacity: 0; transform: translateY(8px) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes creator-intro-turn { to { transform: rotate(360deg); } }
+@keyframes creator-intro-sweep { from { transform: translateX(-110%); } to { transform: translateX(210%); } }
+@keyframes creator-intro-exit { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .creator-intro { display: none; animation: none; }
+  .creator-intro-brand, .creator-intro-ring, .creator-intro-line span { animation: none; }
+}
