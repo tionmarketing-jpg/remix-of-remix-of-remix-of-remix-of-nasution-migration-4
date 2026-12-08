@@ -38,8 +38,7 @@ function MenuPdfPage() {
       </header>
       <main id="konten-utama" tabIndex={-1} className="mx-auto w-full max-w-3xl flex-1 px-4 py-8 sm:px-6">
         <div className="mb-6 text-center">
-          <p className="text-xs font-semibold uppercase text-bronze-soft">Masakan Sunda</p>
-          <h1 className="mt-2 font-display text-4xl">{MENU_PDF_SAMPLE.name}</h1>
+          <h1 className="font-display text-4xl">{MENU_PDF_SAMPLE.name}</h1>
           <p className="mt-2 text-sm opacity-75">Menu PDF · Contoh bonus Review Basic</p>
         </div>
         <div className="grid gap-6">
