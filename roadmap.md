@@ -127,4 +127,4 @@
 
 - [x] Pertahankan kemiripan bentuk wajah dengan foto pemilik dalam versi kartun lucu.
 
-- [ ] Perbaiki mata kartun agar natural, tidak melotot atau juling, mengikuti foto pemilik — hasil pertama masih membesar saat menyuap; belum dipasang, menunggu persetujuan percobaan baru.
+- [ ] Perbaiki mata kartun agar natural, tidak melotot atau juling, mengikuti foto pemilik — lakukan percobaan baru yang disetujui, periksa saat menyuap, lalu pasang hasil yang sesuai.
