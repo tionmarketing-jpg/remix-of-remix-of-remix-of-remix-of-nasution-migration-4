@@ -25,7 +25,7 @@ export function MenuPdfBanner({ className = "" }: { className?: string }) {
   return (
     <section className={className} aria-labelledby="menu-pdf-banner-title">
       <div className="mx-auto w-full max-w-6xl px-6 lg:px-8">
-        <div className="creator-reveal relative grid overflow-hidden rounded-3xl bg-ink text-ink-foreground md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+        <div className="creator-reveal relative grid grid-rows-[1fr_auto] overflow-hidden rounded-3xl bg-ink text-ink-foreground md:grid-cols-[minmax(0,1fr)_auto] md:grid-rows-none md:items-center">
           <div className="min-w-0 p-6 sm:p-8 lg:p-10">
             <p className="inline-flex items-center gap-2 rounded-full bg-bronze-soft/15 px-3 py-1 text-xs font-bold uppercase text-bronze-soft">
               <FileText className="h-3.5 w-3.5" aria-hidden="true" /> Bonus paket Cerita
@@ -50,7 +50,7 @@ export function MenuPdfBanner({ className = "" }: { className?: string }) {
               <Link to="/contoh-menu-pdf">Lihat contoh Menu PDF <ArrowRight /></Link>
             </Button>
           </div>
-          <div className="relative mx-auto h-56 w-full max-w-[17rem] overflow-hidden px-2 md:mx-0 md:mr-10 md:h-80 md:w-64 md:self-end md:px-0 lg:mr-14" aria-hidden="true">
+          <div className="relative mx-auto h-56 w-full max-w-[17rem] self-end overflow-hidden px-2 md:mx-0 md:mr-10 md:h-80 md:w-64 md:self-end md:px-0 lg:mr-14" aria-hidden="true">
             <MenuPdfMock />
           </div>
         </div>

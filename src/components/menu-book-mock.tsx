@@ -104,7 +104,7 @@ export function MenuBookBanner({ className = "", peek = false }: { className?: s
   return (
     <section className={className} aria-labelledby="menu-book-banner-title">
       <div className="mx-auto w-full max-w-6xl px-6 lg:px-8">
-        <div className="creator-reveal creator-menu-grid relative grid overflow-hidden rounded-3xl text-menu-paper md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+        <div className="creator-reveal creator-menu-grid relative grid grid-rows-[1fr_auto] overflow-hidden rounded-3xl text-menu-paper md:grid-cols-[minmax(0,1fr)_auto] md:grid-rows-none md:items-center">
           <div className="min-w-0 p-6 sm:p-8 lg:p-10">
             <p className="inline-flex items-center gap-2 rounded-full bg-menu-red px-3 py-1 text-xs font-bold uppercase">
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" /> Pilihan bonus
@@ -135,7 +135,7 @@ export function MenuBookBanner({ className = "", peek = false }: { className?: s
           </div>
 
           {peek ? (
-            <div className="relative mx-auto h-56 w-full max-w-[17rem] overflow-hidden px-2 md:mx-0 md:mr-10 md:h-80 md:w-64 md:self-end md:px-0 lg:mr-14" aria-hidden="true">
+            <div className="relative mx-auto h-56 w-full max-w-[17rem] self-end overflow-hidden px-2 md:mx-0 md:mr-10 md:h-80 md:w-64 md:self-end md:px-0 lg:mr-14" aria-hidden="true">
               <MenuBookMock decorative />
             </div>
           ) : (

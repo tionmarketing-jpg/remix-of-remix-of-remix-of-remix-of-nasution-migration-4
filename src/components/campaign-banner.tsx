@@ -20,7 +20,7 @@ export function CampaignBanner({ className = "" }: { className?: string }) {
   return (
     <section className={className} aria-labelledby="campaign-title">
       <div className="mx-auto w-full max-w-6xl px-6 lg:px-8">
-        <div className="creator-reveal relative isolate grid overflow-hidden rounded-3xl bg-ink text-ink-foreground md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+        <div className="creator-reveal relative isolate grid grid-rows-[1fr_auto] overflow-hidden rounded-3xl bg-ink text-ink-foreground md:grid-cols-[minmax(0,1fr)_auto] md:grid-rows-none md:items-center">
           <div
             className="pointer-events-none absolute -right-20 -top-28 -z-10 h-80 w-80 rounded-full bg-bronze/30 blur-3xl"
             aria-hidden="true"
@@ -56,7 +56,7 @@ export function CampaignBanner({ className = "" }: { className?: string }) {
           </div>
 
           {/* The example peeks out of the card's bottom edge, so only its top half shows here. */}
-          <div className="relative mx-auto h-56 w-full max-w-[17rem] overflow-hidden px-2 md:mx-0 md:mr-10 md:h-80 md:w-64 md:self-end md:px-0 lg:mr-14" aria-hidden="true">
+          <div className="relative mx-auto h-56 w-full max-w-[17rem] self-end overflow-hidden px-2 md:mx-0 md:mr-10 md:h-80 md:w-64 md:self-end md:px-0 lg:mr-14" aria-hidden="true">
             <LinkBioMock decorative />
           </div>
         </div>
