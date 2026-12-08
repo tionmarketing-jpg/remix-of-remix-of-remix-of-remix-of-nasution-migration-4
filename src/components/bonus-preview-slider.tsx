@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 const SLIDES = ["Link Bio", "Menu Digital", "Menu PDF"] as const;
 const INTERVAL = 5500; // ms each card stays before the next one slides in
 const RESUME_DELAY = 8000; // ms of quiet after the visitor touches the slider
+const SLIDE_CLASS = "flex w-full shrink-0 snap-center [&>div]:flex [&>div>div]:w-full";
 
 /**
  * The link-bio and menu-book preview cards as one slider that takes turns. It is a native scroller moved by script,
@@ -71,9 +72,9 @@ export function BonusPreviewSlider({ className = "" }: { className?: string }) {
         ref={trackRef}
         className="flex snap-x snap-mandatory items-stretch overflow-x-auto overscroll-x-contain [scrollbar-width:none]"
       >
-        <CampaignBanner className="w-full shrink-0 snap-center" />
-        <MenuBookBanner peek className="w-full shrink-0 snap-center" />
-        <MenuPdfBanner className="w-full shrink-0 snap-center" />
+        <CampaignBanner className={SLIDE_CLASS} />
+        <MenuBookBanner peek className={SLIDE_CLASS} />
+        <MenuPdfBanner className={SLIDE_CLASS} />
       </div>
       <div className="mt-4 flex flex-wrap justify-center gap-2 px-4">
         {SLIDES.map((label, i) => (
