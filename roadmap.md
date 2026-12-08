@@ -116,3 +116,5 @@
 - [x] Package cards show "Gratis 1 tahun" for Link Bio and Menu Digital, each linking to its own rules page
 
 - [x] Susun ulang nama keempat paket review jadi set yang lebih bagus
+- [x] Sesuaikan bentuk favicon NB mengikuti sudut membulat nempogarut.com dan periksa semua ukuran ikon.
+- [x] Sesuaikan judul halaman Kerja Sama agar diawali Nasution Boy, bukan Kerja Sama.
