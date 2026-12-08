@@ -230,7 +230,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                     <p className="mt-3 min-h-12 text-sm leading-6 opacity-85">{pack.summary}</p>
 
                     <Button asChild className="creator-pack-button mt-5 w-full shadow-none">
-                      <Link to="/kerja-sama" hash="formulir" aria-label={`Pilih ${pack.name}`}>
+                      <Link to="/kerja-sama" search={{ paket: pack.id }} hash="formulir" aria-label={`Pilih ${pack.name}`}>
                         Pilih paket ini <ArrowRight />
                       </Link>
                     </Button>

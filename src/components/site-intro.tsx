@@ -12,7 +12,7 @@ export function SiteIntro() {
       dismiss();
       return;
     }
-    const timer = window.setTimeout(dismiss, 1500);
+    const timer = window.setTimeout(dismiss, 800);
     window.addEventListener("keydown", dismiss, { once: true });
     window.addEventListener("pointerdown", dismiss, { once: true });
     motion.addEventListener("change", dismiss, { once: true });

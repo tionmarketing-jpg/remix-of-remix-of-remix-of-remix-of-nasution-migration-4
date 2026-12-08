@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ArrowUpRight, Check, Copy, Send } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { REVIEW_OTHER_OFFER, REVIEW_PACKAGES, reviewPackageChoice } from "@/lib/review-packages";
 import {
   buildCollabMessage,
   copyToClipboard,
@@ -12,12 +13,15 @@ const IG_DM_URL = "https://ig.me/m/nasutionboy";
 
 type FieldErrors = Partial<Record<keyof CollabFormValues, string>>;
 
-function emptyValues(): CollabFormValues {
+const PACKAGE_CHOICES = [...REVIEW_PACKAGES.map(reviewPackageChoice), REVIEW_OTHER_OFFER];
+
+function emptyValues(paket = ""): CollabFormValues {
   return {
     nama: "",
     usaha: "",
     kota: "",
     kontak: "",
+    paket,
   };
 }
 
@@ -29,8 +33,15 @@ function validate(values: CollabFormValues): FieldErrors {
   return errors;
 }
 
-export function CollabRequestForm() {
-  const [values, setValues] = useState<CollabFormValues>(emptyValues);
+/** `initialPackage` is the choice a "Pilih paket ini" button arrived with; the visitor can still change it. */
+export function CollabRequestForm({ initialPackage = "" }: { initialPackage?: string }) {
+  const [values, setValues] = useState<CollabFormValues>(() => emptyValues(initialPackage));
+  // Arriving from another package button while the form is already open switches the choice.
+  const [seenPackage, setSeenPackage] = useState(initialPackage);
+  if (seenPackage !== initialPackage) {
+    setSeenPackage(initialPackage);
+    setValues((current) => ({ ...current, paket: initialPackage }));
+  }
   const [errors, setErrors] = useState<FieldErrors>({});
   const [sentMessage, setSentMessage] = useState("");
   const [copied, setCopied] = useState(false);
@@ -100,6 +111,25 @@ export function CollabRequestForm() {
 
   return (
     <form className="creator-collab-form grid gap-3.5 sm:grid-cols-2" onSubmit={(event) => void handleSubmit(event)} noValidate>
+      <div className="grid gap-1.5 sm:col-span-2">
+        <label className="creator-field-label" htmlFor="collab-paket">
+          Paket yang diminati <span className="font-normal opacity-80">(opsional)</span>
+        </label>
+        <select
+          id="collab-paket"
+          className="creator-field"
+          value={values.paket}
+          onChange={(event) => update("paket", event.target.value)}
+        >
+          <option value="">Belum tahu, mau tanya dulu</option>
+          {PACKAGE_CHOICES.map((choice) => (
+            <option key={choice} value={choice}>
+              {choice}
+            </option>
+          ))}
+        </select>
+      </div>
+
       <div className="grid gap-1.5">
         <label className="creator-field-label" htmlFor="collab-nama">
           Nama kamu

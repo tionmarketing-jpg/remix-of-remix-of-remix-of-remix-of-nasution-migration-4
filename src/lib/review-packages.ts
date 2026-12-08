@@ -49,6 +49,9 @@ export const REVIEW_TEAM_ADDITIONAL = {
   note: "Collab dengan akun Instagram anggota tim aktif, sekaligus ikut dalam adegan video.",
 } as const;
 
+/** Label for "something other than a listed package" in the collab form. */
+export const REVIEW_OTHER_OFFER = "Penawaran lain";
+
 export const formatReviewPrice = (price: number) => `Rp${new Intl.NumberFormat("id-ID").format(price)}`;
 
 /**
@@ -111,3 +114,12 @@ export const REVIEW_PACKAGES = [
   pick: "one" | "all";
   bonuses: readonly ReviewBonusId[];
 }[];
+
+export type ReviewPackageId = (typeof REVIEW_PACKAGES)[number]["id"];
+
+/** The package an id names, or undefined for an unknown id (e.g. a hand-edited link). */
+export const findReviewPackage = (id: string | undefined) => REVIEW_PACKAGES.find((pack) => pack.id === id);
+
+/** How a package reads in the collab form and in the DM text. */
+export const reviewPackageChoice = (pack: (typeof REVIEW_PACKAGES)[number]) =>
+  `${pack.name} (${formatReviewPrice(pack.price)})`;

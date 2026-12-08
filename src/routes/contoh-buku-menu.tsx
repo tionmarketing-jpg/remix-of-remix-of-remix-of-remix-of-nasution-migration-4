@@ -217,7 +217,7 @@ function MenuBookPage() {
                 </h2>
                 <p className="mt-2 text-sm opacity-80">{page.subtitle}</p>
               </div>
-              <ul className="mt-2 divide-y divide-menu-paper/10">
+              <ul className="mt-2 divide-y divide-menu-paper/10 overflow-x-clip">
                 {page.dishes.map((dish, j) => {
                   const flip = j % 2 === 1;
                   return (

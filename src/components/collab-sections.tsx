@@ -1,8 +1,31 @@
-import { CampaignBanner } from "@/components/campaign-banner";
 import { useState, type CSSProperties } from "react";
-import { Check, MapPin } from "lucide-react";
+import { ArrowRight, Check, MapPin } from "lucide-react";
 
+import { BonusPreviewSlider } from "@/components/bonus-preview-slider";
 import { CollabRequestForm } from "@/components/collab-request-form";
+import { ReviewPackages } from "@/components/review-packages";
+import { Button } from "@/components/ui/button";
+import { REVIEW_PACKAGES, formatReviewPrice } from "@/lib/review-packages";
+
+/** How a collab runs from first contact to the video going live; mirrors the benefits listed below. */
+const COLLAB_STEPS = [
+  {
+    title: "Pilih paket",
+    description: "Tentukan paket review yang cocok, atau ajukan penawaranmu sendiri.",
+  },
+  {
+    title: "Isi formulir, kirim DM",
+    description: "Isianmu tersalin otomatis. Tinggal tempel di DM Instagram @nasutionboy.",
+  },
+  {
+    title: "Storyline & syuting",
+    description: "Kamu terima PDF arahan shooting per scene, lalu saya datang ke lokasi.",
+  },
+  {
+    title: "Cek draft, lalu tayang",
+    description: "Draft video dikirim dulu untuk kamu cek. Tayang setelah disetujui.",
+  },
+];
 
 const COVERAGE_CITIES = [
   "Bandung",
@@ -71,7 +94,7 @@ const COLLAB_BENEFITS = [
 ];
 
 /** Everything about working together: formats, what the brand gets, the request form and the coverage area. */
-export function CollabSections() {
+export function CollabSections({ initialPackage = "" }: { initialPackage?: string }) {
   const [activeBenefit, setActiveBenefit] = useState(0);
   const selectedBenefit = COLLAB_BENEFITS[activeBenefit] ?? COLLAB_BENEFITS[0];
 
@@ -80,16 +103,31 @@ export function CollabSections() {
         <section id="kolaborasi" className="scroll-mt-6 bg-ink text-ink-foreground" aria-labelledby="collab-title">
           <div className="mx-auto max-w-6xl px-6 py-12 lg:px-8 lg:py-16">
             <p className="text-xs font-semibold uppercase text-bronze">Kerja sama brand</p>
-            <div className="mt-3 grid gap-3 md:grid-cols-2 md:items-end md:gap-5">
-              <h1 id="collab-title" className="creator-section-heading text-2xl leading-tight sm:text-3xl">
+            <div className="mt-3 grid gap-3 md:grid-cols-2 md:items-center md:gap-8">
+              <h1 id="collab-title" className="creator-section-heading text-3xl leading-tight sm:text-4xl lg:text-5xl">
                 Brand Anda,
                 <br />
                 <span className="italic text-bronze">cerita berikutnya.</span>
               </h1>
-              <p className="max-w-md text-sm leading-6 opacity-75 md:justify-self-end md:leading-7">
-                Yuk, bikin konten bareng. Saya datang, coba, lalu ceritakan bisnis kamu ke followers
-                dengan cara yang jujur dan menarik.
-              </p>
+              <div className="md:justify-self-end">
+                <p className="max-w-md text-sm leading-6 opacity-75 md:leading-7">
+                  Yuk, bikin konten bareng. Saya datang, coba, lalu ceritakan bisnis kamu ke followers
+                  dengan cara yang jujur dan menarik. Paket review mulai dari{" "}
+                  {formatReviewPrice(REVIEW_PACKAGES[0].price)}.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <Button asChild variant="bronze" size="hero">
+                    <a href="#paket">
+                      Lihat paket <ArrowRight />
+                    </a>
+                  </Button>
+                  <Button asChild variant="heroOutline" size="hero">
+                    <a href="#formulir">
+                      Isi formulir <ArrowRight />
+                    </a>
+                  </Button>
+                </div>
+              </div>
             </div>
 
             <h2 className="sr-only">Format kerja sama</h2>
@@ -110,7 +148,38 @@ export function CollabSections() {
           </div>
         </section>
 
-        <CampaignBanner className="bg-secondary/60 pt-10 lg:pt-12" />
+        {/* Same package boxes and bonus previews as the home page, so the offer reads identically on both. */}
+        <div id="paket" className="scroll-mt-6">
+          <ReviewPackages className="pt-10 lg:pt-14" />
+        </div>
+        <BonusPreviewSlider className="py-10 lg:py-14" />
+
+        <section className="mx-auto w-full max-w-6xl px-6 pb-10 lg:px-8 lg:pb-14" aria-labelledby="steps-title">
+          <p className="text-xs font-semibold uppercase text-primary">Alur kerja sama</p>
+          <h2 id="steps-title" className="creator-section-heading mt-2 text-xl leading-tight sm:text-2xl">
+            Empat langkah, <span className="italic text-primary">sampai tayang.</span>
+          </h2>
+          <ol className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {COLLAB_STEPS.map((step, i) => (
+              <li
+                key={step.title}
+                style={{ "--creator-delay": `${i * 70}ms` } as CSSProperties}
+                className="creator-reveal creator-benefit-card flex gap-4 rounded-xl p-4 lg:flex-col lg:gap-3 lg:p-5"
+              >
+                <span
+                  className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-primary font-logo text-lg font-bold text-primary-foreground"
+                  aria-hidden="true"
+                >
+                  {i + 1}
+                </span>
+                <div className="min-w-0">
+                  <h3 className="font-sans text-sm font-semibold">{step.title}</h3>
+                  <p className="mt-1.5 text-xs leading-6 text-muted-foreground">{step.description}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
 
         <section className="bg-secondary/60" aria-labelledby="benefit-title">
           <div className="mx-auto max-w-6xl px-6 py-10 lg:px-8 lg:py-12">
@@ -178,7 +247,7 @@ export function CollabSections() {
                 </p>
               </div>
               <div className="creator-reveal min-w-0" style={{ "--creator-delay": "120ms" } as CSSProperties}>
-                <CollabRequestForm />
+                <CollabRequestForm initialPackage={initialPackage} />
               </div>
             </div>
           </div>

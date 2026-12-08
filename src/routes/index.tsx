@@ -81,7 +81,11 @@ export const Route = createFileRoute("/")({
       { property: "og:url", content: "/" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [
+      { rel: "canonical", href: "/" },
+      // The banner poster is the first thing painted, so it is fetched ahead of everything else.
+      { rel: "preload", as: "image", href: heroPoster, fetchPriority: "high" },
+    ],
     scripts: [
       {
         type: "application/ld+json",

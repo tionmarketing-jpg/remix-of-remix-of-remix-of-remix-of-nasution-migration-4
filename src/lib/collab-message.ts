@@ -3,6 +3,8 @@ export type CollabFormValues = {
   usaha: string;
   kota: string;
   kontak: string;
+  /** Chosen package as shown to the visitor, e.g. "Cerita (Rp1.000.000)"; empty when none was picked. */
+  paket: string;
 };
 
 export function buildCollabMessage(values: CollabFormValues): string {
@@ -13,6 +15,9 @@ export function buildCollabMessage(values: CollabFormValues): string {
     `Nama usaha/brand: ${values.usaha.trim()}`,
     `Kota/lokasi: ${values.kota.trim()}`,
   ];
+
+  const paket = values.paket.trim();
+  if (paket) lines.push(`Paket: ${paket}`);
 
   const kontak = values.kontak.trim();
   if (kontak) lines.push(`Kontak: ${kontak}`);

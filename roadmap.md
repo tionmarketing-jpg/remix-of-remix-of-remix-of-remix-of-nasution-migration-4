@@ -128,3 +128,8 @@
 - [x] Pertahankan kemiripan bentuk wajah dengan foto pemilik dalam versi kartun lucu.
 
 - [x] Perbaiki mata kartun agar natural dan konsisten saat menyuap; pasang video komputer, versi HP, dan poster yang sudah diperiksa.
+
+- [x] Rapikan tampilan di semua ukuran layar (halaman contoh Menu Digital bergeser 2-3px di HP kecil)
+- [x] Pastikan semua konten tertanam lokal dan siap deploy di Vercel
+- [x] Cari dan perbaiki penyebab konten muncul lama / terasa berat
+- [x] Perbagus halaman Kerja Sama dan samakan dengan layanan (paket review) di beranda

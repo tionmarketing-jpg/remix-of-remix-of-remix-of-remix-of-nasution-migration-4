@@ -944,7 +944,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ddqf_PQSjgM/",
     cover: reelCover9,
     coverThumb: reelThumb9,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bukan hanya tentang Kopi, tetapi tentang bagaimana sebuah momen…",
@@ -954,7 +954,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Dcazi1BzTd8/",
     cover: reelCover10,
     coverThumb: reelThumb10,
-    coverWidth: 640,
+    coverWidth: 480,
     coverLandscape: true,
   },
   {
@@ -965,7 +965,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DcDcPgIPIH6/",
     cover: reelCover11,
     coverThumb: reelThumb11,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Nongkrong sore di Garut!",
@@ -985,7 +985,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DYy5hz7pTYa/",
     cover: reelCover13,
     coverThumb: reelThumb13,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Jalan-jalan ke Garut gak usah bikin kantong kempes. Mulai dari 250k…",
@@ -995,7 +995,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DYwmxS5Jrmz/",
     cover: reelCover14,
     coverThumb: reelThumb14,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@nazumi_japanese",
@@ -1025,7 +1025,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DU7qjzeD4nS/",
     cover: reelCover17,
     coverThumb: reelThumb17,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ayam viral di Garut buka cabang ke 3 ! @ayamarjunaofficial",
@@ -1035,7 +1035,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DU2SjpSj_Li/",
     cover: reelCover18,
     coverThumb: reelThumb18,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cafe aesthetic di Garut, rekomen buat tempat nongkrong !",
@@ -1045,7 +1045,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DUvCEYVD5Df/",
     cover: reelCover19,
     coverThumb: reelThumb19,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalian udah cobain sensasi makan cilok dengan view Gunung di Garut…",
@@ -1055,7 +1055,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DUuaNNfj0t6/",
     cover: reelCover20,
     coverThumb: reelThumb20,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Restorasa – Stasiun Garut",
@@ -1065,7 +1065,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DULEUXHDymZ/",
     cover: reelCover21,
     coverThumb: reelThumb21,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "One stop solution buat kamu yang pengen photobooth di Garut…",
@@ -1075,7 +1075,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DS_7gdtj4cK/",
     cover: reelCover22,
     coverThumb: reelThumb22,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Warkop baru lagi di Garut ! @nonaninagarut",
@@ -1085,7 +1085,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DS9Q5tKD5-f/",
     cover: reelCover23,
     coverThumb: reelThumb23,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Masakan sunda + BonCabe = Sederhana, tapi rasanya hotel bintang 5",
@@ -1095,7 +1095,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DSrYvLCj0g1/",
     cover: reelCover24,
     coverThumb: reelThumb24,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Soekarno Hatta No. 273 - Bandung",
@@ -1105,7 +1105,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DSmR0rtDzov/",
     cover: reelCover25,
     coverThumb: reelThumb25,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngopi di suasana pedesaan Garut! Duduk menghadap sawah, menikmati…",
@@ -1115,7 +1115,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DSJ5GGXjwB5/",
     cover: reelCover26,
     coverThumb: reelThumb26,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@bacilgeboy",
@@ -1125,7 +1125,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DRoaq6fj_Y5/",
     cover: reelCover27,
     coverThumb: reelThumb27,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lokasi: Jl. Pager Gunung No. 3, Bandung",
@@ -1135,7 +1135,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DRT6RLID_iz/",
     cover: reelCover28,
     coverThumb: reelThumb28,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Sedikit cerita real nonton film @filmpangku . Gak nyangka bakal…",
@@ -1145,7 +1145,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DQ0v__bD2ID/",
     cover: reelCover29,
     coverThumb: reelThumb29,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Padasuka, Cikajang – Garut",
@@ -1155,7 +1155,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DQJRe_kD8QX/",
     cover: reelCover30,
     coverThumb: reelThumb30,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Jalan-jalan di minggu pagi kalau ke Garut !",
@@ -1165,7 +1165,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DO-sopfD6Zn/",
     cover: reelCover31,
     coverThumb: reelThumb31,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Singkat aja, hari ini dan bakso ronyok di Garut. Salah satu tempat…",
@@ -1175,7 +1175,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DOp297QDycg/",
     cover: reelCover32,
     coverThumb: reelThumb32,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pernah nyobain bluder gulung yang rotinya super lembut dengan isian…",
@@ -1185,7 +1185,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DOkh3TIDwhY/",
     cover: reelCover33,
     coverThumb: reelThumb33,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lokasi: Ramayana Ciplaz Garut",
@@ -1195,7 +1195,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DOfO_c4D2IQ/",
     cover: reelCover34,
     coverThumb: reelThumb34,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "“Kayaknya ngobrol soal bakso enak itu kurang lengkap tanpa nyebutin…",
@@ -1205,7 +1205,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DOAy3Gkj1di/",
     cover: reelCover35,
     coverThumb: reelThumb35,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@nescafe_indonesia (Jayawaras-Garut)",
@@ -1215,7 +1215,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DNfSmQkPkr9/",
     cover: reelCover36,
     coverThumb: reelThumb36,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Semarak kemerdekaan terasa sampai ke setiap sudut Garut.",
@@ -1225,7 +1225,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DNcbjlEvmS4/",
     cover: reelCover37,
     coverThumb: reelThumb37,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Resto sunda yang rasanya bikin nostalgia",
@@ -1235,7 +1235,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DNPqJ4nTTZ0/",
     cover: reelCover38,
     coverThumb: reelThumb38,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MERDEKA SALE GILA-GILAAN",
@@ -1245,7 +1245,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DNKsyokvgW0/",
     cover: reelCover39,
     coverThumb: reelThumb39,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "One Stadium - Garut",
@@ -1255,7 +1255,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DNC851gv4uX/",
     cover: reelCover40,
     coverThumb: reelThumb40,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Sebagai pendatang, saya gak nyangka akan semudah ini beradaptasi di…",
@@ -1265,7 +1265,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DMo_FnsvfLW/",
     cover: reelCover41,
     coverThumb: reelThumb41,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "R.A.A Martanegara, Bandung",
@@ -1275,7 +1275,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DL1jstGvBKR/",
     cover: reelCover42,
     coverThumb: reelThumb42,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Opsi Cafe kalau ke Garut ! Selain tempatnya yang nyaman dan luas…",
@@ -1285,7 +1285,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DLKChplvjbW/",
     cover: reelCover43,
     coverThumb: reelThumb43,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "ADA MENU BARU DI MIE GAMALA ! Wajib sih kalian cobain menu barunya.",
@@ -1295,7 +1295,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DK_ubQyvgRM/",
     cover: reelCover44,
     coverThumb: reelThumb44,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cobain rahang tuna ini, kalian yang gak suka ikan dijamin pasti suka…",
@@ -1305,7 +1305,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKtrQMtvi2l/",
     cover: reelCover45,
     coverThumb: reelThumb45,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa yang samaan pengen diet olahraga, tapi kalau lihat kuliner…",
@@ -1315,7 +1315,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKZHqThPuHk/",
     cover: reelCover46,
     coverThumb: reelThumb46,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ayam Bakar Pedas Legend di Bandung, review nyaris sempurna ! ️️️️️",
@@ -1325,7 +1325,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKT6dLcv2vt/",
     cover: reelCover47,
     coverThumb: reelThumb47,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Keluar dari zona nyaman, bye-bye rambut hitam ! Thank’s buat…",
@@ -1335,7 +1335,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKRPGgovTm7/",
     cover: reelCover48,
     coverThumb: reelThumb48,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Coffee shop konsep “Harry Potter” di Bandung !",
@@ -1345,7 +1345,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKMRdzGvM6x/",
     cover: reelCover49,
     coverThumb: reelThumb49,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa sih yang gak tau, tempat ngopi yang satu ini?",
@@ -1355,7 +1355,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKJauSJPJDo/",
     cover: reelCover50,
     coverThumb: reelThumb50,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngedate dulu sama gajah ke @ikea_id . Cari furniture buat kebutuhan…",
@@ -1365,7 +1365,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DKGlfebvi1b/",
     cover: reelCover51,
     coverThumb: reelThumb51,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Komplek PPTK, Jl. Gambung, Mekarsari, Kec. Pasirjambu, Kab. Bandung",
@@ -1375,7 +1375,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DJ3oIqry9_g/",
     cover: reelCover52,
     coverThumb: reelThumb52,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Masih edisi kembali kemasa lalu @sasakala.garut",
@@ -1385,7 +1385,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DJoKfeRyj4z/",
     cover: reelCover53,
     coverThumb: reelThumb53,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "SPOT SARAPAN PAGI DI BANDUNG MULAI 10 RIBUAN !",
@@ -1395,7 +1395,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DJlQScRybHI/",
     cover: reelCover54,
     coverThumb: reelThumb54,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Resto Sunda Sasakala",
@@ -1415,7 +1415,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DJYxyGsyH8f/",
     cover: reelCover56,
     coverThumb: reelThumb56,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Warkop ternyaman di bandung yang buka 24 jam, makin malam makin rame…",
@@ -1425,7 +1425,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DJTszRISgNM/",
     cover: reelCover57,
     coverThumb: reelThumb57,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Nimo Resort, Pangalengan",
@@ -1445,7 +1445,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DI0RMyeSOwk/",
     cover: reelCover59,
     coverThumb: reelThumb59,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pangalengan, Bandung",
@@ -1455,7 +1455,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DH8FhLNyOD1/",
     cover: reelCover60,
     coverThumb: reelThumb60,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kelurahan Regol",
@@ -1465,7 +1465,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DHvRsRYy17D/",
     cover: reelCover61,
     coverThumb: reelThumb61,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bianglala Nimo Highland",
@@ -1485,7 +1485,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DHfwqAQyV-8/",
     cover: reelCover63,
     coverThumb: reelThumb63,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cafe Balong, Garut",
@@ -1495,7 +1495,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DHdKa1uy7jy/",
     cover: reelCover64,
     coverThumb: reelThumb64,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Buka Puasa Makin Seru di @996council ! ️",
@@ -1505,7 +1505,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DHajLEvyWXl/",
     cover: reelCover65,
     coverThumb: reelThumb65,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Besok kita ngabuburit kesini yuk ? @atvaja.id",
@@ -1515,7 +1515,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DHWDesrShvA/",
     cover: reelCover66,
     coverThumb: reelThumb66,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Baso Mang Haji – Jalan Martanegara No. 3, Lengkong, Kota Bandung",
@@ -1525,7 +1525,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DHLPDFfSQc_/",
     cover: reelCover67,
     coverThumb: reelThumb67,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siap siap cari tempat untuk buka bersama ️",
@@ -1535,7 +1535,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DG-Yg4vSdUn/",
     cover: reelCover68,
     coverThumb: reelThumb68,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bukber Seru Sampai Sahur di Bagi Kopi!",
@@ -1545,7 +1545,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGxj7l2SIjo/",
     cover: reelCover69,
     coverThumb: reelThumb69,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kapan dietnya ?",
@@ -1555,7 +1555,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGw--D7yp0v/",
     cover: reelCover70,
     coverThumb: reelThumb70,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "BUKA BARENG GAK HARUS KE CAFE!",
@@ -1565,7 +1565,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGu0vhOyJQA/",
     cover: reelCover71,
     coverThumb: reelThumb71,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "️ Beli Creamer, Bisa Dapat Umroh?",
@@ -1575,7 +1575,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGkPcGJyGld/",
     cover: reelCover72,
     coverThumb: reelThumb72,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Anak Kalcer Bandung wajib merapat!",
@@ -1585,7 +1585,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGaJYB4ynQL/",
     cover: reelCover73,
     coverThumb: reelThumb73,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bagi Kopi Kiara Artha, Bandung",
@@ -1595,7 +1595,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGSWI9qyuB3/",
     cover: reelCover74,
     coverThumb: reelThumb74,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lokasi: @drunkbaker_indonesia , Jl. Panaitan No. 14, Bandung",
@@ -1605,7 +1605,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGC9KEUS3Ea/",
     cover: reelCover75,
     coverThumb: reelThumb75,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Nonoya Ramen",
@@ -1615,7 +1615,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DGAWVDlydQS/",
     cover: reelCover76,
     coverThumb: reelThumb76,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Gaskeun lur, nyobain baso viral di Bandung!",
@@ -1625,7 +1625,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFzgiawPwYv/",
     cover: reelCover77,
     coverThumb: reelThumb77,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "️ Bandung lagi mendung? Saatnya santai di Warung Balok Ti Halaman!",
@@ -1635,7 +1635,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFuffBay5xy/",
     cover: reelCover78,
     coverThumb: reelThumb78,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Mister Pho Bandung – Jalan Citarum No. 31",
@@ -1645,7 +1645,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFpNSEtSCJ4/",
     cover: reelCover79,
     coverThumb: reelThumb79,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Trans Studio Mall Bandung",
@@ -1655,7 +1655,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFZwKTESCRL/",
     cover: reelCover80,
     coverThumb: reelThumb80,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siap-siap ngaleos, bro!",
@@ -1665,7 +1665,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFXNfAzSgjf/",
     cover: reelCover81,
     coverThumb: reelThumb81,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa yang gak bisa nolak semangkuk laksa dengan kuah kental dan…",
@@ -1675,7 +1675,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFSVs43ywAP/",
     cover: reelCover82,
     coverThumb: reelThumb82,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Nyimass – Jalan Bungur No. 35 Geger Kalong, Bandung",
@@ -1685,7 +1685,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFFNClMS-6v/",
     cover: reelCover83,
     coverThumb: reelThumb83,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada yang creamy di Gempol!",
@@ -1695,7 +1695,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DFC0xJpS8gD/",
     cover: reelCover84,
     coverThumb: reelThumb84,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Makan enak, vibes asik, harga kantong aman? Semua ada di @bobowl.id",
@@ -1705,7 +1705,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DE9Sum0yq8T/",
     cover: reelCover85,
     coverThumb: reelThumb85,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cireng viral naik kelas! ⁣",
@@ -1715,7 +1715,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DE1rDQiS4fl/",
     cover: reelCover86,
     coverThumb: reelThumb86,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Garut Swiss Van Java !!",
@@ -1725,7 +1725,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DEtvGF2y_S7/",
     cover: reelCover87,
     coverThumb: reelThumb87,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Latihan kecil, sambil bawain lagu yang lagi sering diputar…",
@@ -1735,7 +1735,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DEZVWN1y7JH/",
     cover: reelCover88,
     coverThumb: reelThumb88,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kadang yang jadul malah bikin kangen ya",
@@ -1745,7 +1745,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DEXT4_YyuP8/",
     cover: reelCover89,
     coverThumb: reelThumb89,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Gang Masjid III No 50, Kiaracondong, Kota Bandung",
@@ -1755,7 +1755,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DEUP2YQS3gJ/",
     cover: reelCover90,
     coverThumb: reelThumb90,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Happy new year !!!",
@@ -1765,7 +1765,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DEQJKFLyOop/",
     cover: reelCover91,
     coverThumb: reelThumb91,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Library date di Bandung !",
@@ -1775,7 +1775,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DEFEty9PzGK/",
     cover: reelCover92,
     coverThumb: reelThumb92,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "HARUS Coba! Kuliner Khas Kapau di Bandung yang Bikin Nagih!",
@@ -1785,7 +1785,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DD5_cIfv3Ny/",
     cover: reelCover93,
     coverThumb: reelThumb93,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Sarapan di tengah Kota Garut !!!",
@@ -1795,7 +1795,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DD4Y0fXvdIh/",
     cover: reelCover94,
     coverThumb: reelThumb94,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomen buat kalian yang cari tempat berandam 24 jam di Garut",
@@ -1805,7 +1805,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DD3kwwMPymx/",
     cover: reelCover95,
     coverThumb: reelThumb95,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hyper Square (Ruko A59)",
@@ -1815,7 +1815,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDwSIEAPLv_/",
     cover: reelCover96,
     coverThumb: reelThumb96,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Balong Cafe, Rancabango, Garut",
@@ -1825,7 +1825,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDq5WeQvJwO/",
     cover: reelCover97,
     coverThumb: reelThumb97,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Asik tempatnya",
@@ -1835,7 +1835,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDhLbHIP1eT/",
     cover: reelCover98,
     coverThumb: reelThumb98,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Yang mau terapi anak-anak muda bisa disini. Biar gak rentan",
@@ -1845,7 +1845,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDeNQzfSTub/",
     cover: reelCover99,
     coverThumb: reelThumb99,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Keindahan pantai santolo di Garut !",
@@ -1855,7 +1855,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDTsCSWyRlY/",
     cover: reelCover100,
     coverThumb: reelThumb100,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Yang lagi cari tempat ngopi di Bandung sambil WFC ini pilihan yang…",
@@ -1865,7 +1865,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDG5inSSYd_/",
     cover: reelCover101,
     coverThumb: reelThumb101,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bebaskan gayamu, seru-seruan foto box di @fotohokkie",
@@ -1875,7 +1875,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDEKkSCy2lZ/",
     cover: reelCover102,
     coverThumb: reelThumb102,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat ngopi di Garut yang pas kalau kalian pengen menyendiri ️",
@@ -1885,7 +1885,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DDB89SbviRW/",
     cover: reelCover103,
     coverThumb: reelThumb103,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "piDUAna tanggal 27 November !!!",
@@ -1895,7 +1895,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DCtp0x3SjuK/",
     cover: reelCover104,
     coverThumb: reelThumb104,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ternyata di Garut ada Swiss Van Java !!",
@@ -1905,7 +1905,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DClbo0uvvJF/",
     cover: reelCover105,
     coverThumb: reelThumb105,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Si Abah suka banget nongkrong di Cafe ini. Suasana cafe yang jadul…",
@@ -1915,7 +1915,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DCiohm4SYV6/",
     cover: reelCover106,
     coverThumb: reelThumb106,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bakso Se’i yang harus kalian cobain kalau ke Bandung !! Ini sih jadi…",
@@ -1925,7 +1925,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DCd5M4KvTJs/",
     cover: reelCover107,
     coverThumb: reelThumb107,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Selalu suka kalau lagi healing kesini",
@@ -1935,7 +1935,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DCQ6KXovsKj/",
     cover: reelCover108,
     coverThumb: reelThumb108,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tau gak sih ? Kalau pembuatan produk kulit itu gak gampang.",
@@ -1945,7 +1945,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DB0IB0mPPtM/",
     cover: reelCover109,
     coverThumb: reelThumb109,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Oh ini makanan yang di HUJAT !!! Kalian tim yang ngehujat juga gak…",
@@ -1955,7 +1955,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DBvjDApu4w_/",
     cover: reelCover110,
     coverThumb: reelThumb110,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Taman Kopo Indah 2 Blok A2 No 51, Bandung",
@@ -1965,7 +1965,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DBgFjmjvmbZ/",
     cover: reelCover111,
     coverThumb: reelThumb111,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngopi sambil lihat pembuatan cake secara langsung di Bandung…",
@@ -1975,7 +1975,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DBdgSjIyfXm/",
     cover: reelCover112,
     coverThumb: reelThumb112,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pecinta cake di Garut boleh mampir kesini ! Gak hanya cake nya yang…",
@@ -1985,7 +1985,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DBD6ql2yJwj/",
     cover: reelCover113,
     coverThumb: reelThumb113,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "HAP HUAP ASYIK! bareng pak @syakuramin dan teh @putri.karlina14",
@@ -1995,7 +1995,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DBBDhRxJp_n/",
     cover: reelCover114,
     coverThumb: reelThumb114,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Halo Sobat Garut!",
@@ -2005,7 +2005,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DAh3GpcvhPk/",
     cover: reelCover115,
     coverThumb: reelThumb115,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bandung",
@@ -2015,7 +2015,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DAaNmhJvxA3/",
     cover: reelCover116,
     coverThumb: reelThumb116,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Yang lagi cari tempat sarapan khas Arab-Melayu aku rekomendasiin…",
@@ -2025,7 +2025,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DAVGamXpnBT/",
     cover: reelCover117,
     coverThumb: reelThumb117,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngopi santai di stasiun",
@@ -2035,7 +2035,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DASwysVR3D5/",
     cover: reelCover118,
     coverThumb: reelThumb118,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tim kalau lapar mager keluar, kumpul sini. Aku rekomen grill satu…",
@@ -2045,7 +2045,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/DAItosqPyId/",
     cover: reelCover119,
     coverThumb: reelThumb119,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau kalian mau healing, gua rekomendasiin kesini deh ! Gak bakal…",
@@ -2055,7 +2055,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C_4s-s0RDTT/",
     cover: reelCover120,
     coverThumb: reelThumb120,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Always kalau pesan di ojol pasti ayam ini. Gak tau kenapa sesuka itu…",
@@ -2065,7 +2065,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C_kkSn6PRPu/",
     cover: reelCover121,
     coverThumb: reelThumb121,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pecinta nasi padang di Garut, wajib cobain makan disini ! Rumah…",
@@ -2075,7 +2075,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C_csLjXxeiD/",
     cover: reelCover122,
     coverThumb: reelThumb122,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalian tim gue juga gak nih, kalau jalan-jalan suka bekel mie…",
@@ -2085,7 +2085,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C_SdqX4JY-x/",
     cover: reelCover123,
     coverThumb: reelThumb123,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Harus diet ini mah *BTS outfit of the day",
@@ -2095,7 +2095,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-7pDqOvgtI/",
     cover: reelCover124,
     coverThumb: reelThumb124,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat ngopi santai di Bandung !",
@@ -2105,7 +2105,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-zIgPxxYIG/",
     cover: reelCover125,
     coverThumb: reelThumb125,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tebak ngomong apa aku diakhir video",
@@ -2115,7 +2115,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-ccAEKplP8/",
     cover: reelCover126,
     coverThumb: reelThumb126,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pilihan terbaik kalau mau dinner di bandung selalu kesini. Tempatnya…",
@@ -2125,7 +2125,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-Z-azUvN6Q/",
     cover: reelCover127,
     coverThumb: reelThumb127,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cewe cewe wajib punya sih ini sandal dari @mondis.leather dan lagi…",
@@ -2135,7 +2135,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-ZkS0pRGwT/",
     cover: reelCover128,
     coverThumb: reelThumb128,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Mending buat endog-endogan aja daripada galau",
@@ -2145,7 +2145,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-UE0_5vZKN/",
     cover: reelCover129,
     coverThumb: reelThumb129,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hyper Square, Kota Bandung",
@@ -2155,7 +2155,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-SNPrLp_Xg/",
     cover: reelCover130,
     coverThumb: reelThumb130,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Apa aku hurus mundur mbak @yurayunita",
@@ -2165,7 +2165,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-NA00QRLkc/",
     cover: reelCover131,
     coverThumb: reelThumb131,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Mereka gagal nih ikutan challenge dari aku buat makan mie. Kalau…",
@@ -2175,7 +2175,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C-H0Jp0pumC/",
     cover: reelCover132,
     coverThumb: reelThumb132,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Garut - Banjar - Tasikmalaya - Ciamis - Majenang",
@@ -2185,7 +2185,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9_nco6J_jX/",
     cover: reelCover133,
     coverThumb: reelThumb133,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Anak muda Garut udah pada cobain nongkrong disini belum ?",
@@ -2195,7 +2195,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C930Ar_Jh6g/",
     cover: reelCover134,
     coverThumb: reelThumb134,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Mahasiswa Bandung wajib kesini sih kalau makan siang :) tempat makan…",
@@ -2205,7 +2205,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9zSh2aJeTa/",
     cover: reelCover135,
     coverThumb: reelThumb135,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Keep your head up, shoulders back, and conquer the world with…",
@@ -2215,7 +2215,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9wWznLpJmc/",
     cover: reelCover136,
     coverThumb: reelThumb136,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Postingan video tentang diri sendiri itu seru banget! Yuk, tunjukkan…",
@@ -2225,7 +2225,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9uNwxkPtaO/",
     cover: reelCover137,
     coverThumb: reelThumb137,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Malam mingguan dulu di @gulapadi",
@@ -2235,7 +2235,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9erjbKJsbf/",
     cover: reelCover138,
     coverThumb: reelThumb138,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "UNTUNG ADA RENTALAJA !!!",
@@ -2245,7 +2245,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9Zk2HAJCtk/",
     cover: reelCover139,
     coverThumb: reelThumb139,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Emang boleh roti bakar seenak ini ? Kalau kalian ke bandung wajib…",
@@ -2255,7 +2255,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9W_lFDphdu/",
     cover: reelCover140,
     coverThumb: reelThumb140,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kira-kira jadi apa ya ?",
@@ -2265,7 +2265,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9RsQFqRf3O/",
     cover: reelCover141,
     coverThumb: reelThumb141,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Brand lokal sandal kulit yang wajib kalian punya",
@@ -2275,7 +2275,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9Ok0wmJudp/",
     cover: reelCover142,
     coverThumb: reelThumb142,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Selalu cinta sama Kota Bandung",
@@ -2285,7 +2285,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C9G2ublRpzP/",
     cover: reelCover143,
     coverThumb: reelThumb143,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pagi yang cerah :)",
@@ -2295,7 +2295,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C8_OQnHxuop/",
     cover: reelCover144,
     coverThumb: reelThumb144,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Seru juga dilihatin orang-orang",
@@ -2305,7 +2305,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C88qS6cRKva/",
     cover: reelCover145,
     coverThumb: reelThumb145,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@bandungindahplaza Lantai 2 ya !",
@@ -2315,7 +2315,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C81VXAvRW3G/",
     cover: reelCover146,
     coverThumb: reelThumb146,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau kalian lagi galau, solusinya ngopi dan sebat",
@@ -2325,7 +2325,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C8pFBj-v6ZP/",
     cover: reelCover147,
     coverThumb: reelThumb147,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "[SAVE] Inspirasi OOTD saat mau kencan pertama, budget anak kosan",
@@ -2335,7 +2335,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C8enoRtvBaT/",
     cover: reelCover148,
     coverThumb: reelThumb148,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TIM KALAU MAKAN HARUS ADA KERUPUK !! merapat sini, ada cemilan dari…",
@@ -2345,7 +2345,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C8bOAUFxRLz/",
     cover: reelCover149,
     coverThumb: reelThumb149,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Gerak bebas",
@@ -2355,7 +2355,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C8OPkYvRmJv/",
     cover: reelCover150,
     coverThumb: reelThumb150,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Taman Cibeunying Selatan No. 1, Bandung",
@@ -2365,7 +2365,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7_Uq8zRy6K/",
     cover: reelCover151,
     coverThumb: reelThumb151,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TOKO KUE PALING ENAK DI GARUT!!!",
@@ -2375,7 +2375,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C75lkNRRPxR/",
     cover: reelCover152,
     coverThumb: reelThumb152,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Inspirasi jadi starboy nih !",
@@ -2385,7 +2385,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7wCIMYxOAN/",
     cover: reelCover153,
     coverThumb: reelThumb153,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cafe Balong",
@@ -2395,7 +2395,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7qI9SCR33i/",
     cover: reelCover154,
     coverThumb: reelThumb154,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada tempat ngopi baru di Cihapit !!!",
@@ -2405,7 +2405,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7iik8mxQbi/",
     cover: reelCover155,
     coverThumb: reelThumb155,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Mimpi aja dulu, aminin yak buat yang nonton",
@@ -2415,7 +2415,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7RcU9rvHgR/",
     cover: reelCover156,
     coverThumb: reelThumb156,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Semangat para pencari cuan !",
@@ -2425,7 +2425,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7QdpBKRxxE/",
     cover: reelCover157,
     coverThumb: reelThumb157,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "JI. Trunojoyo No. 24, Bandung",
@@ -2435,7 +2435,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7LQyuYx1VU/",
     cover: reelCover158,
     coverThumb: reelThumb158,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngopi dulu kita ️",
@@ -2445,7 +2445,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7EWV0oxjsI/",
     cover: reelCover159,
     coverThumb: reelThumb159,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "JI. Bahureksa No. 3, Bandung",
@@ -2455,7 +2455,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C7BRdFkRHA_/",
     cover: reelCover160,
     coverThumb: reelThumb160,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Solo dates",
@@ -2465,7 +2465,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6_D2dnxwER/",
     cover: reelCover161,
     coverThumb: reelThumb161,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ramein yuk teteh cantik bandung, mana tau dapat jodoh disini",
@@ -2475,7 +2475,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6-ehVzR2i1/",
     cover: reelCover162,
     coverThumb: reelThumb162,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalian pilih yang mana ?",
@@ -2485,7 +2485,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C67_1vuRCP2/",
     cover: reelCover163,
     coverThumb: reelThumb163,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Katanya :)",
@@ -2495,7 +2495,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C66Wzhqx8pI/",
     cover: reelCover164,
     coverThumb: reelThumb164,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bookdate with my crush",
@@ -2505,7 +2505,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C63SlqERdPR/",
     cover: reelCover165,
     coverThumb: reelThumb165,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "[SAVE & SHARE] semoga suka dan jadi referensi cowok kalian kalau…",
@@ -2515,7 +2515,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C62uIWoRpYX/",
     cover: reelCover166,
     coverThumb: reelThumb166,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada yang pernah di posisi ini ?",
@@ -2525,7 +2525,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C60hvhDxuNF/",
     cover: reelCover167,
     coverThumb: reelThumb167,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Trust the process ! Raih impian kalian dan jangan dengerin omongan…",
@@ -2535,7 +2535,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6yI6woxYFH/",
     cover: reelCover168,
     coverThumb: reelThumb168,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Namanya juga hidup ya kan",
@@ -2545,7 +2545,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6xuTtPRIQ4/",
     cover: reelCover169,
     coverThumb: reelThumb169,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@biangcoffeeandcasualdining",
@@ -2555,7 +2555,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6v2SvRxW6w/",
     cover: reelCover170,
     coverThumb: reelThumb170,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada yang sama ?",
@@ -2565,7 +2565,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6vIoo9RAIS/",
     cover: reelCover171,
     coverThumb: reelThumb171,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kamu punya mantan ?",
@@ -2575,7 +2575,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6snTawxWBQ/",
     cover: reelCover172,
     coverThumb: reelThumb172,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada kenangan apa kalian di Bandung ?",
@@ -2585,7 +2585,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6n32F-xi5K/",
     cover: reelCover173,
     coverThumb: reelThumb173,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau kamu butuh apa ?",
@@ -2595,7 +2595,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6nTnDLxERH/",
     cover: reelCover174,
     coverThumb: reelThumb174,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Alasan kalian pilih tempat nongkrong yang rame/sepi ? banyak dari…",
@@ -2605,7 +2605,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6kxFOcRQj0/",
     cover: reelCover175,
     coverThumb: reelThumb175,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lagu sunda secandu ini ️",
@@ -2615,7 +2615,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6ikjuzRbr6/",
     cover: reelCover176,
     coverThumb: reelThumb176,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Duduk bareng kamu di Babancong aja sudah cukup ️",
@@ -2625,7 +2625,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6iBs9pR0Qe/",
     cover: reelCover177,
     coverThumb: reelThumb177,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Apa harapan terbesar kalian di bulan Mei ini ? Yuk mulai kembali…",
@@ -2635,7 +2635,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6ferLhxyHD/",
     cover: reelCover178,
     coverThumb: reelThumb178,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau ada keranjang kuningnya boleh kasih tau ya sudah segala doa…",
@@ -2645,7 +2645,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6dtl69x8m0/",
     cover: reelCover179,
     coverThumb: reelThumb179,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cerita Aku, Kamu, dan Garut Suatu Hari Nanti. Kalau kalian ada…",
@@ -2655,7 +2655,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6dLH1-xV85/",
     cover: reelCover180,
     coverThumb: reelThumb180,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kp. Cileungsing, Garut",
@@ -2665,7 +2665,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6ad9xUR03y/",
     cover: reelCover181,
     coverThumb: reelThumb181,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngopi sore setelah hujan di Bandung !",
@@ -2675,7 +2675,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6QpwsdRGqK/",
     cover: reelCover182,
     coverThumb: reelThumb182,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Percayalah berteman itu cuma butuh kehadiran :)",
@@ -2685,7 +2685,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6OZrOHRSBD/",
     cover: reelCover183,
     coverThumb: reelThumb183,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kenapa Bandung ? Bandung tidak salah apa apa",
@@ -2695,7 +2695,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6NaU8ux2MK/",
     cover: reelCover184,
     coverThumb: reelThumb184,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Wow! di Bandung ada makanan Thailand yang super murah harga hanya…",
@@ -2705,7 +2705,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C6F6XB-xFyW/",
     cover: reelCover185,
     coverThumb: reelThumb185,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat bermain terbesar, terlengkap, dan terestetik ada di Garut !",
@@ -2715,7 +2715,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5-dwIPxRfK/",
     cover: reelCover186,
     coverThumb: reelThumb186,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rasa rasanya pertama kali ke @menu_me masih pakai seragam putih…",
@@ -2725,7 +2725,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C550AdJxk0S/",
     cover: reelCover187,
     coverThumb: reelThumb187,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ngopi di Kafe Garut",
@@ -2745,7 +2745,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C50KzTwxBHK/",
     cover: reelCover189,
     coverThumb: reelThumb189,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kafe Vintage Garut",
@@ -2765,7 +2765,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5us5A5xLFn/",
     cover: reelCover191,
     coverThumb: reelThumb191,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Malam-malam nongkrong di cafe @garlandbarnville sambil melihat kota…",
@@ -2775,7 +2775,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5prfP_xxCV/",
     cover: reelCover192,
     coverThumb: reelThumb192,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "The best spot @mana.garut",
@@ -2785,7 +2785,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5fKV8tR15C/",
     cover: reelCover193,
     coverThumb: reelThumb193,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Harapan yang besar untuk tahun ini ‍‍‍",
@@ -2795,7 +2795,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5acpBkRinR/",
     cover: reelCover194,
     coverThumb: reelThumb194,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "I don’t know how to talk about my feelings",
@@ -2805,7 +2805,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5WDzjbRqmR/",
     cover: reelCover195,
     coverThumb: reelThumb195,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi Outfit Of The Day Lebaran dari aku nih.",
@@ -2815,7 +2815,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5SZmKPRow4/",
     cover: reelCover196,
     coverThumb: reelThumb196,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Gokil ini tempat ramen terenak di Garut ! Tempatnya syahdu dan…",
@@ -2825,7 +2825,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5Pz7btRwEA/",
     cover: reelCover197,
     coverThumb: reelThumb197,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tahan ya yang lagi puasa!",
@@ -2835,7 +2835,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5Kuti7xBqZ/",
     cover: reelCover198,
     coverThumb: reelThumb198,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau ke Garut pasti selalu kesini untuk meet up bareng temen…",
@@ -2845,7 +2845,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C5Fzb_cRuG2/",
     cover: reelCover199,
     coverThumb: reelThumb199,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Terkadang kita bukannya tidak peduli, tapi masalah pribadi…",
@@ -2855,7 +2855,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C46Sw9kyDZZ/",
     cover: reelCover200,
     coverThumb: reelThumb200,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cari takjil puasa pertama di Garut !! Banyak banget jajanan yang…",
@@ -2865,7 +2865,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C4alBGAR8JM/",
     cover: reelCover201,
     coverThumb: reelThumb201,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kuy Warga Garut yang mau cari iphone resmi untuk kebutuhan kalian…",
@@ -2875,7 +2875,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C4XkvC2xomT/",
     cover: reelCover202,
     coverThumb: reelThumb202,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalian wajib cobain Sate Legend ini di Bandung!!!",
@@ -2885,7 +2885,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C4SDk0AxPlM/",
     cover: reelCover203,
     coverThumb: reelThumb203,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Wajib coba sih ini @ayambersihberkah . Bisa jadi opsi buat makan…",
@@ -2895,7 +2895,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C4KqR49xgGV/",
     cover: reelCover204,
     coverThumb: reelThumb204,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hypersquare Blok Q No 3, Kota Bandung",
@@ -2905,7 +2905,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C31--ypRvmf/",
     cover: reelCover205,
     coverThumb: reelThumb205,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi Tempat Sarapan yang Lagi Viral di Bandung !!!",
@@ -2915,7 +2915,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3zKsQmRXJr/",
     cover: reelCover206,
     coverThumb: reelThumb206,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Wajib Cobain Bakmi Legend di Garut!",
@@ -2925,7 +2925,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3kB4CSRDXN/",
     cover: reelCover207,
     coverThumb: reelThumb207,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomen buat kalian yang pengen Nail Art bisa di @vels.beautybar…",
@@ -2935,7 +2935,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3UhJD-RWIq/",
     cover: reelCover208,
     coverThumb: reelThumb208,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa yang suka mantai ?",
@@ -2945,7 +2945,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3NPsNqxxg2/",
     cover: reelCover209,
     coverThumb: reelThumb209,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Jam siang gini enaknya buat kalian pengen .",
@@ -2955,7 +2955,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3MiPp0xEHA/",
     cover: reelCover210,
     coverThumb: reelThumb210,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Seblak terendul di Garut menurut netizen !",
@@ -2965,7 +2965,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3Kzvh1Rm1u/",
     cover: reelCover211,
     coverThumb: reelThumb211,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Yang lagi di Garut wajib banget cobain cafe ini !",
@@ -2975,7 +2975,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C3H3TgtxdmC/",
     cover: reelCover212,
     coverThumb: reelThumb212,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Oleh-oleh favorit kalau lagi ke Tasikmalaya!",
@@ -2985,7 +2985,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C2j3Ux8x9oW/",
     cover: reelCover213,
     coverThumb: reelThumb213,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lagi-lagi order disini, brownis favorit dari Bandung @papakamcake",
@@ -2995,7 +2995,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C2PHvrSpjvT/",
     cover: reelCover214,
     coverThumb: reelThumb214,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi Dessert Enak di Garut!!!",
@@ -3005,7 +3005,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C2EuR5zxiQe/",
     cover: reelCover215,
     coverThumb: reelThumb215,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Yang suka berendam air panas bisa banget disini @nagarahotspring…",
@@ -3015,7 +3015,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C1q1-c-xGuK/",
     cover: reelCover216,
     coverThumb: reelThumb216,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi Warkop Kekinian di @warkopkebagian",
@@ -3025,7 +3025,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C1je62TRP4s/",
     cover: reelCover217,
     coverThumb: reelThumb217,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Garut",
@@ -3035,7 +3035,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C1djFGAxmy3/",
     cover: reelCover218,
     coverThumb: reelThumb218,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Terlihat betapa bahagianya si kecil dengan hal sederhana seperti ini",
@@ -3045,7 +3045,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C1PHWuxxUlJ/",
     cover: reelCover219,
     coverThumb: reelThumb219,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kabar gembira buat wisatawan yang ke Garut!",
@@ -3055,7 +3055,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C1HSQZzx9Js/",
     cover: reelCover220,
     coverThumb: reelThumb220,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lagi-lagi makan sate favorit, makannya pakai koya dan kuah soto…",
@@ -3065,7 +3065,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C08R1tlROCX/",
     cover: reelCover221,
     coverThumb: reelThumb221,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat sate favorit, makannya pakai koya dan kuah soto. Selalu rame…",
@@ -3075,7 +3075,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C008odXRozn/",
     cover: reelCover222,
     coverThumb: reelThumb222,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lagi lagi kita nge-grill di @gogosuki",
@@ -3085,7 +3085,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C0s5gqxxCHZ/",
     cover: reelCover223,
     coverThumb: reelThumb223,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bisa jadi opsi nih tiap malam kalau pengen happy dan lagi galau.",
@@ -3095,7 +3095,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C0qzWZ3x0Rx/",
     cover: reelCover224,
     coverThumb: reelThumb224,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ternyata di Bandung ada tempat golf sekece ini. Bisa main golf…",
@@ -3105,7 +3105,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C0i4NyBxh_f/",
     cover: reelCover225,
     coverThumb: reelThumb225,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "BIP (Bandung Indah Plaza) LT 1, Jalan Merdeka No 56, Citarum, Kota…",
@@ -3115,7 +3115,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C0LrxoMxVg7/",
     cover: reelCover226,
     coverThumb: reelThumb226,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Jl Ciumbuleuit No 59",
@@ -3125,7 +3125,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/C0Gf8o3xoby/",
     cover: reelCover227,
     coverThumb: reelThumb227,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Lagu nya enakeun dan relate @itsrossa910 . Banyak cerita indah di…",
@@ -3145,7 +3145,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cz75yICx4le/",
     cover: reelCover229,
     coverThumb: reelThumb229,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Setrasari Mall Block C No.2, Kota Bandung",
@@ -3155,7 +3155,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cz3U1E_Rrbb/",
     cover: reelCover230,
     coverThumb: reelThumb230,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "EMANG ADA KATSU YANG ISINYA SALMON ?",
@@ -3165,7 +3165,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cz0LLc8R2ck/",
     cover: reelCover231,
     coverThumb: reelThumb231,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau ke Bandung lagi liburan wajib kesini ya @myboo.kit !",
@@ -3175,7 +3175,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzlB8ZuR5xI/",
     cover: reelCover232,
     coverThumb: reelThumb232,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ruko Pariwarna Kulon No.6, Kotabaru Parahyangan, Kota Bandung",
@@ -3185,7 +3185,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Czf8kNgxu-0/",
     cover: reelCover233,
     coverThumb: reelThumb233,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Outlet Pa-Brick Space, Tasikmalaya",
@@ -3195,7 +3195,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Czdf-6oR_Bb/",
     cover: reelCover234,
     coverThumb: reelThumb234,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau ke tasik aku selalu menyempatkan waktu untuk makan seafood di…",
@@ -3205,7 +3205,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzYavrvxHCn/",
     cover: reelCover235,
     coverThumb: reelThumb235,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat makan yang sangat asri dan dimanjakan dengan Mini Zoo untuk…",
@@ -3215,7 +3215,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzQWnVuxr3O/",
     cover: reelCover236,
     coverThumb: reelThumb236,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat favorit kalian di Bandung dimana nih ?",
@@ -3225,7 +3225,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzLEXl1RlTp/",
     cover: reelCover237,
     coverThumb: reelThumb237,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pilihan liburan aku minggu ini di @wahanaalamparung_ . Tempat…",
@@ -3235,7 +3235,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzF3ODpxb1n/",
     cover: reelCover238,
     coverThumb: reelThumb238,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Harus kesini sih, tempat makan dengan konsep jaman dulu dan makanan…",
@@ -3245,7 +3245,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzD2hVnxaa-/",
     cover: reelCover239,
     coverThumb: reelThumb239,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat makan bebek favorit di Bandung @masbudi_bandung !!",
@@ -3255,7 +3255,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CzBP3PTxbmq/",
     cover: reelCover240,
     coverThumb: reelThumb240,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cari laptop ya disini !!!! @presidenlaptop",
@@ -3265,7 +3265,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cy7yasfx-G8/",
     cover: reelCover241,
     coverThumb: reelThumb241,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Liburan minggu ini kalian kemana ??",
@@ -3275,7 +3275,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cy5AHZKxN8_/",
     cover: reelCover242,
     coverThumb: reelThumb242,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cobain kesini yuk @zrcafestudy . Tempat favorit aku kalau lagi…",
@@ -3285,7 +3285,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cy2627WxQ74/",
     cover: reelCover243,
     coverThumb: reelThumb243,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Selamat pagi, selamat beraktivitas ️️️",
@@ -3295,7 +3295,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cy1ukd_vMns/",
     cover: reelCover244,
     coverThumb: reelThumb244,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Makanan jepang favorit!!",
@@ -3305,7 +3305,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cyz6cwfx2IM/",
     cover: reelCover245,
     coverThumb: reelThumb245,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ramen day",
@@ -3315,7 +3315,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CyxNapJx5Zk/",
     cover: reelCover246,
     coverThumb: reelThumb246,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@jiro.bdg",
@@ -3325,7 +3325,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cys_MpFRfLz/",
     cover: reelCover247,
     coverThumb: reelThumb247,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Seenak itu makan ayam @mcdonaldsid pakai sambal @sambalhohoofficial",
@@ -3335,7 +3335,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CysYONYRfV0/",
     cover: reelCover248,
     coverThumb: reelThumb248,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "️",
@@ -3345,7 +3345,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CynoXwfR51T/",
     cover: reelCover249,
     coverThumb: reelThumb249,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau kalian pergaulannya sebebas apakah bestie ??",
@@ -3355,7 +3355,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CylC-pixyqn/",
     cover: reelCover250,
     coverThumb: reelThumb250,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Keseruan dibalik layar",
@@ -3365,7 +3365,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cyh4VKHRPD9/",
     cover: reelCover251,
     coverThumb: reelThumb251,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "300 ribu aku bisa makan apa aja ya di @dbotanicabandung . Pilihan…",
@@ -3375,7 +3375,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CyfhvQjR-dW/",
     cover: reelCover252,
     coverThumb: reelThumb252,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Dibalik ini semua, ada perjuangan yang luar biasa",
@@ -3385,7 +3385,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CyTc3QJRsOk/",
     cover: reelCover253,
     coverThumb: reelThumb253,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Buat para pecinta bakso di Bandung, kalian wajib cobain ini deeh…",
@@ -3395,7 +3395,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CySmSHkxP78/",
     cover: reelCover254,
     coverThumb: reelThumb254,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kabar gembira buat pecinta sushi. Ada promo di bulan oktober ini…",
@@ -3405,7 +3405,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CyDeYQKxhmL/",
     cover: reelCover255,
     coverThumb: reelThumb255,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Gaisss, ada cafe baru di Stasiun KAI Bandung. Tempatnya nyaman…",
@@ -3415,7 +3415,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cx9_Qz7RcaZ/",
     cover: reelCover256,
     coverThumb: reelThumb256,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hyper Square, Kota Bandung",
@@ -3425,7 +3425,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxxgMBhxWb7/",
     cover: reelCover257,
     coverThumb: reelThumb257,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hyper Square, Kota Bandung",
@@ -3435,7 +3435,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxuqCYIRuQN/",
     cover: reelCover258,
     coverThumb: reelThumb258,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Soes kesukaan dari @soescemonkofficial . Thank you dah buat soes…",
@@ -3445,7 +3445,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxsILSRx_UV/",
     cover: reelCover259,
     coverThumb: reelThumb259,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Setrasari Plaza, Bandung",
@@ -3455,7 +3455,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxpyjhWRVYd/",
     cover: reelCover260,
     coverThumb: reelThumb260,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Keseruan pemandian air panas di @hanjuang.garut",
@@ -3465,7 +3465,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxpNIRWxDOV/",
     cover: reelCover261,
     coverThumb: reelThumb261,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Kalau kalian pengen kulineran ala jepang bisa disini @tsukuma.id…",
@@ -3475,7 +3475,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxkIMc3Rw4W/",
     cover: reelCover262,
     coverThumb: reelThumb262,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa nih kalau di cafe cuma buat kasih makan instagram ? Makan 10%…",
@@ -3485,7 +3485,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxfqKzDpPxO/",
     cover: reelCover263,
     coverThumb: reelThumb263,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Keseruan di @festivalpasarmusik",
@@ -3495,7 +3495,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxVf2PuxyD1/",
     cover: reelCover264,
     coverThumb: reelThumb264,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "The Kings Mall, Bandung",
@@ -3505,7 +3505,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxVATyBx12A/",
     cover: reelCover265,
     coverThumb: reelThumb265,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cafe and bar dengan konsep bohemian di Bandung!",
@@ -3515,7 +3515,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxUjjTKRJsZ/",
     cover: reelCover266,
     coverThumb: reelThumb266,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Salah satu opsi kalau pengen Staycation di Bandung @grandiahotel",
@@ -3525,7 +3525,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxNZIEKRS1w/",
     cover: reelCover267,
     coverThumb: reelThumb267,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Best moment di",
@@ -3535,7 +3535,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CxAud-yRDgJ/",
     cover: reelCover268,
     coverThumb: reelThumb268,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Happy Weekend Everyone!!!!",
@@ -3545,7 +3545,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cw_3_U4x5Yz/",
     cover: reelCover269,
     coverThumb: reelThumb269,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa yang udah pernah kesini ?? Kasih rate berapa nih 1-10 ?",
@@ -3555,7 +3555,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cw5PP_MxA8V/",
     cover: reelCover270,
     coverThumb: reelThumb270,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Staycation seharian di @grandasrilia.hotelbdg . Tempatnya nyaman…",
@@ -3565,7 +3565,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cwznf-wxtxm/",
     cover: reelCover271,
     coverThumb: reelThumb271,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Selalu suka nongkrong disini @mutu.loka",
@@ -3575,7 +3575,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwzJpR7RArX/",
     cover: reelCover272,
     coverThumb: reelThumb272,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bathtub time @grandasrilia.hotelbdg",
@@ -3585,7 +3585,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwwcYRtJPhk/",
     cover: reelCover273,
     coverThumb: reelThumb273,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI CAFE HITS DI BANDUNG‼️ Kopinya kesukaan para Netizen.",
@@ -3595,7 +3595,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwunxWfRA4S/",
     cover: reelCover274,
     coverThumb: reelThumb274,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Emang boleh sedatar itu ?",
@@ -3605,7 +3605,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cwt8a9lRyxt/",
     cover: reelCover275,
     coverThumb: reelThumb275,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Atrium Yogya Riau Junction Bandung",
@@ -3615,7 +3615,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwrZ_-sxa0S/",
     cover: reelCover276,
     coverThumb: reelThumb276,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hyper Square, Kota Bandung",
@@ -3625,7 +3625,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwpNJ8KxVNP/",
     cover: reelCover277,
     coverThumb: reelThumb277,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Amboyy asik banget nongkrong disini @eighteencoffee.bdg",
@@ -3635,7 +3635,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cwj3ECRIfgZ/",
     cover: reelCover278,
     coverThumb: reelThumb278,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Best menu @lucy.bandung",
@@ -3645,7 +3645,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwhYAO4I7Ir/",
     cover: reelCover279,
     coverThumb: reelThumb279,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Seharian liburan di @infodufan . Seru banget gak boong",
@@ -3655,7 +3655,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwcWQ-zISu4/",
     cover: reelCover280,
     coverThumb: reelThumb280,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Nongkrong sore-sore di @boobacafee . Tempatnya luas dan adem banget…",
@@ -3665,7 +3665,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwUaEHmo2Ko/",
     cover: reelCover281,
     coverThumb: reelThumb281,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Paskal Hyper Square, Kota Bandung",
@@ -3675,7 +3675,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwPgQBMohYE/",
     cover: reelCover282,
     coverThumb: reelThumb282,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI CAFE DI BANDUNG‼️",
@@ -3685,7 +3685,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwPUNXQICz7/",
     cover: reelCover283,
     coverThumb: reelThumb283,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi tempat chill baru di Bandung @zoho.diningbar . Tempatnya…",
@@ -3695,7 +3695,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwHwaSGoF5I/",
     cover: reelCover284,
     coverThumb: reelThumb284,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Malam ini kalian pada kemana ???",
@@ -3705,7 +3705,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CwFMSY7qPQh/",
     cover: reelCover285,
     coverThumb: reelThumb285,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Suka banget kalau udah nongkrong disini. Suasana yang adem buat hati…",
@@ -3715,7 +3715,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cv_5TaBO3hX/",
     cover: reelCover286,
     coverThumb: reelThumb286,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "STAYCATION SAMBIL BERENDAM AIR PANAS DI GARUT‼️",
@@ -3725,7 +3725,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cv9cAKIPSy6/",
     cover: reelCover287,
     coverThumb: reelThumb287,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI TEMPAT MAKAN BUKA 24 JAM‼️",
@@ -3735,7 +3735,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cv4VOjkrBMc/",
     cover: reelCover288,
     coverThumb: reelThumb288,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "CAFE DENGAN NUANSA ALAM DI BOGOR‼️",
@@ -3745,7 +3745,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CvwfH0FMJ1r/",
     cover: reelCover289,
     coverThumb: reelThumb289,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI CAFE YANG SUPER KECE DI BANDUNG‼️",
@@ -3755,7 +3755,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CvrymxALLJ1/",
     cover: reelCover290,
     coverThumb: reelThumb290,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Nge-grill lagi bareng @gogosuki !!!",
@@ -3765,7 +3765,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CvrHOdbJGIw/",
     cover: reelCover291,
     coverThumb: reelThumb291,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TEMPAT NGOPI DENGAN SUASANA YANG ADEM DI BANDUNG‼️",
@@ -3775,7 +3775,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CvmlmFyrTrx/",
     cover: reelCover292,
     coverThumb: reelThumb292,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Simpang 4, Jalan Perintis Sarijadi No 1 Bandung Samping Sambal…",
@@ -3785,7 +3785,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cvjoy4_vjo4/",
     cover: reelCover293,
     coverThumb: reelThumb293,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Langganan selalu nail art disini @itsrare.nailart",
@@ -3795,7 +3795,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CvcZjTNsSgY/",
     cover: reelCover294,
     coverThumb: reelThumb294,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "KULINERAN BAKSO LAGI‼️",
@@ -3805,7 +3805,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cvb1f24tK79/",
     cover: reelCover295,
     coverThumb: reelThumb295,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "ROTI PILIHAN AKU UNTUK DIJADIKAN BEKAL KALAU SEDANG BERAKTIVITAS‼️",
@@ -3815,7 +3815,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CvJqAdQpxJz/",
     cover: reelCover296,
     coverThumb: reelThumb296,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "BAU SEPATU HILANG DENGAN PARFUM INI‼️",
@@ -3825,7 +3825,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cu0-uUCLiOc/",
     cover: reelCover297,
     coverThumb: reelThumb297,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Hidden Bar in Bandung @hi.bdg",
@@ -3835,7 +3835,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cuj2xV7svoM/",
     cover: reelCover298,
     coverThumb: reelThumb298,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Sore-sore gini BM makanan Korea di Bandung‼️",
@@ -3845,7 +3845,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CujQGtkMpCB/",
     cover: reelCover299,
     coverThumb: reelThumb299,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Siapa yang gak tau makanan khas Jawa Timur satu ini ? Pasti kalian…",
@@ -3855,7 +3855,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cube4PDJPVH/",
     cover: reelCover300,
     coverThumb: reelThumb300,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Wisata Lembang, Bandung",
@@ -3865,7 +3865,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuYtb4NJIcB/",
     cover: reelCover301,
     coverThumb: reelThumb301,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "ADA CAFE AESTHETIC DI TASIK‼️",
@@ -3875,7 +3875,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuWWb47vAjV/",
     cover: reelCover302,
     coverThumb: reelThumb302,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Enak banget makan cuanki di pinggir jalan malam malam gini. Warga…",
@@ -3885,7 +3885,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuSCAwtp-vB/",
     cover: reelCover303,
     coverThumb: reelThumb303,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rest Area Pasirjambu, Jl. Provinsi No.61, Cisondari, Pasirjambu…",
@@ -3895,7 +3895,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuRPR54swtu/",
     cover: reelCover304,
     coverThumb: reelThumb304,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "SIAPA YANG UDAH COBAIN MAKAN BEBEK VIRAL DI BANDUNG ???",
@@ -3905,7 +3905,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuOsHUHMuKr/",
     cover: reelCover305,
     coverThumb: reelThumb305,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi Bar Kece di Bandung‼️",
@@ -3915,7 +3915,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuJPTYap5B2/",
     cover: reelCover306,
     coverThumb: reelThumb306,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "ADA KABAR GEMBIRA‼️",
@@ -3925,7 +3925,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuGppzMNx_B/",
     cover: reelCover307,
     coverThumb: reelThumb307,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Rekomendasi Cafe dengan nuansa tropis di Tasikmalaya @48island",
@@ -3935,7 +3935,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CuBYyaTM0C1/",
     cover: reelCover308,
     coverThumb: reelThumb308,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "ADA CAFE HIDDEN GEM SEKECE INI DI TASIK @narassi.coffee",
@@ -3945,7 +3945,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ct8Tytbvooq/",
     cover: reelCover309,
     coverThumb: reelThumb309,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Coffee shop di Bandung dengan konsep yang unik @nomadic.bdg",
@@ -3955,7 +3955,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ct6diexOtel/",
     cover: reelCover310,
     coverThumb: reelThumb310,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "LUCU BANGET‼️ ADA KONSEP DAN BACKGROUND BARU DI @itoyaselfphoto",
@@ -3965,7 +3965,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ct3Je0XrNyu/",
     cover: reelCover311,
     coverThumb: reelThumb311,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Moment makan steak @holycow_id",
@@ -3975,7 +3975,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ct1ROGHOuDR/",
     cover: reelCover312,
     coverThumb: reelThumb312,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@starbucksindonesia Promo Buy 1 Get 1",
@@ -3985,7 +3985,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ct0Ux4WNTFD/",
     cover: reelCover313,
     coverThumb: reelThumb313,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Go go go kita chill and happy bareng di @alexa.barbdg",
@@ -3995,7 +3995,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ctv__3Js4nE/",
     cover: reelCover314,
     coverThumb: reelThumb314,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Pas banget udara dingin gini di Bandung makan yang pedes-pedes‼️…",
@@ -4005,7 +4005,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtvpI5QrzdN/",
     cover: reelCover315,
     coverThumb: reelThumb315,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Living Market Garut",
@@ -4015,7 +4015,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cts4rVeMAYl/",
     cover: reelCover316,
     coverThumb: reelThumb316,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada kabar gembira ramen viral di Bandung @mastatoramen lagi ada…",
@@ -4025,7 +4025,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtqQ3EXLgVe/",
     cover: reelCover317,
     coverThumb: reelThumb317,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Sore-sore hangout sambil olahraga baseball di @homeplate.bdg…",
@@ -4035,7 +4035,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtoK0-0AZly/",
     cover: reelCover318,
     coverThumb: reelThumb318,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Jalan-jalan ke Tasik pasti mampir ke @orange_steaktsm karena steak…",
@@ -4045,7 +4045,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtnsY1RvMwS/",
     cover: reelCover319,
     coverThumb: reelThumb319,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Ada yang baru di Cimahi !!! Cafe dengan nuansa sejuk dan ada api…",
@@ -4055,7 +4055,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtlYYCEAiOa/",
     cover: reelCover320,
     coverThumb: reelThumb320,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Gedung D’best Express, Hotel Mohammad Toha 213, Bandung",
@@ -4065,7 +4065,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cti2ymjpzm_/",
     cover: reelCover321,
     coverThumb: reelThumb321,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TEMPAT NGOPI ASIK DI TASIK‼️",
@@ -4075,7 +4075,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtgTnjkP7X3/",
     cover: reelCover322,
     coverThumb: reelThumb322,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Make it better. Have a cup of coffee‼️",
@@ -4085,7 +4085,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Ctf57DjtA0v/",
     cover: reelCover323,
     coverThumb: reelThumb323,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "PBB Ruko R11, Bandung",
@@ -4095,7 +4095,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtdwsHiMSPA/",
     cover: reelCover324,
     coverThumb: reelThumb324,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tasikmalaya",
@@ -4105,7 +4105,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtdWrG0saNx/",
     cover: reelCover325,
     coverThumb: reelThumb325,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Bandung",
@@ -4115,7 +4115,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtbF1S9OrEo/",
     cover: reelCover326,
     coverThumb: reelThumb326,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI KULINER ENAK DI BANDUNG‼️",
@@ -4125,7 +4125,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtYMalHOEm_/",
     cover: reelCover327,
     coverThumb: reelThumb327,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Laswee Creative Space, Jalan Laswi No. 1, Bandung",
@@ -4135,7 +4135,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtVoNWmOjOL/",
     cover: reelCover328,
     coverThumb: reelThumb328,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Yogyakarta",
@@ -4145,7 +4145,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtTqVFfLma4/",
     cover: reelCover329,
     coverThumb: reelThumb329,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI MAKAN SEAFOOD FRESH DI BANDUNG ‼️",
@@ -4155,7 +4155,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtTCC-1MIS6/",
     cover: reelCover330,
     coverThumb: reelThumb330,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Are you ready to have fun with us tonight? we will bring a beautiful…",
@@ -4165,7 +4165,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtRGyG5vleg/",
     cover: reelCover331,
     coverThumb: reelThumb331,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Metro Indah Mall, Bandung",
@@ -4175,7 +4175,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtQ_O29xBsU/",
     cover: reelCover332,
     coverThumb: reelThumb332,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI TEMPAT NGOPI SANTAI DI JOGJA‼️",
@@ -4185,7 +4185,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtQlMewrXRh/",
     cover: reelCover333,
     coverThumb: reelThumb333,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Tempat Ngopi Santai dan Cocok Buat Nongki di Jogja !!!",
@@ -4195,7 +4195,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtJpq_HrIZY/",
     cover: reelCover334,
     coverThumb: reelThumb334,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI GRILL DAN SUKI DELIVERY DI BANDUNG ‼️",
@@ -4205,7 +4205,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtI8n2RrR9j/",
     cover: reelCover335,
     coverThumb: reelThumb335,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cafe baru dengan suasana yang sejuk di Cimahi !!",
@@ -4215,7 +4215,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtGLahjsNg-/",
     cover: reelCover336,
     coverThumb: reelThumb336,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Living Market Garut",
@@ -4225,7 +4225,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtEEQsHJdXY/",
     cover: reelCover337,
     coverThumb: reelThumb337,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Curug Cihanyawar",
@@ -4235,7 +4235,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CtDjmi3N_7g/",
     cover: reelCover338,
     coverThumb: reelThumb338,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "PENASARAN COBAIN ESCAPE ROOM DI JOGJA‼️",
@@ -4245,7 +4245,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cs_NkDHsErX/",
     cover: reelCover339,
     coverThumb: reelThumb339,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI TEMPAT BAR DAN GRILL KECE DI BANDUNG ‼️",
@@ -4255,7 +4255,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cs-tp9Qs4eq/",
     cover: reelCover340,
     coverThumb: reelThumb340,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN MIE AYAM DAN NASI TEMPONG HIDDEN GEM DI JOGJA‼️",
@@ -4265,7 +4265,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cs2x8LsvY16/",
     cover: reelCover341,
     coverThumb: reelThumb341,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN BAKSO TULANG IGA VIRAL DI BANDUNG‼️",
@@ -4275,7 +4275,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cs0QSLvrPGE/",
     cover: reelCover342,
     coverThumb: reelThumb342,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKANAN JEPANG FAVORIT DI BANDUNG‼️",
@@ -4285,7 +4285,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CstAVI6PITN/",
     cover: reelCover343,
     coverThumb: reelThumb343,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "NGOPI SERU DI BAGI KOPI BANDUNG‼️",
@@ -4295,7 +4295,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CssiCZEg-PM/",
     cover: reelCover344,
     coverThumb: reelThumb344,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN MAKAN KHAS THAILAND DI BANDUNG‼️",
@@ -4305,7 +4305,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Csp7AUztXMs/",
     cover: reelCover345,
     coverThumb: reelThumb345,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "PENASARAN COBAIN RAMEN ENAK DI JOGJA‼️",
@@ -4315,7 +4315,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsnQfwLL2uq/",
     cover: reelCover346,
     coverThumb: reelThumb346,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN, NYANTAI SAMBIL MELIHAT KEINDAHAN JOGJA‼️",
@@ -4325,7 +4325,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CslGr6Mufny/",
     cover: reelCover347,
     coverThumb: reelThumb347,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN SAMBIL MELIHAT KEINDAHAN BUDAYA JAWA‼️",
@@ -4335,7 +4335,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsipRSGPrth/",
     cover: reelCover348,
     coverThumb: reelThumb348,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "PENGEN MAKAN DURIAN, MIE AYAM, DAN BAKSO DI JOGJA‼️",
@@ -4345,7 +4345,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsiJ65cPtwn/",
     cover: reelCover349,
     coverThumb: reelThumb349,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI KWETIAU ENAK DI BANDUNG‼️",
@@ -4355,7 +4355,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsgEgqCL1_f/",
     cover: reelCover350,
     coverThumb: reelThumb350,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "KANGEN MAKAN DENGAN SUASANA DIPINGGIR PANTAI‼️",
@@ -4365,7 +4365,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Csfe446gEep/",
     cover: reelCover351,
     coverThumb: reelThumb351,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "LAGI PENGEN BANGET MAKAN BUBUR AYAM DI JOGJA‼️",
@@ -4375,7 +4375,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Csa9vT6p7HA/",
     cover: reelCover352,
     coverThumb: reelThumb352,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TEMPAT MAKAN DAN CHILL BARENG TEMAN ASIK DI BANDUNG‼️",
@@ -4385,7 +4385,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsXz0IsrDeI/",
     cover: reelCover353,
     coverThumb: reelThumb353,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN SNACK JEPANG HITS DAN ENAK DI JOGJA‼️",
@@ -4395,7 +4395,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsVmmgHgsSf/",
     cover: reelCover354,
     coverThumb: reelThumb354,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "LAGI PENGEN YANG MANIS-MANIS DI JOGJA‼️",
@@ -4405,7 +4405,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsTUMf2O7WS/",
     cover: reelCover355,
     coverThumb: reelThumb355,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN BUBUR KUNING KHAS MAJALENGKA YANG LAGI VIRAL DI BANDUNG‼️",
@@ -4415,7 +4415,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsQjBOuPvG0/",
     cover: reelCover356,
     coverThumb: reelThumb356,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN BALANCED FOOD ENAK DAN SEHAT DI JOGJA‼️",
@@ -4425,7 +4425,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsNhKeJLsx8/",
     cover: reelCover357,
     coverThumb: reelThumb357,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Alone’",
@@ -4435,7 +4435,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsJRTqYJoYK/",
     cover: reelCover358,
     coverThumb: reelThumb358,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN SEBLAK VIRAL DI BANDUNG‼️",
@@ -4445,7 +4445,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsJAcEkMPWd/",
     cover: reelCover359,
     coverThumb: reelThumb359,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN GRILL CUMA 30 RIBUAN AJA DI CIMAHI‼️",
@@ -4455,7 +4455,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsFyF49uCfp/",
     cover: reelCover360,
     coverThumb: reelThumb360,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN RAMEN VIRAL, ENAK, PORSI JUMBO DI JOGJA‼️",
@@ -4465,7 +4465,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsDvk-eLrA2/",
     cover: reelCover361,
     coverThumb: reelThumb361,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI YAMIE ENAK DAN 100% HALAL DI JOGJA‼️",
@@ -4475,7 +4475,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CsBXlJ2pN-u/",
     cover: reelCover362,
     coverThumb: reelThumb362,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI TEMPAT NGOPI KECE DAN ASIK DI BANDUNG‼️",
@@ -4485,7 +4485,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr-lifUJoBi/",
     cover: reelCover363,
     coverThumb: reelThumb363,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "LAGI PENGEN COBAIN MAKANAN JEPANG DI JAKARTA‼️",
@@ -4495,7 +4495,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr8YktlpvMo/",
     cover: reelCover364,
     coverThumb: reelThumb364,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "@cupola.id",
@@ -4505,7 +4505,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr8WIw-JOZA/",
     cover: reelCover365,
     coverThumb: reelThumb365,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MUKBANG BBQ ANTI MAINSTREAM DENGAN CITA RASA LOKAL‼️",
@@ -4515,7 +4515,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr73DdEJ75e/",
     cover: reelCover366,
     coverThumb: reelThumb366,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Sesuatu di Jogja’",
@@ -4525,7 +4525,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr5TUosJ2md/",
     cover: reelCover367,
     coverThumb: reelThumb367,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "KEDUA KALINYA COBAIN MAKAN DISINI BARENG TIM‼️",
@@ -4535,7 +4535,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr4yUqAJrPx/",
     cover: reelCover368,
     coverThumb: reelThumb368,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Definisi nyaman ditempat yang baru @easybreezyidn",
@@ -4545,7 +4545,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr3Gl6IJYnl/",
     cover: reelCover369,
     coverThumb: reelThumb369,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI CHINESE FOODS ENAK DI JAKARTA ‼️",
@@ -4555,7 +4555,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr2TEN_pgEo/",
     cover: reelCover370,
     coverThumb: reelThumb370,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Calm down @predatorjogja",
@@ -4565,7 +4565,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr01hB9pQrF/",
     cover: reelCover371,
     coverThumb: reelThumb371,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "BASO IGA TERENAK DENGAN PORSI BESAR DI GARUT‼️",
@@ -4575,7 +4575,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cr0OCYNpu5o/",
     cover: reelCover372,
     coverThumb: reelThumb372,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "COBAIN BASO ACI VIRAL DI GARUT‼️",
@@ -4585,7 +4585,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrzgK6zpt-c/",
     cover: reelCover373,
     coverThumb: reelThumb373,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Jalan-jalan ke Jogja buat cobain Gudeg ini.",
@@ -4595,7 +4595,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrxR1CVJruS/",
     cover: reelCover374,
     coverThumb: reelThumb374,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN GYUDON MURAH TAPI ENAK DI JAKARTA‼️",
@@ -4605,7 +4605,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrvK9deJs21/",
     cover: reelCover375,
     coverThumb: reelThumb375,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Baru pertama untuk berani perawatan wajah karena udah gak pede kulit…",
@@ -4615,7 +4615,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrsAPF2Jo2L/",
     cover: reelCover376,
     coverThumb: reelThumb376,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "NGOPI SANTAI SAMBIL MAIN BILLIARD DI BANDUNG‼️",
@@ -4625,7 +4625,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrlKzGBpNjb/",
     cover: reelCover377,
     coverThumb: reelThumb377,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "Cocok nih buat dijadikan tempat meet up sama mantan",
@@ -4635,7 +4635,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrfgI7KJqZg/",
     cover: reelCover378,
     coverThumb: reelThumb378,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKANAN JEPANG KESUKAAN AKU DI BANDUNG‼️",
@@ -4645,7 +4645,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrdGK6LJs71/",
     cover: reelCover379,
     coverThumb: reelThumb379,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "BAKMI ENAK DAN HALAL DI BANDUNG‼️",
@@ -4655,7 +4655,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrSrnYwp_Nx/",
     cover: reelCover380,
     coverThumb: reelThumb380,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN BERASA LAGI DI RUMAH CINDERELLA DI BANDUNG‼️",
@@ -4665,7 +4665,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrPiuKQJOt8/",
     cover: reelCover381,
     coverThumb: reelThumb381,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI CEMILAN ENAK DARI AROMANINA‼️",
@@ -4675,7 +4675,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrIbOhcJ8rg/",
     cover: reelCover382,
     coverThumb: reelThumb382,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TEMPAT NGOPI DENGAN VIBES YANG SEJUK DAN FAMILY FRIENDLY DI…",
@@ -4685,7 +4685,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrF9fQTJGBU/",
     cover: reelCover383,
     coverThumb: reelThumb383,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI SATE MARANGGI SUPER ENAK DI BANDUNG‼️",
@@ -4695,7 +4695,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CrFQu5PJjT1/",
     cover: reelCover384,
     coverThumb: reelThumb384,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "EMANG ADA HAMPERS LEBARAN 100RB AN AJA‼️",
@@ -4705,7 +4705,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cq9q4I7JGf_/",
     cover: reelCover385,
     coverThumb: reelThumb385,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "KETAGIHAN FOTO DI ITOYA STUDIO BANDUNG‼️",
@@ -4715,7 +4715,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cq4ujCTJKYx/",
     cover: reelCover386,
     coverThumb: reelThumb386,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "NEMU CAFE BERASA LAGI DI KAMAR NENEK DI BANDUNG‼️",
@@ -4725,7 +4725,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cq2pziVJBsG/",
     cover: reelCover387,
     coverThumb: reelThumb387,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TEMPAT GRILL DAN SUKI DENGAN PEMANDANGAN TANGKUBAN PERAHU DI…",
@@ -4735,7 +4735,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqzkovxJPMb/",
     cover: reelCover388,
     coverThumb: reelThumb388,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN KAMBING ENAK DENGAN VIEW BARANG ANTIK DI BANDUNG‼️",
@@ -4745,7 +4745,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cqw5HTZpnpk/",
     cover: reelCover389,
     coverThumb: reelThumb389,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "TAKJIL TERLENGKAP HARGA TERJANGKAU DI BANDUNG‼️",
@@ -4755,7 +4755,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqsL_ZQpgx5/",
     cover: reelCover390,
     coverThumb: reelThumb390,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN RAMEN ENAK DI TENJO RAMEN BANDUNG‼️",
@@ -4765,7 +4765,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqrxvtUJ656/",
     cover: reelCover391,
     coverThumb: reelThumb391,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "REKOMENDASI TEMPAT BUKA BERSAMA TERNYAMAN DI BANDUNG‼️",
@@ -4775,7 +4775,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cqm-4GLppFu/",
     cover: reelCover392,
     coverThumb: reelThumb392,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "CAFE AESTHETIC DENGAN NUANSA INDUSTRIAL DI BANDUNG‼️",
@@ -4785,7 +4785,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cqmf_iypc4V/",
     cover: reelCover393,
     coverThumb: reelThumb393,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "NGABUBURIT SAMBIL BUKA PUASA DI TEPI KOTA HEALING BANDUNG‼️",
@@ -4795,7 +4795,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqhbcYTJCF7/",
     cover: reelCover394,
     coverThumb: reelThumb394,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "RISOL PREMIUM SUPER BESAR DI BANDUNG‼️",
@@ -4805,7 +4805,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqewZa6puph/",
     cover: reelCover395,
     coverThumb: reelThumb395,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "RAMADHAN VIBES BARENG SAHABAT DI DON’T TELL MAMA DI BANDUNG‼️",
@@ -4815,7 +4815,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqZ8yprJhG0/",
     cover: reelCover396,
     coverThumb: reelThumb396,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "HIDDEN GEMS CAFE SUPER KECE DI BANDUNG‼️",
@@ -4825,7 +4825,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqXlY8jpL79/",
     cover: reelCover397,
     coverThumb: reelThumb397,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "GYOZA FRESH SUPER ENAK DI BANDUNG‼️",
@@ -4835,7 +4835,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqW_yZ1p6_a/",
     cover: reelCover398,
     coverThumb: reelThumb398,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN BEBEK EMPUK HARGA TERJANGKAU DI BANDUNG‼️",
@@ -4845,7 +4845,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqPaK1aJnon/",
     cover: reelCover399,
     coverThumb: reelThumb399,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "MAKAN WASABI SUSHI DAN RAMEN ENAK DI JATINANGOR‼️",
@@ -4855,7 +4855,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqNTTyEJzWY/",
     cover: reelCover400,
     coverThumb: reelThumb400,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "NASI BUNGKUS KESAYANGAN DAN SUPER ENAK DI DIPATIUKUR‼️",
@@ -4875,7 +4875,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqHd5cBJGYJ/",
     cover: reelCover402,
     coverThumb: reelThumb402,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "ANGKRINGAN INSTAGRAMABLE DAN ENAK DI SUMEDANG‼️",
@@ -4885,7 +4885,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CqC6_obJZPS/",
     cover: reelCover403,
     coverThumb: reelThumb403,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "FOTO STUDIO KEREN SEPUASNYA DI BANDUNG‼️",
@@ -4895,7 +4895,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/Cp-EROcJIQ9/",
     cover: reelCover404,
     coverThumb: reelThumb404,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "CINCU ASLI SUPER ENAK DIBANDUNG‼️",
@@ -4985,7 +4985,7 @@ export const REVIEW_REELS: ReviewReel[] = [
     url: "https://www.instagram.com/reel/CmTy8JUp8xY/",
     cover: reelCover413,
     coverThumb: reelThumb413,
-    coverWidth: 640,
+    coverWidth: 480,
   },
   {
     title: "HIDDEN GEMS CAFE DI KOTA BOGOR!",
