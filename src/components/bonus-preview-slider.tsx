@@ -5,7 +5,7 @@ import { MenuBookBanner } from "@/components/menu-book-mock";
 import { glideScrollTo } from "@/lib/glide-scroll";
 import { cn } from "@/lib/utils";
 
-const SLIDES = ["Link bio", "Buku menu"] as const;
+const SLIDES = ["Link Bio", "Menu Digital"] as const;
 const INTERVAL = 5500; // ms each card stays before the next one slides in
 const RESUME_DELAY = 8000; // ms of quiet after the visitor touches the slider
 

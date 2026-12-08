@@ -223,7 +223,7 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
                                     rel="noopener"
                                     className="creator-pack-accent text-xs font-semibold underline underline-offset-4"
                                   >
-                                    Lihat contoh buku menu PDF
+                                    Lihat contoh Menu PDF
                                   </a>
                                   <a
                                     href={menuPdfSample}

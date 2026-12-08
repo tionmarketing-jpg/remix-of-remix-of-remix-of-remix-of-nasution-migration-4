@@ -107,3 +107,4 @@
 - [x] Foto jangan terlalu besar: semua WebP berukuran wajar agar cepat muncul
 - [x] Contoh buku menu PDF masakan Sunda (meniru gaya gambar IMG_5316), dipakai sebagai contoh bonus Review Basic
 - [x] Lanjutkan contoh buku menu PDF: periksa seluruh halaman dan pastikan contoh bisa dibuka serta diunduh dari Review Basic
+- [x] Bedakan nama ketiga bonus: Menu Digital, Menu PDF, dan Link Bio

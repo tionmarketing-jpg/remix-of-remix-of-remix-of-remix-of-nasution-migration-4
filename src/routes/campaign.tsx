@@ -100,7 +100,7 @@ const COMPARISON = {
 const BONUS_CHOICES = [
   {
     icon: Link2,
-    title: "Link bio keren",
+    title: "Link Bio",
     description: "Satu halaman untuk profil Instagram dan TikTok: menu, promo, jam buka, lokasi, dan tombol pesan.",
     to: "/contoh-link-bio",
     className: "bg-ink text-ink-foreground",
@@ -109,7 +109,7 @@ const BONUS_CHOICES = [
   },
   {
     icon: BookOpen,
-    title: "Buku menu digital",
+    title: "Menu Digital",
     description: "Menu bergaya poster yang dibalik per halaman dari HP. Cocok dipasang di QR meja.",
     to: "/contoh-buku-menu",
     className: "creator-menu-grid text-menu-paper",

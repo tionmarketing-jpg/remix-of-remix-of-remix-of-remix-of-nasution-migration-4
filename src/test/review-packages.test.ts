@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { REVIEW_PACKAGES } from "@/lib/review-packages";
+import { REVIEW_BONUSES, REVIEW_PACKAGES } from "@/lib/review-packages";
 
 const byId = (id: string) => REVIEW_PACKAGES.find((p) => p.id === id);
 
@@ -15,5 +15,12 @@ describe("review packages", () => {
   it("Excellent gives both link bio and digital menu book", () => {
     expect(byId("excellent")?.pick).toBe("all");
     expect(byId("excellent")?.bonuses).toEqual(["linkBio", "menuBook"]);
+  });
+  it("each bonus has its own name, so the three never read alike", () => {
+    expect(REVIEW_BONUSES.menuPdf.label).toBe("Menu PDF");
+    expect(REVIEW_BONUSES.linkBio.label).toBe("Link Bio");
+    expect(REVIEW_BONUSES.menuBook.label).toBe("Menu Digital");
+    const labels = Object.values(REVIEW_BONUSES).map((bonus) => bonus.label);
+    expect(new Set(labels).size).toBe(labels.length);
   });
 });

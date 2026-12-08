@@ -32,9 +32,9 @@ import { cn } from "@/lib/utils";
 
 /** Made-up sample restaurant, so the menu book example differs from the link-bio sample. */
 const SAMPLE_NAME = MENU_BOOK_SAMPLE.name;
-const TITLE = `Contoh buku menu digital ${SAMPLE_NAME} — Nasution Boy`;
+const TITLE = `Contoh menu digital ${SAMPLE_NAME} — Nasution Boy`;
 const DESCRIPTION =
-  "Contoh buku menu digital bonus campaign Review bareng Tion: menu berfoto bergaya poster yang bisa dibalik per halaman langsung dari HP.";
+  "Contoh menu digital bonus campaign Review bareng Tion: menu berfoto bergaya poster yang bisa dibalik per halaman langsung dari HP.";
 
 export const Route = createFileRoute("/contoh-buku-menu")({
   head: () => ({
@@ -166,7 +166,7 @@ function MenuBookPage() {
           <Link to="/campaign" className="inline-flex min-h-9 items-center gap-1.5 font-semibold">
             <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Kembali
           </Link>
-          <p className="min-w-0 text-right opacity-80">Contoh buku menu digital</p>
+          <p className="min-w-0 text-right opacity-80">Contoh menu digital</p>
         </div>
       </header>
 
@@ -264,7 +264,7 @@ function MenuBookPage() {
           <p className="inline-flex items-center gap-1.5 font-logo text-sm font-bold">
             Bonus campaign
           </p>
-          <p className="mt-1 font-logo text-2xl font-extrabold leading-tight">Mau buku menu digital seperti ini?</p>
+          <p className="mt-1 font-logo text-2xl font-extrabold leading-tight">Mau menu digital seperti ini?</p>
           <p className="mt-1 text-sm">Warna, foto, dan menunya mengikuti usahamu.</p>
           <Button asChild size="lg" variant="secondary" className="mt-4 w-full rounded-full">
             <Link to="/kerja-sama" hash="formulir">
@@ -274,7 +274,7 @@ function MenuBookPage() {
         </div>
 
         <p className="mt-6 px-4 text-center text-xs text-menu-paper">
-          Buku menu digital ini dibuat oleh{" "}
+          Menu digital ini dibuat oleh{" "}
           <Link to="/" className="font-semibold underline underline-offset-4">
             Nasution Boy
           </Link>

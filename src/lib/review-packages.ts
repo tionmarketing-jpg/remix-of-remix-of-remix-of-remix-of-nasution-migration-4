@@ -1,8 +1,18 @@
-/** Bonuses a reviewed business can receive; the owner defines which package grants which. */
+/** Bonuses a reviewed business can receive; the owner defines which package grants which.
+ *  Each bonus carries its own name so the three never read alike: Menu PDF, Link Bio, Menu Digital. */
 export const REVIEW_BONUSES = {
-  menuPdf: { label: "Buku menu PDF", note: "Menu ditata rapi dalam satu berkas, siap dikirim lewat chat atau dicetak." },
-  linkBio: { label: "Link bio digital", note: "Satu halaman untuk profil: menu, promo, jam buka, lokasi, dan tombol pesan." },
-  menuBook: { label: "Buku menu digital", note: "Menu berfoto yang dibuka dari HP, cocok dipasang di QR meja." },
+  menuPdf: {
+    label: "Menu PDF",
+    note: "Berkas menu siap kirim lewat chat atau dicetak.",
+  },
+  linkBio: {
+    label: "Link Bio",
+    note: "Satu halaman profil di Instagram dan TikTok: menu, promo, jam buka, lokasi, dan tombol pesan.",
+  },
+  menuBook: {
+    label: "Menu Digital",
+    note: "Menu berfoto yang dibuka dari HP, cocok dipasang di QR meja.",
+  },
 } as const;
 
 export type ReviewBonusId = keyof typeof REVIEW_BONUSES;
@@ -16,7 +26,7 @@ export const REVIEW_PACKAGES = [
     id: "basic",
     name: "Review Basic",
     tagline: "Mulai dari yang praktis.",
-    summary: "Usahamu direview, menunya pulang dalam bentuk PDF yang rapi.",
+    summary: "Usahamu direview, menunya pulang dalam bentuk Menu PDF yang rapi.",
     pick: "all",
     bonuses: ["menuPdf"],
   },
@@ -24,7 +34,7 @@ export const REVIEW_PACKAGES = [
     id: "super",
     name: "Review Super",
     tagline: "Pilih satu yang paling kamu butuhkan.",
-    summary: "Usahamu direview, lalu kamu bebas memilih salah satu bonus digital.",
+    summary: "Usahamu direview, lalu kamu bebas memilih Link Bio atau Menu Digital.",
     pick: "one",
     bonuses: ["linkBio", "menuBook"],
   },
@@ -32,7 +42,7 @@ export const REVIEW_PACKAGES = [
     id: "excellent",
     name: "Review Excellent",
     tagline: "Dapat dua-duanya sekaligus.",
-    summary: "Usahamu direview dan langsung punya link bio serta buku menu digital.",
+    summary: "Usahamu direview dan langsung punya Link Bio serta Menu Digital.",
     pick: "all",
     bonuses: ["linkBio", "menuBook"],
   },

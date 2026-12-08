@@ -32,7 +32,7 @@ export function MenuBookMock({ decorative = false }: { decorative?: boolean }) {
         ? { "aria-hidden": true }
         : {
             role: "img",
-            "aria-label": `Contoh buku menu digital untuk ${MENU_BOOK_SAMPLE.name}: logo usaha, pilihan bab menu, dan daftar menu berfoto lengkap dengan keterangan serta harga.`,
+            "aria-label": `Contoh menu digital untuk ${MENU_BOOK_SAMPLE.name}: logo usaha, pilihan bab menu, dan daftar menu berfoto lengkap dengan keterangan serta harga.`,
           })}
     >
       <div className="creator-menu-grid flex min-h-[39.5rem] flex-col overflow-hidden rounded-[1.75rem] pb-4 text-menu-paper">
@@ -110,12 +110,12 @@ export function MenuBookBanner({ className = "", peek = false }: { className?: s
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" /> Pilihan bonus
             </p>
             <h2 id="menu-book-banner-title" className="creator-section-heading mt-4 text-3xl leading-tight sm:text-4xl">
-              Buku menu digital,
+              Menu digital,
               <br />
               <span className="italic text-menu-red">menu berfoto yang bikin lapar.</span>
             </h2>
             <p className="mt-3 max-w-md text-sm leading-6 opacity-80">
-              Selain link bio, bonus campaign bisa berupa buku menu digital seperti contoh {MENU_BOOK_SAMPLE.name} ini.
+              Selain Link Bio, bonus campaign bisa berupa Menu Digital seperti contoh {MENU_BOOK_SAMPLE.name} ini.
             </p>
             <ul className="mt-5 grid gap-2.5 text-sm leading-6">
               {MENU_BOOK_POINTS.map((point) => (
@@ -129,7 +129,7 @@ export function MenuBookBanner({ className = "", peek = false }: { className?: s
             </ul>
             <Button asChild size="lg" variant="secondary" className="mt-6 w-full sm:w-auto">
               <Link to="/contoh-buku-menu">
-                Lihat contoh buku menu <ArrowRight />
+                Lihat contoh Menu Digital <ArrowRight />
               </Link>
             </Button>
           </div>
