@@ -54,3 +54,4 @@ use the editor.
 - The bonus link-bio terms shown on `/campaign` live in `src/lib/link-bio-terms.ts`; the free period is a constant there, never typed into copy.
 - Home hero video ships a 480p copy for phones via <source media> plus the full copy for wider screens; keep both when replacing the clip (mobile data load time).
 - /contoh-buku-menu is a standalone sample (like /contoh-link-bio) with its own skip link and scroll reset; pages stack vertically under a sticky tab bar; poster palette uses the menu-* tokens and .creator-menu-grid, photos in src/assets/local/bukumenu/.
+- Favicon and apple-touch-icon are generated from `src/assets/local/logo-nb.webp` centred on the ink background and served from `public/` (`/favicon.png`, `/apple-touch-icon.png`, `/favicon.ico`); regenerate them from the logo when the mark changes, and keep the root route's icon links pointing at those public paths rather than a bundled asset.
