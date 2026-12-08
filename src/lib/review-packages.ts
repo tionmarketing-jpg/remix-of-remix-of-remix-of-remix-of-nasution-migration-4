@@ -40,6 +40,15 @@ export const REVIEW_ADDITIONAL = {
   price: 150_000,
 } as const;
 
+export const REVIEW_TEAM_ADDITIONAL = {
+  id: "teamInstagramCollab",
+  label: "Collab Instagram tim aktif",
+  price: 250_000,
+  unit: "person",
+  appearsInScene: true,
+  note: "Collab dengan akun Instagram anggota tim aktif, sekaligus ikut dalam adegan video.",
+} as const;
+
 export const formatReviewPrice = (price: number) => `Rp${new Intl.NumberFormat("id-ID").format(price)}`;
 
 /**

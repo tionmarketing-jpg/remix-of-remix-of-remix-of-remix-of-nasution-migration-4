@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { CAMPAIGN } from "@/components/campaign-banner";
 import { Button } from "@/components/ui/button";
 import { glideScrollTo } from "@/lib/glide-scroll";
-import { REVIEW_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, bonusFreeTerms, formatReviewPrice, type ReviewBonusId } from "@/lib/review-packages";
+import { REVIEW_ADDITIONAL, REVIEW_TEAM_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, bonusFreeTerms, formatReviewPrice, type ReviewBonusId } from "@/lib/review-packages";
 import { cn } from "@/lib/utils";
 
 /** What every package includes, before its bonus. */
@@ -342,6 +342,16 @@ export function ReviewPackages({ className = "" }: { className?: string }) {
             </div>
           </div>
           <p className="text-xl font-bold tabular-nums">+ {formatReviewPrice(REVIEW_ADDITIONAL.price)}<span className="mt-1 block text-xs font-normal text-muted-foreground">per tambahan 1 media</span></p>
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border py-5">
+          <div className="flex items-start gap-3">
+            <Plus className="mt-1 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
+            <div>
+              <h3 className="text-sm font-bold">Tambahan · {REVIEW_TEAM_ADDITIONAL.label}</h3>
+              <p className="mt-1 max-w-lg text-xs leading-6 text-muted-foreground">{REVIEW_TEAM_ADDITIONAL.note}</p>
+            </div>
+          </div>
+          <p className="text-xl font-bold tabular-nums">+ {formatReviewPrice(REVIEW_TEAM_ADDITIONAL.price)}<span className="mt-1 block text-xs font-normal text-muted-foreground">per orang</span></p>
         </div>
       </div>
     </section>

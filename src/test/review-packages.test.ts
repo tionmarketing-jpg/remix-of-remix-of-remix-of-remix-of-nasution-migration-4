@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { REVIEW_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, bonusFreeTerms } from "@/lib/review-packages";
+import { REVIEW_ADDITIONAL, REVIEW_TEAM_ADDITIONAL, REVIEW_BONUSES, REVIEW_PACKAGES, bonusFreeTerms } from "@/lib/review-packages";
 
 const byId = (id: string) => REVIEW_PACKAGES.find((p) => p.id === id);
 
@@ -28,6 +28,13 @@ describe("review packages", () => {
   });
   it("additional collab with one media costs 150000", () => {
     expect(REVIEW_ADDITIONAL.price).toBe(150_000);
+  });
+  it("additional Instagram team collab costs 250000 per person", () => {
+    expect(REVIEW_TEAM_ADDITIONAL.price).toBe(250_000);
+    expect(REVIEW_TEAM_ADDITIONAL.unit).toBe("person");
+  });
+  it("the additional Instagram team member participates in the scene", () => {
+    expect(REVIEW_TEAM_ADDITIONAL.appearsInScene).toBe(true);
   });
   it("Cerita gives the PDF menu book", () => {
     expect(byId("basic")?.bonuses).toEqual(["menuPdf"]);
