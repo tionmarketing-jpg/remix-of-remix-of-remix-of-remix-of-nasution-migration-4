@@ -118,3 +118,4 @@
 - [x] Susun ulang nama keempat paket review jadi set yang lebih bagus
 - [x] Sesuaikan bentuk favicon NB mengikuti sudut membulat nempogarut.com dan periksa semua ukuran ikon.
 - [x] Sesuaikan judul halaman Kerja Sama agar diawali Nasution Boy, bukan Kerja Sama.
+- [ ] Ganti banner mie dengan animasi pria berambut keriting sedang review makanan mengikuti foto pemilik; simpan video lokal, versi HP, dan poster WebP.
