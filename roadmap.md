@@ -120,3 +120,5 @@
 - [x] Sesuaikan judul halaman Kerja Sama agar diawali Nasution Boy, bukan Kerja Sama.
 - [x] Ganti banner mie dengan animasi pria berambut keriting sedang review makanan mengikuti foto pemilik; simpan video lokal, versi HP, dan poster WebP.
 - [x] Perjelas sudut melengkung favicon dan perbesar proporsi logo NB mengikuti contoh Nempo.
+
+- [ ] Wajah animasi banner stabil: tidak berubah gaya dari frame pertama sampai terakhir, lalu pasang versi barunya
