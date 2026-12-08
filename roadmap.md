@@ -123,6 +123,6 @@
 
 - [x] Wajah animasi banner stabil: tidak berubah gaya dari frame pertama sampai terakhir, lalu pasang versi barunya
 
-- [ ] Ubah wajah banner menjadi kartun lucu berambut keriting yang konsisten, lalu periksa di HP dan komputer.
+- [x] Ubah wajah banner menjadi kartun lucu berambut keriting yang konsisten, lalu periksa di HP dan komputer.
 
-- [ ] Pertahankan kemiripan bentuk wajah dengan foto pemilik dalam versi kartun lucu.
+- [x] Pertahankan kemiripan bentuk wajah dengan foto pemilik dalam versi kartun lucu.

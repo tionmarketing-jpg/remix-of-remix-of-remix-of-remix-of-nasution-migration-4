@@ -133,7 +133,7 @@ function Index() {
           loop
           playsInline
           preload="metadata"
-          aria-label="Animasi Nasution Boy berambut keriting sedang mencicipi ayam dan nasi di restoran"
+          aria-label="Animasi kartun lucu Nasution Boy berambut keriting sedang mencicipi ayam dan nasi di restoran"
           className="creator-hero-image absolute inset-0 -z-20 h-full w-full object-cover"
         >
           {/* Phones get a lighter 480p copy so the page opens faster on mobile data. */}
